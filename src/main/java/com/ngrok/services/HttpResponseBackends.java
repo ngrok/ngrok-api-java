@@ -16,7 +16,7 @@ import java.util.stream.Stream;
 /**
  * An API client for {@link HttpResponseBackends}.
  *
- * See also <a href="https://ngrok.com/docs/api#api-http-response-backends">https://ngrok.com/docs/api#api-http-response-backends</a>.
+ * See also <a href="https://ngrok.com/docs/api-reference/httpresponsebackends">https://ngrok.com/docs/api-reference/httpresponsebackends</a>.
  */
 public class HttpResponseBackends {
     private final NgrokApiClient apiClient;
@@ -193,7 +193,7 @@ public class HttpResponseBackends {
     /**
      * Creates a call builder for the Create API operation.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-http-response-backends-create">https://ngrok.com/docs/api#api-http-response-backends-create</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/httpresponsebackends/create">https://ngrok.com/docs/api-reference/httpresponsebackends/create</a>.
      *
      * @return a call builder for this API call
      */
@@ -247,7 +247,7 @@ public class HttpResponseBackends {
     /**
      * Creates a call builder for the Delete API operation.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-http-response-backends-delete">https://ngrok.com/docs/api#api-http-response-backends-delete</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/httpresponsebackends/delete">https://ngrok.com/docs/api-reference/httpresponsebackends/delete</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -305,7 +305,7 @@ public class HttpResponseBackends {
     /**
      * Creates a call builder for the Get API operation.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-http-response-backends-get">https://ngrok.com/docs/api#api-http-response-backends-get</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/httpresponsebackends/get">https://ngrok.com/docs/api-reference/httpresponsebackends/get</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -409,7 +409,7 @@ public class HttpResponseBackends {
     /**
      * Creates a call builder for the List API operation.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-http-response-backends-list">https://ngrok.com/docs/api#api-http-response-backends-list</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/httpresponsebackends/list">https://ngrok.com/docs/api-reference/httpresponsebackends/list</a>.
      *
      * @return a call builder for this API call
      */
@@ -585,7 +585,7 @@ public class HttpResponseBackends {
     /**
      * Creates a call builder for the Update API operation.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-http-response-backends-update">https://ngrok.com/docs/api#api-http-response-backends-update</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/httpresponsebackends/update">https://ngrok.com/docs/api-reference/httpresponsebackends/update</a>.
      *
      * @param id the value of the <code>id</code> parameter as a {@link String}
      * @return a call builder for this API call

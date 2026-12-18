@@ -110,7 +110,7 @@ public class Endpoint {
      * @param hostport hostport served by this endpoint (hostname:port) -&gt; soon to be deprecated
      * @param host the value of the <code>host</code> parameter as a {@link String}
      * @param port the value of the <code>port</code> parameter as a {@link long}
-     * @param type whether the endpoint is <code>ephemeral</code> (served directly by an agent-initiated tunnel) or <code>edge</code> (served by an edge) or <code>cloud (represents a cloud endpoint)</code>
+     * @param type whether the endpoint is <code>ephemeral</code> (served directly by an agent-initiated tunnel) or <code>edge</code> (served by an edge) or <code>cloud</code> (represents a Cloud Endpoint)
      * @param metadata user-supplied metadata of the associated tunnel or edge object
      * @param description user-supplied description of the associated tunnel
      * @param domain the domain reserved for this endpoint
@@ -121,7 +121,7 @@ public class Endpoint {
      * @param upstreamProtocol the protocol the agent uses to forward with
      * @param url the url of the endpoint
      * @param principal The ID of the owner (bot or user) that owns this endpoint
-     * @param trafficPolicy The traffic policy attached to this endpoint
+     * @param trafficPolicy The Traffic Policy attached to this endpoint
      * @param bindings the bindings associated with this endpoint
      * @param tunnelSession The tunnel session of the agent for this endpoint
      * @param uri URI of the Cloud Endpoint API resource
@@ -280,8 +280,8 @@ public class Endpoint {
 
     /**
      * whether the endpoint is <code>ephemeral</code> (served directly by an
-     * agent-initiated tunnel) or <code>edge</code> (served by an edge) or <code>cloud
-     * (represents a cloud endpoint)</code>
+     * agent-initiated tunnel) or <code>edge</code> (served by an edge) or
+     * <code>cloud</code> (represents a Cloud Endpoint)
      *
      * @return the value of the property as a {@link String}
      */
@@ -380,7 +380,7 @@ public class Endpoint {
     }
 
     /**
-     * The traffic policy attached to this endpoint
+     * The Traffic Policy attached to this endpoint
      *
      * @return the value of the property as a {@link String} wrapped in an {@link Optional}
      */

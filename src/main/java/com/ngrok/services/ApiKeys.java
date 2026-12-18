@@ -19,11 +19,11 @@ import java.util.stream.Stream;
  *  API</a>. You may use the API itself
  *  to provision and manage API Keys but you&#39;ll need to provision your first
  * API
- *  key from the <a href="https://dashboard.ngrok.com/api/keys">API Keys page</a>
+ *  key from the <a href="https://dashboard.ngrok.com/api-keys">API Keys page</a>
  * on your
  *  ngrok.com dashboard.
  *
- * See also <a href="https://ngrok.com/docs/api#api-api-keys">https://ngrok.com/docs/api#api-api-keys</a>.
+ * See also <a href="https://ngrok.com/docs/api-reference/apikeys">https://ngrok.com/docs/api-reference/apikeys</a>.
  */
 public class ApiKeys {
     private final NgrokApiClient apiClient;
@@ -159,7 +159,7 @@ public class ApiKeys {
      * Create a new API key. The generated API key can be used to authenticate to the
      * ngrok API.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-api-keys-create">https://ngrok.com/docs/api#api-api-keys-create</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/apikeys/create">https://ngrok.com/docs/api-reference/apikeys/create</a>.
      *
      * @return a call builder for this API call
      */
@@ -213,7 +213,7 @@ public class ApiKeys {
     /**
      * Delete an API key by ID
      *
-     * See also <a href="https://ngrok.com/docs/api#api-api-keys-delete">https://ngrok.com/docs/api#api-api-keys-delete</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/apikeys/delete">https://ngrok.com/docs/api-reference/apikeys/delete</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -271,7 +271,7 @@ public class ApiKeys {
     /**
      * Get the details of an API key by ID.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-api-keys-get">https://ngrok.com/docs/api#api-api-keys-get</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/apikeys/get">https://ngrok.com/docs/api-reference/apikeys/get</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -411,7 +411,7 @@ public class ApiKeys {
     /**
      * List all API keys owned by this account
      *
-     * See also <a href="https://ngrok.com/docs/api#api-api-keys-list">https://ngrok.com/docs/api#api-api-keys-list</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/apikeys/list">https://ngrok.com/docs/api-reference/apikeys/list</a>.
      *
      * @return a call builder for this API call
      */
@@ -517,7 +517,7 @@ public class ApiKeys {
     /**
      * Update attributes of an API key by ID.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-api-keys-update">https://ngrok.com/docs/api#api-api-keys-update</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/apikeys/update">https://ngrok.com/docs/api-reference/apikeys/update</a>.
      *
      * @param id the value of the <code>id</code> parameter as a {@link String}
      * @return a call builder for this API call

@@ -19,7 +19,7 @@ import java.util.stream.Stream;
  *  traffic is calculated by dividing a backend&#39;s weight by the sum of all
  *  weights.
  *
- * See also <a href="https://ngrok.com/docs/api#api-weighted-backends">https://ngrok.com/docs/api#api-weighted-backends</a>.
+ * See also <a href="https://ngrok.com/docs/api-reference/weightedbackends">https://ngrok.com/docs/api-reference/weightedbackends</a>.
  */
 public class WeightedBackends {
     private final NgrokApiClient apiClient;
@@ -148,7 +148,7 @@ public class WeightedBackends {
     /**
      * Create a new Weighted backend
      *
-     * See also <a href="https://ngrok.com/docs/api#api-weighted-backends-create">https://ngrok.com/docs/api#api-weighted-backends-create</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/weightedbackends/create">https://ngrok.com/docs/api-reference/weightedbackends/create</a>.
      *
      * @return a call builder for this API call
      */
@@ -202,7 +202,7 @@ public class WeightedBackends {
     /**
      * Delete a Weighted backend by ID.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-weighted-backends-delete">https://ngrok.com/docs/api#api-weighted-backends-delete</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/weightedbackends/delete">https://ngrok.com/docs/api-reference/weightedbackends/delete</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -260,7 +260,7 @@ public class WeightedBackends {
     /**
      * Get detailed information about a Weighted backend by ID
      *
-     * See also <a href="https://ngrok.com/docs/api#api-weighted-backends-get">https://ngrok.com/docs/api#api-weighted-backends-get</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/weightedbackends/get">https://ngrok.com/docs/api-reference/weightedbackends/get</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -364,7 +364,7 @@ public class WeightedBackends {
     /**
      * List all Weighted backends on this account
      *
-     * See also <a href="https://ngrok.com/docs/api#api-weighted-backends-list">https://ngrok.com/docs/api#api-weighted-backends-list</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/weightedbackends/list">https://ngrok.com/docs/api-reference/weightedbackends/list</a>.
      *
      * @return a call builder for this API call
      */
@@ -492,7 +492,7 @@ public class WeightedBackends {
     /**
      * Update Weighted backend by ID
      *
-     * See also <a href="https://ngrok.com/docs/api#api-weighted-backends-update">https://ngrok.com/docs/api#api-weighted-backends-update</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/weightedbackends/update">https://ngrok.com/docs/api-reference/weightedbackends/update</a>.
      *
      * @param id the value of the <code>id</code> parameter as a {@link String}
      * @return a call builder for this API call

@@ -28,8 +28,8 @@ public class BotUserList implements Pageable {
     /**
      * Creates a new instance of {@link BotUserList}.
      *
-     * @param botUsers the list of all bot users on this account
-     * @param uri URI of the bot users list API resource
+     * @param botUsers the list of all service users on this account
+     * @param uri URI of the service users list API resource
      * @param nextPageUri URI of the next page, or null if there is no next page
      */
     @JsonCreator
@@ -44,7 +44,7 @@ public class BotUserList implements Pageable {
     }
 
     /**
-     * the list of all bot users on this account
+     * the list of all service users on this account
      *
      * @return the value of the property as a {@link java.util.List} of {@link BotUser}
      */
@@ -53,7 +53,7 @@ public class BotUserList implements Pageable {
     }
 
     /**
-     * URI of the bot users list API resource
+     * URI of the service users list API resource
      *
      * @return the value of the property as a {@link java.net.URI}
      */

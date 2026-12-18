@@ -16,7 +16,7 @@ import java.util.stream.Stream;
 /**
  * An API client for {@link EdgeRouteSamlModule}.
  *
- * See also <a href="https://ngrok.com/docs/api#api-edge-route-saml-module">https://ngrok.com/docs/api#api-edge-route-saml-module</a>.
+ * See also <a href="https://ngrok.com/docs/api-reference/edgeroutesamlmodule">https://ngrok.com/docs/api-reference/edgeroutesamlmodule</a>.
  */
 public class EdgeRouteSamlModule {
     private final NgrokApiClient apiClient;
@@ -103,7 +103,7 @@ public class EdgeRouteSamlModule {
     /**
      * Creates a call builder for the Replace API operation.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-edge-route-saml-module-replace">https://ngrok.com/docs/api#api-edge-route-saml-module-replace</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/edgeroutesamlmodule/replace">https://ngrok.com/docs/api-reference/edgeroutesamlmodule/replace</a>.
      *
      * @param edgeId the value of the <code>edge_id</code> parameter as a {@link String}
      * @param id the value of the <code>id</code> parameter as a {@link String}
@@ -167,7 +167,7 @@ public class EdgeRouteSamlModule {
     /**
      * Creates a call builder for the Get API operation.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-edge-route-saml-module-get">https://ngrok.com/docs/api#api-edge-route-saml-module-get</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/edgeroutesamlmodule/get">https://ngrok.com/docs/api-reference/edgeroutesamlmodule/get</a>.
      *
      * @param edgeId unique identifier of this edge
      * @param id unique identifier of this edge route
@@ -230,7 +230,7 @@ public class EdgeRouteSamlModule {
     /**
      * Creates a call builder for the Delete API operation.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-edge-route-saml-module-delete">https://ngrok.com/docs/api#api-edge-route-saml-module-delete</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/edgeroutesamlmodule/delete">https://ngrok.com/docs/api-reference/edgeroutesamlmodule/delete</a>.
      *
      * @param edgeId unique identifier of this edge
      * @param id unique identifier of this edge route

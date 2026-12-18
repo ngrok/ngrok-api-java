@@ -54,7 +54,7 @@ public class TcpEdge {
      * @param hostports hostports served by this edge
      * @param backend edge modules
      * @param ipRestriction the value of the <code>ip_restriction</code> parameter as a {@link EndpointIpPolicy}
-     * @param trafficPolicy the traffic policy associated with this edge or null
+     * @param trafficPolicy the Traffic Policy associated with this edge or null
      */
     @JsonCreator
     public TcpEdge(
@@ -154,7 +154,7 @@ public class TcpEdge {
     }
 
     /**
-     * the traffic policy associated with this edge or null
+     * the Traffic Policy associated with this edge or null
      *
      * @return the value of the property as a {@link EndpointTrafficPolicy} wrapped in an {@link Optional}
      */

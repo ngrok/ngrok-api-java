@@ -16,7 +16,7 @@ import java.util.stream.Stream;
 /**
  * An API client for {@link ServiceUsers}.
  *
- * See also <a href="https://ngrok.com/docs/api#api-service-users">https://ngrok.com/docs/api#api-service-users</a>.
+ * See also <a href="https://ngrok.com/docs/api-reference/serviceusers">https://ngrok.com/docs/api-reference/serviceusers</a>.
  */
 public class ServiceUsers {
     private final NgrokApiClient apiClient;
@@ -36,6 +36,7 @@ public class ServiceUsers {
     public class CreateCallBuilder {
         private Optional<String> name = Optional.empty();
         private Optional<Boolean> active = Optional.empty();
+        private Optional<java.util.List<String>> roles = Optional.empty();
 
         private CreateCallBuilder(
         ) {
@@ -86,6 +87,30 @@ public class ServiceUsers {
         }
         
         /**
+         * roles the service user holds. Defaults to developer. Any other choice needs a
+         * plan with role-based access control.
+         *
+         * @param roles the value of the roles parameter as a {@link java.util.List} of {@link String}
+         * @return the call builder instance
+         */
+        public CreateCallBuilder roles(final java.util.List<String> roles) {
+            this.roles = Optional.of(Objects.requireNonNull(roles, "roles is required"));
+            return this;
+        }
+
+        /**
+         * roles the service user holds. Defaults to developer. Any other choice needs a
+         * plan with role-based access control.
+         *
+         * @param roles the value of the roles parameter as an {@link Optional} of {@link java.util.List} of {@link String}
+         * @return the call builder instance
+         */
+        public CreateCallBuilder roles(final Optional<java.util.List<String>> roles) {
+            this.roles = Objects.requireNonNull(roles, "roles is required");
+            return this;
+        }
+        
+        /**
          * Initiates the API call asynchronously.
          *
          * @return a {@link CompletionStage} of {@link ServiceUser}
@@ -97,7 +122,8 @@ public class ServiceUsers {
                 Stream.empty(),
                 Stream.of(
                     new AbstractMap.SimpleEntry<>("name", this.name.map(Function.identity())),
-                    new AbstractMap.SimpleEntry<>("active", this.active.map(Function.identity()))
+                    new AbstractMap.SimpleEntry<>("active", this.active.map(Function.identity())),
+                    new AbstractMap.SimpleEntry<>("roles", Optional.of(this.roles).filter(roles -> !roles.isEmpty()).map(Function.identity()))
                 ),
                 Optional.of(ServiceUser.class)
             );
@@ -121,7 +147,7 @@ public class ServiceUsers {
     /**
      * Create a new service user
      *
-     * See also <a href="https://ngrok.com/docs/api#api-service-users-create">https://ngrok.com/docs/api#api-service-users-create</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/serviceusers/create">https://ngrok.com/docs/api-reference/serviceusers/create</a>.
      *
      * @return a call builder for this API call
      */
@@ -175,7 +201,7 @@ public class ServiceUsers {
     /**
      * Delete a service user by ID
      *
-     * See also <a href="https://ngrok.com/docs/api#api-service-users-delete">https://ngrok.com/docs/api#api-service-users-delete</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/serviceusers/delete">https://ngrok.com/docs/api-reference/serviceusers/delete</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -233,7 +259,7 @@ public class ServiceUsers {
     /**
      * Get the details of a Bot User by ID.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-service-users-get">https://ngrok.com/docs/api#api-service-users-get</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/serviceusers/get">https://ngrok.com/docs/api-reference/serviceusers/get</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -373,7 +399,7 @@ public class ServiceUsers {
     /**
      * List all service users in this account.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-service-users-list">https://ngrok.com/docs/api#api-service-users-list</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/serviceusers/list">https://ngrok.com/docs/api-reference/serviceusers/list</a>.
      *
      * @return a call builder for this API call
      */
@@ -390,6 +416,7 @@ public class ServiceUsers {
         private final String id;
         private Optional<String> name = Optional.empty();
         private Optional<Boolean> active = Optional.empty();
+        private Optional<java.util.List<String>> roles = Optional.empty();
 
         private UpdateCallBuilder(
             final String id
@@ -442,6 +469,30 @@ public class ServiceUsers {
         }
         
         /**
+         * roles that replace the service user&#39;s current roles. Any choice other than
+         * developer needs a plan with role-based access control.
+         *
+         * @param roles the value of the roles parameter as a {@link java.util.List} of {@link String}
+         * @return the call builder instance
+         */
+        public UpdateCallBuilder roles(final java.util.List<String> roles) {
+            this.roles = Optional.of(Objects.requireNonNull(roles, "roles is required"));
+            return this;
+        }
+
+        /**
+         * roles that replace the service user&#39;s current roles. Any choice other than
+         * developer needs a plan with role-based access control.
+         *
+         * @param roles the value of the roles parameter as an {@link Optional} of {@link java.util.List} of {@link String}
+         * @return the call builder instance
+         */
+        public UpdateCallBuilder roles(final Optional<java.util.List<String>> roles) {
+            this.roles = Objects.requireNonNull(roles, "roles is required");
+            return this;
+        }
+        
+        /**
          * Initiates the API call asynchronously.
          *
          * @return a {@link CompletionStage} of {@link ServiceUser}
@@ -453,7 +504,8 @@ public class ServiceUsers {
                 Stream.empty(),
                 Stream.of(
                     new AbstractMap.SimpleEntry<>("name", this.name.map(Function.identity())),
-                    new AbstractMap.SimpleEntry<>("active", this.active.map(Function.identity()))
+                    new AbstractMap.SimpleEntry<>("active", this.active.map(Function.identity())),
+                    new AbstractMap.SimpleEntry<>("roles", Optional.of(this.roles).filter(roles -> !roles.isEmpty()).map(Function.identity()))
                 ),
                 Optional.of(ServiceUser.class)
             );
@@ -477,7 +529,7 @@ public class ServiceUsers {
     /**
      * Update attributes of a service user by ID.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-service-users-update">https://ngrok.com/docs/api#api-service-users-update</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/serviceusers/update">https://ngrok.com/docs/api-reference/serviceusers/update</a>.
      *
      * @param id the value of the <code>id</code> parameter as a {@link String}
      * @return a call builder for this API call

@@ -16,7 +16,7 @@ import java.util.stream.Stream;
 /**
  * An API client for {@link EdgeRouteCircuitBreakerModule}.
  *
- * See also <a href="https://ngrok.com/docs/api#api-edge-route-circuit-breaker-module">https://ngrok.com/docs/api#api-edge-route-circuit-breaker-module</a>.
+ * See also <a href="https://ngrok.com/docs/api-reference/edgeroutecircuitbreakermodule">https://ngrok.com/docs/api-reference/edgeroutecircuitbreakermodule</a>.
  */
 public class EdgeRouteCircuitBreakerModule {
     private final NgrokApiClient apiClient;
@@ -103,7 +103,7 @@ public class EdgeRouteCircuitBreakerModule {
     /**
      * Creates a call builder for the Replace API operation.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-edge-route-circuit-breaker-module-replace">https://ngrok.com/docs/api#api-edge-route-circuit-breaker-module-replace</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/edgeroutecircuitbreakermodule/replace">https://ngrok.com/docs/api-reference/edgeroutecircuitbreakermodule/replace</a>.
      *
      * @param edgeId the value of the <code>edge_id</code> parameter as a {@link String}
      * @param id the value of the <code>id</code> parameter as a {@link String}
@@ -167,7 +167,7 @@ public class EdgeRouteCircuitBreakerModule {
     /**
      * Creates a call builder for the Get API operation.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-edge-route-circuit-breaker-module-get">https://ngrok.com/docs/api#api-edge-route-circuit-breaker-module-get</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/edgeroutecircuitbreakermodule/get">https://ngrok.com/docs/api-reference/edgeroutecircuitbreakermodule/get</a>.
      *
      * @param edgeId unique identifier of this edge
      * @param id unique identifier of this edge route
@@ -230,7 +230,7 @@ public class EdgeRouteCircuitBreakerModule {
     /**
      * Creates a call builder for the Delete API operation.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-edge-route-circuit-breaker-module-delete">https://ngrok.com/docs/api#api-edge-route-circuit-breaker-module-delete</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/edgeroutecircuitbreakermodule/delete">https://ngrok.com/docs/api-reference/edgeroutecircuitbreakermodule/delete</a>.
      *
      * @param edgeId unique identifier of this edge
      * @param id unique identifier of this edge route

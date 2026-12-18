@@ -18,7 +18,7 @@ import java.util.stream.Stream;
  *  server to authenticate their connection. The SSH server must trust the SSH
  *  Certificate Authority used to sign the certificate.
  *
- * See also <a href="https://ngrok.com/docs/api#api-ssh-user-certificates">https://ngrok.com/docs/api#api-ssh-user-certificates</a>.
+ * See also <a href="https://ngrok.com/docs/api-reference/sshusercertificates">https://ngrok.com/docs/api-reference/sshusercertificates</a>.
  */
 public class SshUserCertificates {
     private final NgrokApiClient apiClient;
@@ -291,7 +291,7 @@ public class SshUserCertificates {
     /**
      * Create a new SSH User Certificate
      *
-     * See also <a href="https://ngrok.com/docs/api#api-ssh-user-certificates-create">https://ngrok.com/docs/api#api-ssh-user-certificates-create</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/sshusercertificates/create">https://ngrok.com/docs/api-reference/sshusercertificates/create</a>.
      *
      * @param sshCertificateAuthorityId the ssh certificate authority that is used to sign this ssh user certificate
      * @param publicKey a public key in OpenSSH Authorized Keys format that this certificate signs
@@ -351,7 +351,7 @@ public class SshUserCertificates {
     /**
      * Delete an SSH User Certificate
      *
-     * See also <a href="https://ngrok.com/docs/api#api-ssh-user-certificates-delete">https://ngrok.com/docs/api#api-ssh-user-certificates-delete</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/sshusercertificates/delete">https://ngrok.com/docs/api-reference/sshusercertificates/delete</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -409,7 +409,7 @@ public class SshUserCertificates {
     /**
      * Get detailed information about an SSH User Certificate
      *
-     * See also <a href="https://ngrok.com/docs/api#api-ssh-user-certificates-get">https://ngrok.com/docs/api#api-ssh-user-certificates-get</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/sshusercertificates/get">https://ngrok.com/docs/api-reference/sshusercertificates/get</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -513,7 +513,7 @@ public class SshUserCertificates {
     /**
      * List all SSH User Certificates issued on this account
      *
-     * See also <a href="https://ngrok.com/docs/api#api-ssh-user-certificates-list">https://ngrok.com/docs/api#api-ssh-user-certificates-list</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/sshusercertificates/list">https://ngrok.com/docs/api-reference/sshusercertificates/list</a>.
      *
      * @return a call builder for this API call
      */
@@ -621,7 +621,7 @@ public class SshUserCertificates {
     /**
      * Update an SSH User Certificate
      *
-     * See also <a href="https://ngrok.com/docs/api#api-ssh-user-certificates-update">https://ngrok.com/docs/api#api-ssh-user-certificates-update</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/sshusercertificates/update">https://ngrok.com/docs/api-reference/sshusercertificates/update</a>.
      *
      * @param id the value of the <code>id</code> parameter as a {@link String}
      * @return a call builder for this API call

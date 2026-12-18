@@ -1,4 +1,8 @@
 <!-- Code generated for API Clients. DO NOT EDIT. -->
+## 0.13.0
+* Docs: recommend [access tokens](https://ngrok.com/docs/iam/access-tokens) over legacy API keys. `NGROK_API_KEY` accepts either.
+* Add support for `ids` and `urls` query parameters when listing endpoint resources.
+
 ## 0.16.0
 * Add support for `resolves_to` on Reserved Domains.
 * Deprecate API filtering via `id` and `url` query parameters. Please migrate to the filtering syntax described in [API Filtering](https://ngrok.com/docs/api/api-filtering).
@@ -12,9 +16,6 @@
 ## 0.14.0
 * Change endpoint filtering query parameters to `id` and `url`.
 * Add support for getting secrets by vault.
-
-## 0.13.0 
-* Add support for `ids` and `urls` query parameters when listing endpoint resources. 
 
 ## 0.12.0
 * Add support for `vaults`

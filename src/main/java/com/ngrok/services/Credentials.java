@@ -20,7 +20,7 @@ import java.util.stream.Stream;
  * <code>ngrok.yml</code>
  *  configuration file with the <code>authtoken</code> property.
  *
- * See also <a href="https://ngrok.com/docs/api#api-credentials">https://ngrok.com/docs/api#api-credentials</a>.
+ * See also <a href="https://ngrok.com/docs/api-reference/credentials">https://ngrok.com/docs/api-reference/credentials</a>.
  */
 public class Credentials {
     private final NgrokApiClient apiClient;
@@ -97,19 +97,23 @@ public class Credentials {
         
         /**
          * optional list of ACL rules. If unspecified, the credential will have no
-         * restrictions. The only allowed ACL rule at this time is the <code>bind</code>
-         * rule. The <code>bind</code> rule allows the caller to restrict what domains,
-         * addresses, and labels the token is allowed to bind. For example, to allow the
-         * token to open a tunnel on example.ngrok.io your ACL would include the rule
-         * <code>bind:example.ngrok.io</code>. Bind rules for domains may specify a leading
-         * wildcard to match multiple domains with a common suffix. For example, you may
-         * specify a rule of <code>bind:*.example.com</code> which will allow
-         * <code>x.example.com</code>, <code>y.example.com</code>,
+         * restrictions. ACL rules include the <code>bind</code> rule and the
+         * <code>traffic_policy:deny</code> rule. The <code>bind</code> rule allows the
+         * caller to restrict what domains, addresses, and labels the token is allowed to
+         * bind. For example, to allow the token to open a tunnel on example.ngrok.io your
+         * ACL would include the rule <code>bind:example.ngrok.io</code>. Bind rules for
+         * domains may specify a leading wildcard to match multiple domains with a common
+         * suffix. For example, you may specify a rule of <code>bind:*.example.com</code>
+         * which will allow <code>x.example.com</code>, <code>y.example.com</code>,
          * <code>*.example.com</code>, etc. Bind rules for labels may specify a wildcard
          * key and/or value to match multiple labels. For example, you may specify a rule
          * of <code>bind:*=example</code> which will allow <code>x=example</code>,
-         * <code>y=example</code>, etc. A rule of <code>&#39;*&#39;</code> is equivalent to
-         * no acl at all and will explicitly permit all actions.
+         * <code>y=example</code>, etc. The <code>traffic_policy:deny</code> rule stops the
+         * token from setting a Traffic Policy on its agent endpoints. Without it, an agent
+         * can use a Traffic Policy to forward traffic to any other endpoint in the
+         * account. This is true even when <code>bind</code> rules restrict the endpoints
+         * it can create. A rule of <code>&#39;*&#39;</code> permits all binds. It does not
+         * override <code>traffic_policy:deny</code>.
          *
          * @param acl the value of the acl parameter as a {@link java.util.List} of {@link String}
          * @return the call builder instance
@@ -121,19 +125,23 @@ public class Credentials {
 
         /**
          * optional list of ACL rules. If unspecified, the credential will have no
-         * restrictions. The only allowed ACL rule at this time is the <code>bind</code>
-         * rule. The <code>bind</code> rule allows the caller to restrict what domains,
-         * addresses, and labels the token is allowed to bind. For example, to allow the
-         * token to open a tunnel on example.ngrok.io your ACL would include the rule
-         * <code>bind:example.ngrok.io</code>. Bind rules for domains may specify a leading
-         * wildcard to match multiple domains with a common suffix. For example, you may
-         * specify a rule of <code>bind:*.example.com</code> which will allow
-         * <code>x.example.com</code>, <code>y.example.com</code>,
+         * restrictions. ACL rules include the <code>bind</code> rule and the
+         * <code>traffic_policy:deny</code> rule. The <code>bind</code> rule allows the
+         * caller to restrict what domains, addresses, and labels the token is allowed to
+         * bind. For example, to allow the token to open a tunnel on example.ngrok.io your
+         * ACL would include the rule <code>bind:example.ngrok.io</code>. Bind rules for
+         * domains may specify a leading wildcard to match multiple domains with a common
+         * suffix. For example, you may specify a rule of <code>bind:*.example.com</code>
+         * which will allow <code>x.example.com</code>, <code>y.example.com</code>,
          * <code>*.example.com</code>, etc. Bind rules for labels may specify a wildcard
          * key and/or value to match multiple labels. For example, you may specify a rule
          * of <code>bind:*=example</code> which will allow <code>x=example</code>,
-         * <code>y=example</code>, etc. A rule of <code>&#39;*&#39;</code> is equivalent to
-         * no acl at all and will explicitly permit all actions.
+         * <code>y=example</code>, etc. The <code>traffic_policy:deny</code> rule stops the
+         * token from setting a Traffic Policy on its agent endpoints. Without it, an agent
+         * can use a Traffic Policy to forward traffic to any other endpoint in the
+         * account. This is true even when <code>bind</code> rules restrict the endpoints
+         * it can create. A rule of <code>&#39;*&#39;</code> permits all binds. It does not
+         * override <code>traffic_policy:deny</code>.
          *
          * @param acl the value of the acl parameter as an {@link Optional} of {@link java.util.List} of {@link String}
          * @return the call builder instance
@@ -212,7 +220,7 @@ public class Credentials {
      * the generated token is available. If you need it for future use, you must save
      * it securely yourself.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-credentials-create">https://ngrok.com/docs/api#api-credentials-create</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/credentials/create">https://ngrok.com/docs/api-reference/credentials/create</a>.
      *
      * @return a call builder for this API call
      */
@@ -266,7 +274,7 @@ public class Credentials {
     /**
      * Delete a tunnel authtoken credential by ID
      *
-     * See also <a href="https://ngrok.com/docs/api#api-credentials-delete">https://ngrok.com/docs/api#api-credentials-delete</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/credentials/delete">https://ngrok.com/docs/api-reference/credentials/delete</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -324,7 +332,7 @@ public class Credentials {
     /**
      * Get detailed information about a tunnel authtoken credential
      *
-     * See also <a href="https://ngrok.com/docs/api#api-credentials-get">https://ngrok.com/docs/api#api-credentials-get</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/credentials/get">https://ngrok.com/docs/api-reference/credentials/get</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -464,7 +472,7 @@ public class Credentials {
     /**
      * List all tunnel authtoken credentials on this account
      *
-     * See also <a href="https://ngrok.com/docs/api#api-credentials-list">https://ngrok.com/docs/api#api-credentials-list</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/credentials/list">https://ngrok.com/docs/api-reference/credentials/list</a>.
      *
      * @return a call builder for this API call
      */
@@ -539,19 +547,23 @@ public class Credentials {
         
         /**
          * optional list of ACL rules. If unspecified, the credential will have no
-         * restrictions. The only allowed ACL rule at this time is the <code>bind</code>
-         * rule. The <code>bind</code> rule allows the caller to restrict what domains,
-         * addresses, and labels the token is allowed to bind. For example, to allow the
-         * token to open a tunnel on example.ngrok.io your ACL would include the rule
-         * <code>bind:example.ngrok.io</code>. Bind rules for domains may specify a leading
-         * wildcard to match multiple domains with a common suffix. For example, you may
-         * specify a rule of <code>bind:*.example.com</code> which will allow
-         * <code>x.example.com</code>, <code>y.example.com</code>,
+         * restrictions. ACL rules include the <code>bind</code> rule and the
+         * <code>traffic_policy:deny</code> rule. The <code>bind</code> rule allows the
+         * caller to restrict what domains, addresses, and labels the token is allowed to
+         * bind. For example, to allow the token to open a tunnel on example.ngrok.io your
+         * ACL would include the rule <code>bind:example.ngrok.io</code>. Bind rules for
+         * domains may specify a leading wildcard to match multiple domains with a common
+         * suffix. For example, you may specify a rule of <code>bind:*.example.com</code>
+         * which will allow <code>x.example.com</code>, <code>y.example.com</code>,
          * <code>*.example.com</code>, etc. Bind rules for labels may specify a wildcard
          * key and/or value to match multiple labels. For example, you may specify a rule
          * of <code>bind:*=example</code> which will allow <code>x=example</code>,
-         * <code>y=example</code>, etc. A rule of <code>&#39;*&#39;</code> is equivalent to
-         * no acl at all and will explicitly permit all actions.
+         * <code>y=example</code>, etc. The <code>traffic_policy:deny</code> rule stops the
+         * token from setting a Traffic Policy on its agent endpoints. Without it, an agent
+         * can use a Traffic Policy to forward traffic to any other endpoint in the
+         * account. This is true even when <code>bind</code> rules restrict the endpoints
+         * it can create. A rule of <code>&#39;*&#39;</code> permits all binds. It does not
+         * override <code>traffic_policy:deny</code>.
          *
          * @param acl the value of the acl parameter as a {@link java.util.List} of {@link String}
          * @return the call builder instance
@@ -563,19 +575,23 @@ public class Credentials {
 
         /**
          * optional list of ACL rules. If unspecified, the credential will have no
-         * restrictions. The only allowed ACL rule at this time is the <code>bind</code>
-         * rule. The <code>bind</code> rule allows the caller to restrict what domains,
-         * addresses, and labels the token is allowed to bind. For example, to allow the
-         * token to open a tunnel on example.ngrok.io your ACL would include the rule
-         * <code>bind:example.ngrok.io</code>. Bind rules for domains may specify a leading
-         * wildcard to match multiple domains with a common suffix. For example, you may
-         * specify a rule of <code>bind:*.example.com</code> which will allow
-         * <code>x.example.com</code>, <code>y.example.com</code>,
+         * restrictions. ACL rules include the <code>bind</code> rule and the
+         * <code>traffic_policy:deny</code> rule. The <code>bind</code> rule allows the
+         * caller to restrict what domains, addresses, and labels the token is allowed to
+         * bind. For example, to allow the token to open a tunnel on example.ngrok.io your
+         * ACL would include the rule <code>bind:example.ngrok.io</code>. Bind rules for
+         * domains may specify a leading wildcard to match multiple domains with a common
+         * suffix. For example, you may specify a rule of <code>bind:*.example.com</code>
+         * which will allow <code>x.example.com</code>, <code>y.example.com</code>,
          * <code>*.example.com</code>, etc. Bind rules for labels may specify a wildcard
          * key and/or value to match multiple labels. For example, you may specify a rule
          * of <code>bind:*=example</code> which will allow <code>x=example</code>,
-         * <code>y=example</code>, etc. A rule of <code>&#39;*&#39;</code> is equivalent to
-         * no acl at all and will explicitly permit all actions.
+         * <code>y=example</code>, etc. The <code>traffic_policy:deny</code> rule stops the
+         * token from setting a Traffic Policy on its agent endpoints. Without it, an agent
+         * can use a Traffic Policy to forward traffic to any other endpoint in the
+         * account. This is true even when <code>bind</code> rules restrict the endpoints
+         * it can create. A rule of <code>&#39;*&#39;</code> permits all binds. It does not
+         * override <code>traffic_policy:deny</code>.
          *
          * @param acl the value of the acl parameter as an {@link Optional} of {@link java.util.List} of {@link String}
          * @return the call builder instance
@@ -622,7 +638,7 @@ public class Credentials {
     /**
      * Update attributes of an tunnel authtoken credential by ID
      *
-     * See also <a href="https://ngrok.com/docs/api#api-credentials-update">https://ngrok.com/docs/api#api-credentials-update</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/credentials/update">https://ngrok.com/docs/api-reference/credentials/update</a>.
      *
      * @param id the value of the <code>id</code> parameter as a {@link String}
      * @return a call builder for this API call
