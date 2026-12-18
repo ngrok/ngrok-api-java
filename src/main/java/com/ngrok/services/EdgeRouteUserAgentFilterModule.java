@@ -16,7 +16,7 @@ import java.util.stream.Stream;
 /**
  * An API client for {@link EdgeRouteUserAgentFilterModule}.
  *
- * See also <a href="https://ngrok.com/docs/api#api-edge-route-user-agent-filter-module">https://ngrok.com/docs/api#api-edge-route-user-agent-filter-module</a>.
+ * See also <a href="https://ngrok.com/docs/api-reference/edgerouteuseragentfiltermodule">https://ngrok.com/docs/api-reference/edgerouteuseragentfiltermodule</a>.
  */
 public class EdgeRouteUserAgentFilterModule {
     private final NgrokApiClient apiClient;
@@ -103,7 +103,7 @@ public class EdgeRouteUserAgentFilterModule {
     /**
      * Creates a call builder for the Replace API operation.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-edge-route-user-agent-filter-module-replace">https://ngrok.com/docs/api#api-edge-route-user-agent-filter-module-replace</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/edgerouteuseragentfiltermodule/replace">https://ngrok.com/docs/api-reference/edgerouteuseragentfiltermodule/replace</a>.
      *
      * @param edgeId the value of the <code>edge_id</code> parameter as a {@link String}
      * @param id the value of the <code>id</code> parameter as a {@link String}
@@ -167,7 +167,7 @@ public class EdgeRouteUserAgentFilterModule {
     /**
      * Creates a call builder for the Get API operation.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-edge-route-user-agent-filter-module-get">https://ngrok.com/docs/api#api-edge-route-user-agent-filter-module-get</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/edgerouteuseragentfiltermodule/get">https://ngrok.com/docs/api-reference/edgerouteuseragentfiltermodule/get</a>.
      *
      * @param edgeId unique identifier of this edge
      * @param id unique identifier of this edge route
@@ -230,7 +230,7 @@ public class EdgeRouteUserAgentFilterModule {
     /**
      * Creates a call builder for the Delete API operation.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-edge-route-user-agent-filter-module-delete">https://ngrok.com/docs/api#api-edge-route-user-agent-filter-module-delete</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/edgerouteuseragentfiltermodule/delete">https://ngrok.com/docs/api-reference/edgerouteuseragentfiltermodule/delete</a>.
      *
      * @param edgeId unique identifier of this edge
      * @param id unique identifier of this edge route

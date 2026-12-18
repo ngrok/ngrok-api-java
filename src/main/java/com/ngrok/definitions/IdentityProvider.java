@@ -25,8 +25,8 @@ public class IdentityProvider {
     /**
      * Creates a new instance of {@link IdentityProvider}.
      *
-     * @param name name of the identity provider (e.g. Google)
-     * @param url URL of the identity provider (e.g. <a href="https://accounts.google.com">https://accounts.google.com</a>)
+     * @param name name of the identity provider (for example, Google)
+     * @param url URL of the identity provider (for example, <a href="https://accounts.google.com">https://accounts.google.com</a>)
      */
     @JsonCreator
     public IdentityProvider(
@@ -38,7 +38,7 @@ public class IdentityProvider {
     }
 
     /**
-     * name of the identity provider (e.g. Google)
+     * name of the identity provider (for example, Google)
      *
      * @return the value of the property as a {@link String}
      */
@@ -47,7 +47,7 @@ public class IdentityProvider {
     }
 
     /**
-     * URL of the identity provider (e.g. <a
+     * URL of the identity provider (for example, <a
      * href="https://accounts.google.com">https://accounts.google.com</a>)
      *
      * @return the value of the property as a {@link String}

@@ -18,7 +18,7 @@ import java.util.stream.Stream;
  *  sessions that are running and connected to the ngrok service. Each tunnel
  *  session can include one or more Tunnels.
  *
- * See also <a href="https://ngrok.com/docs/api#api-tunnel-sessions">https://ngrok.com/docs/api#api-tunnel-sessions</a>.
+ * See also <a href="https://ngrok.com/docs/api-reference/tunnelsessions">https://ngrok.com/docs/api-reference/tunnelsessions</a>.
  */
 public class TunnelSessions {
     private final NgrokApiClient apiClient;
@@ -159,7 +159,7 @@ public class TunnelSessions {
     /**
      * List all online tunnel sessions running on this account.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-tunnel-sessions-list">https://ngrok.com/docs/api#api-tunnel-sessions-list</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/tunnelsessions/list">https://ngrok.com/docs/api-reference/tunnelsessions/list</a>.
      *
      * @return a call builder for this API call
      */
@@ -214,7 +214,7 @@ public class TunnelSessions {
     /**
      * Get the detailed status of a tunnel session by ID
      *
-     * See also <a href="https://ngrok.com/docs/api#api-tunnel-sessions-get">https://ngrok.com/docs/api#api-tunnel-sessions-get</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/tunnelsessions/get">https://ngrok.com/docs/api-reference/tunnelsessions/get</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -274,7 +274,7 @@ public class TunnelSessions {
      * not supported on Windows. When an agent restarts, it reconnects with a new
      * tunnel session ID.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-tunnel-sessions-restart">https://ngrok.com/docs/api#api-tunnel-sessions-restart</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/tunnelsessions/restart">https://ngrok.com/docs/api-reference/tunnelsessions/restart</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -332,7 +332,7 @@ public class TunnelSessions {
      * Issues a command instructing the ngrok agent that started this tunnel session to
      * exit.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-tunnel-sessions-stop">https://ngrok.com/docs/api#api-tunnel-sessions-stop</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/tunnelsessions/stop">https://ngrok.com/docs/api-reference/tunnelsessions/stop</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -400,7 +400,7 @@ public class TunnelSessions {
      * disabled update checks the agent is currently in process of updating the agent
      * has already successfully updated but has not yet been restarted
      *
-     * See also <a href="https://ngrok.com/docs/api#api-tunnel-sessions-update">https://ngrok.com/docs/api#api-tunnel-sessions-update</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/tunnelsessions/update">https://ngrok.com/docs/api-reference/tunnelsessions/update</a>.
      *
      * @param id the value of the <code>id</code> parameter as a {@link String}
      * @return a call builder for this API call

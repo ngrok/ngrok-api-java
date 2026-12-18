@@ -16,7 +16,7 @@ import java.util.stream.Stream;
 /**
  * An API client for {@link EdgeRouteCompressionModule}.
  *
- * See also <a href="https://ngrok.com/docs/api#api-edge-route-compression-module">https://ngrok.com/docs/api#api-edge-route-compression-module</a>.
+ * See also <a href="https://ngrok.com/docs/api-reference/edgeroutecompressionmodule">https://ngrok.com/docs/api-reference/edgeroutecompressionmodule</a>.
  */
 public class EdgeRouteCompressionModule {
     private final NgrokApiClient apiClient;
@@ -103,7 +103,7 @@ public class EdgeRouteCompressionModule {
     /**
      * Creates a call builder for the Replace API operation.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-edge-route-compression-module-replace">https://ngrok.com/docs/api#api-edge-route-compression-module-replace</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/edgeroutecompressionmodule/replace">https://ngrok.com/docs/api-reference/edgeroutecompressionmodule/replace</a>.
      *
      * @param edgeId the value of the <code>edge_id</code> parameter as a {@link String}
      * @param id the value of the <code>id</code> parameter as a {@link String}
@@ -167,7 +167,7 @@ public class EdgeRouteCompressionModule {
     /**
      * Creates a call builder for the Get API operation.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-edge-route-compression-module-get">https://ngrok.com/docs/api#api-edge-route-compression-module-get</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/edgeroutecompressionmodule/get">https://ngrok.com/docs/api-reference/edgeroutecompressionmodule/get</a>.
      *
      * @param edgeId unique identifier of this edge
      * @param id unique identifier of this edge route
@@ -230,7 +230,7 @@ public class EdgeRouteCompressionModule {
     /**
      * Creates a call builder for the Delete API operation.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-edge-route-compression-module-delete">https://ngrok.com/docs/api#api-edge-route-compression-module-delete</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/edgeroutecompressionmodule/delete">https://ngrok.com/docs/api-reference/edgeroutecompressionmodule/delete</a>.
      *
      * @param edgeId unique identifier of this edge
      * @param id unique identifier of this edge route

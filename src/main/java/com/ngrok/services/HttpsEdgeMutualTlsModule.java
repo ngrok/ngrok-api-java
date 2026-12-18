@@ -16,7 +16,7 @@ import java.util.stream.Stream;
 /**
  * An API client for {@link HttpsEdgeMutualTlsModule}.
  *
- * See also <a href="https://ngrok.com/docs/api#api-https-edge-mutual-tls-module">https://ngrok.com/docs/api#api-https-edge-mutual-tls-module</a>.
+ * See also <a href="https://ngrok.com/docs/api-reference/httpsedgemutualtlsmodule">https://ngrok.com/docs/api-reference/httpsedgemutualtlsmodule</a>.
  */
 public class HttpsEdgeMutualTlsModule {
     private final NgrokApiClient apiClient;
@@ -100,7 +100,7 @@ public class HttpsEdgeMutualTlsModule {
     /**
      * Creates a call builder for the Replace API operation.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-https-edge-mutual-tls-module-replace">https://ngrok.com/docs/api#api-https-edge-mutual-tls-module-replace</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/httpsedgemutualtlsmodule/replace">https://ngrok.com/docs/api-reference/httpsedgemutualtlsmodule/replace</a>.
      *
      * @param id the value of the <code>id</code> parameter as a {@link String}
      * @return a call builder for this API call
@@ -158,7 +158,7 @@ public class HttpsEdgeMutualTlsModule {
     /**
      * Creates a call builder for the Get API operation.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-https-edge-mutual-tls-module-get">https://ngrok.com/docs/api#api-https-edge-mutual-tls-module-get</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/httpsedgemutualtlsmodule/get">https://ngrok.com/docs/api-reference/httpsedgemutualtlsmodule/get</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -215,7 +215,7 @@ public class HttpsEdgeMutualTlsModule {
     /**
      * Creates a call builder for the Delete API operation.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-https-edge-mutual-tls-module-delete">https://ngrok.com/docs/api#api-https-edge-mutual-tls-module-delete</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/httpsedgemutualtlsmodule/delete">https://ngrok.com/docs/api-reference/httpsedgemutualtlsmodule/delete</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call

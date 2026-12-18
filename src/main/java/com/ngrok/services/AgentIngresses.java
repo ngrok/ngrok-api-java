@@ -16,7 +16,7 @@ import java.util.stream.Stream;
 /**
  * An API client for {@link AgentIngresses}.
  *
- * See also <a href="https://ngrok.com/docs/api#api-agent-ingresses">https://ngrok.com/docs/api#api-agent-ingresses</a>.
+ * See also <a href="https://ngrok.com/docs/api-reference/agentingresses">https://ngrok.com/docs/api-reference/agentingresses</a>.
  */
 public class AgentIngresses {
     private final NgrokApiClient apiClient;
@@ -156,7 +156,7 @@ public class AgentIngresses {
      * Create a new Agent Ingress. The ngrok agent can be configured to connect to
      * ngrok via the new set of addresses on the returned Agent Ingress.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-agent-ingresses-create">https://ngrok.com/docs/api#api-agent-ingresses-create</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/agentingresses/create">https://ngrok.com/docs/api-reference/agentingresses/create</a>.
      *
      * @param domain the domain that you own to be used as the base domain name to generate regional agent ingress domains.
      * @return a call builder for this API call
@@ -213,7 +213,7 @@ public class AgentIngresses {
     /**
      * Delete an Agent Ingress by ID
      *
-     * See also <a href="https://ngrok.com/docs/api#api-agent-ingresses-delete">https://ngrok.com/docs/api#api-agent-ingresses-delete</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/agentingresses/delete">https://ngrok.com/docs/api-reference/agentingresses/delete</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -271,7 +271,7 @@ public class AgentIngresses {
     /**
      * Get the details of an Agent Ingress by ID.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-agent-ingresses-get">https://ngrok.com/docs/api#api-agent-ingresses-get</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/agentingresses/get">https://ngrok.com/docs/api-reference/agentingresses/get</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -411,7 +411,7 @@ public class AgentIngresses {
     /**
      * List all Agent Ingresses owned by this account
      *
-     * See also <a href="https://ngrok.com/docs/api#api-agent-ingresses-list">https://ngrok.com/docs/api#api-agent-ingresses-list</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/agentingresses/list">https://ngrok.com/docs/api-reference/agentingresses/list</a>.
      *
      * @return a call builder for this API call
      */
@@ -545,7 +545,7 @@ public class AgentIngresses {
     /**
      * Update attributes of an Agent Ingress by ID.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-agent-ingresses-update">https://ngrok.com/docs/api#api-agent-ingresses-update</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/agentingresses/update">https://ngrok.com/docs/api-reference/agentingresses/update</a>.
      *
      * @param id the value of the <code>id</code> parameter as a {@link String}
      * @return a call builder for this API call

@@ -17,7 +17,7 @@ import java.util.stream.Stream;
  * Tunnels provide endpoints to access services exposed by a running ngrok
  *  agent tunnel session or an SSH reverse tunnel session.
  *
- * See also <a href="https://ngrok.com/docs/api#api-tunnels">https://ngrok.com/docs/api#api-tunnels</a>.
+ * See also <a href="https://ngrok.com/docs/api-reference/tunnels">https://ngrok.com/docs/api-reference/tunnels</a>.
  */
 public class Tunnels {
     private final NgrokApiClient apiClient;
@@ -122,7 +122,7 @@ public class Tunnels {
     /**
      * List all online tunnels currently running on the account.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-tunnels-list">https://ngrok.com/docs/api#api-tunnels-list</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/tunnels/list">https://ngrok.com/docs/api-reference/tunnels/list</a>.
      *
      * @return a call builder for this API call
      */
@@ -177,7 +177,7 @@ public class Tunnels {
     /**
      * Get the status of a tunnel by ID
      *
-     * See also <a href="https://ngrok.com/docs/api#api-tunnels-get">https://ngrok.com/docs/api#api-tunnels-get</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/tunnels/get">https://ngrok.com/docs/api-reference/tunnels/get</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call

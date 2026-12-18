@@ -146,7 +146,7 @@ public class DefaultNgrokApiClient implements NgrokApiClient {
     /**
      * Creates a new ngrok API client builder.
      *
-     * @param apiKey API key used to access the ngrok API
+     * @param apiKey access token or API key used to access the ngrok API
      * @return a client builder
      */
     public static DefaultNgrokApiClient.Builder newBuilder(final String apiKey) {
