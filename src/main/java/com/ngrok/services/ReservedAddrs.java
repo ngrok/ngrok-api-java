@@ -18,7 +18,7 @@ import java.util.stream.Stream;
  *  TCP address hostnames and ports are assigned by ngrok, they cannot be
  *  chosen.
  *
- * See also <a href="https://ngrok.com/docs/api#api-reserved-addrs">https://ngrok.com/docs/api#api-reserved-addrs</a>.
+ * See also <a href="https://ngrok.com/docs/api-reference/reservedaddrs">https://ngrok.com/docs/api-reference/reservedaddrs</a>.
  */
 public class ReservedAddrs {
     private final NgrokApiClient apiClient;
@@ -92,7 +92,8 @@ public class ReservedAddrs {
         
         /**
          * reserve the address in this geographic ngrok datacenter. Optional, default is
-         * us. (au, eu, ap, us, jp, in, sa)
+         * <code>us</code>. (<code>au</code>, <code>eu</code>, <code>ap</code>,
+         * <code>us</code>, <code>jp</code>, <code>in</code>, <code>sa</code>)
          *
          * @param region the value of the region parameter as a {@link String}
          * @return the call builder instance
@@ -104,7 +105,8 @@ public class ReservedAddrs {
 
         /**
          * reserve the address in this geographic ngrok datacenter. Optional, default is
-         * us. (au, eu, ap, us, jp, in, sa)
+         * <code>us</code>. (<code>au</code>, <code>eu</code>, <code>ap</code>,
+         * <code>us</code>, <code>jp</code>, <code>in</code>, <code>sa</code>)
          *
          * @param region the value of the region parameter as an {@link Optional} of {@link String}
          * @return the call builder instance
@@ -151,7 +153,7 @@ public class ReservedAddrs {
     /**
      * Create a new reserved address.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-reserved-addrs-create">https://ngrok.com/docs/api#api-reserved-addrs-create</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/reservedaddrs/create">https://ngrok.com/docs/api-reference/reservedaddrs/create</a>.
      *
      * @return a call builder for this API call
      */
@@ -205,7 +207,7 @@ public class ReservedAddrs {
     /**
      * Delete a reserved address.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-reserved-addrs-delete">https://ngrok.com/docs/api#api-reserved-addrs-delete</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/reservedaddrs/delete">https://ngrok.com/docs/api-reference/reservedaddrs/delete</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -263,7 +265,7 @@ public class ReservedAddrs {
     /**
      * Get the details of a reserved address.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-reserved-addrs-get">https://ngrok.com/docs/api#api-reserved-addrs-get</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/reservedaddrs/get">https://ngrok.com/docs/api-reference/reservedaddrs/get</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -403,7 +405,7 @@ public class ReservedAddrs {
     /**
      * List all reserved addresses on this account.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-reserved-addrs-list">https://ngrok.com/docs/api#api-reserved-addrs-list</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/reservedaddrs/list">https://ngrok.com/docs/api-reference/reservedaddrs/list</a>.
      *
      * @return a call builder for this API call
      */
@@ -509,7 +511,7 @@ public class ReservedAddrs {
     /**
      * Update the attributes of a reserved address.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-reserved-addrs-update">https://ngrok.com/docs/api#api-reserved-addrs-update</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/reservedaddrs/update">https://ngrok.com/docs/api-reference/reservedaddrs/update</a>.
      *
      * @param id the value of the <code>id</code> parameter as a {@link String}
      * @return a call builder for this API call

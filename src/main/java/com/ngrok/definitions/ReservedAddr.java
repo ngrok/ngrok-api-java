@@ -46,7 +46,7 @@ public class ReservedAddr {
      * @param description human-readable description of what this reserved address will be used for
      * @param metadata arbitrary user-defined machine-readable data of this reserved address. Optional, max 4096 bytes.
      * @param addr hostname:port of the reserved address that was assigned at creation time
-     * @param region reserve the address in this geographic ngrok datacenter. Optional, default is us. (au, eu, ap, us, jp, in, sa)
+     * @param region reserve the address in this geographic ngrok datacenter. Optional, default is <code>us</code>. (<code>au</code>, <code>eu</code>, <code>ap</code>, <code>us</code>, <code>jp</code>, <code>in</code>, <code>sa</code>)
      */
     @JsonCreator
     public ReservedAddr(
@@ -124,7 +124,8 @@ public class ReservedAddr {
 
     /**
      * reserve the address in this geographic ngrok datacenter. Optional, default is
-     * us. (au, eu, ap, us, jp, in, sa)
+     * <code>us</code>. (<code>au</code>, <code>eu</code>, <code>ap</code>,
+     * <code>us</code>, <code>jp</code>, <code>in</code>, <code>sa</code>)
      *
      * @return the value of the property as a {@link String}
      */

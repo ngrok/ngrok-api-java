@@ -17,7 +17,7 @@ import java.util.stream.Stream;
  * An SSH Certificate Authority is a pair of an SSH Certificate and its private
  *  key that can be used to sign other SSH host and user certificates.
  *
- * See also <a href="https://ngrok.com/docs/api#api-ssh-certificate-authorities">https://ngrok.com/docs/api#api-ssh-certificate-authorities</a>.
+ * See also <a href="https://ngrok.com/docs/api-reference/sshcertificateauthorities">https://ngrok.com/docs/api-reference/sshcertificateauthorities</a>.
  */
 public class SshCertificateAuthorities {
     private final NgrokApiClient apiClient;
@@ -202,7 +202,7 @@ public class SshCertificateAuthorities {
     /**
      * Create a new SSH Certificate Authority
      *
-     * See also <a href="https://ngrok.com/docs/api#api-ssh-certificate-authorities-create">https://ngrok.com/docs/api#api-ssh-certificate-authorities-create</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/sshcertificateauthorities/create">https://ngrok.com/docs/api-reference/sshcertificateauthorities/create</a>.
      *
      * @return a call builder for this API call
      */
@@ -256,7 +256,7 @@ public class SshCertificateAuthorities {
     /**
      * Delete an SSH Certificate Authority
      *
-     * See also <a href="https://ngrok.com/docs/api#api-ssh-certificate-authorities-delete">https://ngrok.com/docs/api#api-ssh-certificate-authorities-delete</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/sshcertificateauthorities/delete">https://ngrok.com/docs/api-reference/sshcertificateauthorities/delete</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -314,7 +314,7 @@ public class SshCertificateAuthorities {
     /**
      * Get detailed information about an SSH Certificate Authority
      *
-     * See also <a href="https://ngrok.com/docs/api#api-ssh-certificate-authorities-get">https://ngrok.com/docs/api#api-ssh-certificate-authorities-get</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/sshcertificateauthorities/get">https://ngrok.com/docs/api-reference/sshcertificateauthorities/get</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -454,7 +454,7 @@ public class SshCertificateAuthorities {
     /**
      * List all SSH Certificate Authorities on this account
      *
-     * See also <a href="https://ngrok.com/docs/api#api-ssh-certificate-authorities-list">https://ngrok.com/docs/api#api-ssh-certificate-authorities-list</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/sshcertificateauthorities/list">https://ngrok.com/docs/api-reference/sshcertificateauthorities/list</a>.
      *
      * @return a call builder for this API call
      */
@@ -562,7 +562,7 @@ public class SshCertificateAuthorities {
     /**
      * Update an SSH Certificate Authority
      *
-     * See also <a href="https://ngrok.com/docs/api#api-ssh-certificate-authorities-update">https://ngrok.com/docs/api#api-ssh-certificate-authorities-update</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/sshcertificateauthorities/update">https://ngrok.com/docs/api-reference/sshcertificateauthorities/update</a>.
      *
      * @param id the value of the <code>id</code> parameter as a {@link String}
      * @return a call builder for this API call

@@ -16,7 +16,7 @@ import java.util.stream.Stream;
 /**
  * An API client for {@link ApplicationUsers}.
  *
- * See also <a href="https://ngrok.com/docs/api#api-application-users">https://ngrok.com/docs/api#api-application-users</a>.
+ * See also <a href="https://ngrok.com/docs/api-reference/applicationusers">https://ngrok.com/docs/api-reference/applicationusers</a>.
  */
 public class ApplicationUsers {
     private final NgrokApiClient apiClient;
@@ -75,7 +75,7 @@ public class ApplicationUsers {
     /**
      * Get an application user by ID.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-application-users-get">https://ngrok.com/docs/api#api-application-users-get</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/applicationusers/get">https://ngrok.com/docs/api-reference/applicationusers/get</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -132,7 +132,7 @@ public class ApplicationUsers {
     /**
      * Delete an application user by ID.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-application-users-delete">https://ngrok.com/docs/api#api-application-users-delete</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/applicationusers/delete">https://ngrok.com/docs/api-reference/applicationusers/delete</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -236,7 +236,7 @@ public class ApplicationUsers {
     /**
      * List all application users for this account.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-application-users-list">https://ngrok.com/docs/api#api-application-users-list</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/applicationusers/list">https://ngrok.com/docs/api-reference/applicationusers/list</a>.
      *
      * @return a call builder for this API call
      */

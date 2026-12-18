@@ -16,7 +16,7 @@ import java.util.stream.Stream;
 /**
  * An API client for {@link EdgeRouteWebhookVerificationModule}.
  *
- * See also <a href="https://ngrok.com/docs/api#api-edge-route-webhook-verification-module">https://ngrok.com/docs/api#api-edge-route-webhook-verification-module</a>.
+ * See also <a href="https://ngrok.com/docs/api-reference/edgeroutewebhookverificationmodule">https://ngrok.com/docs/api-reference/edgeroutewebhookverificationmodule</a>.
  */
 public class EdgeRouteWebhookVerificationModule {
     private final NgrokApiClient apiClient;
@@ -103,7 +103,7 @@ public class EdgeRouteWebhookVerificationModule {
     /**
      * Creates a call builder for the Replace API operation.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-edge-route-webhook-verification-module-replace">https://ngrok.com/docs/api#api-edge-route-webhook-verification-module-replace</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/edgeroutewebhookverificationmodule/replace">https://ngrok.com/docs/api-reference/edgeroutewebhookverificationmodule/replace</a>.
      *
      * @param edgeId the value of the <code>edge_id</code> parameter as a {@link String}
      * @param id the value of the <code>id</code> parameter as a {@link String}
@@ -167,7 +167,7 @@ public class EdgeRouteWebhookVerificationModule {
     /**
      * Creates a call builder for the Get API operation.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-edge-route-webhook-verification-module-get">https://ngrok.com/docs/api#api-edge-route-webhook-verification-module-get</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/edgeroutewebhookverificationmodule/get">https://ngrok.com/docs/api-reference/edgeroutewebhookverificationmodule/get</a>.
      *
      * @param edgeId unique identifier of this edge
      * @param id unique identifier of this edge route
@@ -230,7 +230,7 @@ public class EdgeRouteWebhookVerificationModule {
     /**
      * Creates a call builder for the Delete API operation.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-edge-route-webhook-verification-module-delete">https://ngrok.com/docs/api#api-edge-route-webhook-verification-module-delete</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/edgeroutewebhookverificationmodule/delete">https://ngrok.com/docs/api-reference/edgeroutewebhookverificationmodule/delete</a>.
      *
      * @param edgeId unique identifier of this edge
      * @param id unique identifier of this edge route

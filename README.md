@@ -33,7 +33,7 @@ See the above URL for the latest version of the API client.
 
 ## Support
 
-The best place to get support using this library is through the [ngrok Slack Community](https://ngrok.com/slack). If you find any bugs, please contribute by opening a [new GitHub issue](https://github.com/ngrok/ngrok-api-java/issues/new/choose).
+The best place to get support using this library is by opening a [new GitHub issue](https://github.com/ngrok/ngrok-api-java/issues/new/choose). For account or billing questions, contact [ngrok support](https://ngrok.com/support).
 
 ## Documentation
 
@@ -55,13 +55,13 @@ No compatibility promises are made for versions < 1.0.0.
 
 ### Quickstart
 
-First, use the ngrok dashboard to generate an API key. Store that in a
-safe place. Inject it into your application using the environment
-variable `NGROK_API_KEY`. The `Ngrok.createDefault()` method will pull
-from that environment variable. If you prefer, you can also pass the API
-key explicitly.
+Create an [access token](https://ngrok.com/docs/iam/access-tokens) with the scopes your API calls require. Set
+`NGROK_API_KEY` to the token. `Ngrok.createDefault()` reads that environment
+variable. You can also pass the token directly.
 
 #### Create an IP Policy that allows traffic from some subnets
+
+Grant the token `ip-policies:write` to run this example.
 
 ```java
 import com.ngrok.*;
@@ -136,11 +136,11 @@ import com.ngrok.*;
 
 public class Example {
     public static void main(final String[] args) {
-        // Create the root api client using an API key from the environment variable NGROK_API_KEY
+        // Create the root api client using an access token from the environment variable NGROK_API_KEY
         final var defaultNgrok = Ngrok.createDefault();
 
-        // ... or create the root api client using an API key provided directly
-        final var defaultNgrokWithApiKey = Ngrok.createDefault("my secret api key");
+        // ... or create the root api client using an access token provided directly
+        final var defaultNgrokWithToken = Ngrok.createDefault(System.getenv("NGROK_API_KEY"));
 
         // ... or create the root api client by customizing the low-level networking details
         final var customApiClient = DefaultNgrokApiClient

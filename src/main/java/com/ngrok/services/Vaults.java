@@ -17,7 +17,7 @@ import java.util.stream.Stream;
  * Vaults is an api service for securely storing and managing sensitive data such
  * as secrets, credentials, and tokens.
  *
- * See also <a href="https://ngrok.com/docs/api#api-vaults">https://ngrok.com/docs/api#api-vaults</a>.
+ * See also <a href="https://ngrok.com/docs/api-reference/vaults">https://ngrok.com/docs/api-reference/vaults</a>.
  */
 public class Vaults {
     private final NgrokApiClient apiClient;
@@ -146,7 +146,7 @@ public class Vaults {
     /**
      * Create a new Vault
      *
-     * See also <a href="https://ngrok.com/docs/api#api-vaults-create">https://ngrok.com/docs/api#api-vaults-create</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/vaults/create">https://ngrok.com/docs/api-reference/vaults/create</a>.
      *
      * @return a call builder for this API call
      */
@@ -274,7 +274,7 @@ public class Vaults {
     /**
      * Update an existing Vault by ID
      *
-     * See also <a href="https://ngrok.com/docs/api#api-vaults-update">https://ngrok.com/docs/api#api-vaults-update</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/vaults/update">https://ngrok.com/docs/api-reference/vaults/update</a>.
      *
      * @param id identifier for Vault
      * @return a call builder for this API call
@@ -331,7 +331,7 @@ public class Vaults {
     /**
      * Delete a Vault
      *
-     * See also <a href="https://ngrok.com/docs/api#api-vaults-delete">https://ngrok.com/docs/api#api-vaults-delete</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/vaults/delete">https://ngrok.com/docs/api-reference/vaults/delete</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -389,7 +389,7 @@ public class Vaults {
     /**
      * Get a Vault by ID
      *
-     * See also <a href="https://ngrok.com/docs/api#api-vaults-get">https://ngrok.com/docs/api#api-vaults-get</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/vaults/get">https://ngrok.com/docs/api-reference/vaults/get</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -496,7 +496,7 @@ public class Vaults {
     /**
      * Get Secrets by Vault ID
      *
-     * See also <a href="https://ngrok.com/docs/api#api-vaults-get-secrets-by-vault">https://ngrok.com/docs/api#api-vaults-get-secrets-by-vault</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/vaults/get-secrets-by-vault">https://ngrok.com/docs/api-reference/vaults/get-secrets-by-vault</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -636,7 +636,7 @@ public class Vaults {
     /**
      * List all Vaults owned by account
      *
-     * See also <a href="https://ngrok.com/docs/api#api-vaults-list">https://ngrok.com/docs/api#api-vaults-list</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/vaults/list">https://ngrok.com/docs/api-reference/vaults/list</a>.
      *
      * @return a call builder for this API call
      */

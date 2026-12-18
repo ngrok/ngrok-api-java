@@ -17,7 +17,7 @@ import java.util.stream.Stream;
  * IP Policy Rules are the IPv4 or IPv6 CIDRs entries that
  *  make up an IP Policy.
  *
- * See also <a href="https://ngrok.com/docs/api#api-ip-policy-rules">https://ngrok.com/docs/api#api-ip-policy-rules</a>.
+ * See also <a href="https://ngrok.com/docs/api-reference/ippolicyrules">https://ngrok.com/docs/api-reference/ippolicyrules</a>.
  */
 public class IpPolicyRules {
     private final NgrokApiClient apiClient;
@@ -138,7 +138,7 @@ public class IpPolicyRules {
     /**
      * Create a new IP policy rule attached to an IP Policy.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-ip-policy-rules-create">https://ngrok.com/docs/api#api-ip-policy-rules-create</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/ippolicyrules/create">https://ngrok.com/docs/api-reference/ippolicyrules/create</a>.
      *
      * @param cidr an IP or IP range specified in CIDR notation. IPv4 and IPv6 are both supported.
      * @param ipPolicyId ID of the IP policy this IP policy rule will be attached to
@@ -201,7 +201,7 @@ public class IpPolicyRules {
     /**
      * Delete an IP policy rule.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-ip-policy-rules-delete">https://ngrok.com/docs/api#api-ip-policy-rules-delete</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/ippolicyrules/delete">https://ngrok.com/docs/api-reference/ippolicyrules/delete</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -259,7 +259,7 @@ public class IpPolicyRules {
     /**
      * Get detailed information about an IP policy rule by ID.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-ip-policy-rules-get">https://ngrok.com/docs/api#api-ip-policy-rules-get</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/ippolicyrules/get">https://ngrok.com/docs/api-reference/ippolicyrules/get</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -399,7 +399,7 @@ public class IpPolicyRules {
     /**
      * List all IP policy rules on this account
      *
-     * See also <a href="https://ngrok.com/docs/api#api-ip-policy-rules-list">https://ngrok.com/docs/api#api-ip-policy-rules-list</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/ippolicyrules/list">https://ngrok.com/docs/api-reference/ippolicyrules/list</a>.
      *
      * @return a call builder for this API call
      */
@@ -531,7 +531,7 @@ public class IpPolicyRules {
     /**
      * Update attributes of an IP policy rule by ID
      *
-     * See also <a href="https://ngrok.com/docs/api#api-ip-policy-rules-update">https://ngrok.com/docs/api#api-ip-policy-rules-update</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/ippolicyrules/update">https://ngrok.com/docs/api-reference/ippolicyrules/update</a>.
      *
      * @param id the value of the <code>id</code> parameter as a {@link String}
      * @return a call builder for this API call

@@ -16,7 +16,7 @@ import java.util.stream.Stream;
 /**
  * An API client for {@link EventSources}.
  *
- * See also <a href="https://ngrok.com/docs/api#api-event-sources">https://ngrok.com/docs/api#api-event-sources</a>.
+ * See also <a href="https://ngrok.com/docs/api-reference/eventsources">https://ngrok.com/docs/api-reference/eventsources</a>.
  */
 public class EventSources {
     private final NgrokApiClient apiClient;
@@ -100,7 +100,7 @@ public class EventSources {
     /**
      * Add an additional type for which this event subscription will trigger
      *
-     * See also <a href="https://ngrok.com/docs/api#api-event-sources-create">https://ngrok.com/docs/api#api-event-sources-create</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/eventsources/create">https://ngrok.com/docs/api-reference/eventsources/create</a>.
      *
      * @param subscriptionId The unique identifier for the Event Subscription that this Event Source is attached to.
      * @return a call builder for this API call
@@ -160,7 +160,7 @@ public class EventSources {
     /**
      * Remove a type for which this event subscription will trigger
      *
-     * See also <a href="https://ngrok.com/docs/api#api-event-sources-delete">https://ngrok.com/docs/api#api-event-sources-delete</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/eventsources/delete">https://ngrok.com/docs/api-reference/eventsources/delete</a>.
      *
      * @param subscriptionId The unique identifier for the Event Subscription that this Event Source is attached to.
      * @param type Type of event for which an event subscription will trigger
@@ -224,7 +224,7 @@ public class EventSources {
     /**
      * Get the details for a given type that triggers for the given event subscription
      *
-     * See also <a href="https://ngrok.com/docs/api#api-event-sources-get">https://ngrok.com/docs/api#api-event-sources-get</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/eventsources/get">https://ngrok.com/docs/api-reference/eventsources/get</a>.
      *
      * @param subscriptionId The unique identifier for the Event Subscription that this Event Source is attached to.
      * @param type Type of event for which an event subscription will trigger
@@ -285,7 +285,7 @@ public class EventSources {
     /**
      * List the types for which this event subscription will trigger
      *
-     * See also <a href="https://ngrok.com/docs/api#api-event-sources-list">https://ngrok.com/docs/api#api-event-sources-list</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/eventsources/list">https://ngrok.com/docs/api-reference/eventsources/list</a>.
      *
      * @param subscriptionId The unique identifier for the Event Subscription that this Event Source is attached to.
      * @return a call builder for this API call
@@ -346,7 +346,7 @@ public class EventSources {
     /**
      * Update the type for which this event subscription will trigger
      *
-     * See also <a href="https://ngrok.com/docs/api#api-event-sources-update">https://ngrok.com/docs/api#api-event-sources-update</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/eventsources/update">https://ngrok.com/docs/api-reference/eventsources/update</a>.
      *
      * @param subscriptionId The unique identifier for the Event Subscription that this Event Source is attached to.
      * @param type Type of event for which an event subscription will trigger

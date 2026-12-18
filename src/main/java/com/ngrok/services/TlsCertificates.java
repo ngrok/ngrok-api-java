@@ -20,7 +20,7 @@ import java.util.stream.Stream;
  *  provisioned by ngrok automatically for domains on which you have enabled
  *  automated certificate provisioning.
  *
- * See also <a href="https://ngrok.com/docs/api#api-tls-certificates">https://ngrok.com/docs/api#api-tls-certificates</a>.
+ * See also <a href="https://ngrok.com/docs/api-reference/tlscertificates">https://ngrok.com/docs/api-reference/tlscertificates</a>.
  */
 public class TlsCertificates {
     private final NgrokApiClient apiClient;
@@ -135,7 +135,7 @@ public class TlsCertificates {
     /**
      * Upload a new TLS certificate
      *
-     * See also <a href="https://ngrok.com/docs/api#api-tls-certificates-create">https://ngrok.com/docs/api#api-tls-certificates-create</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/tlscertificates/create">https://ngrok.com/docs/api-reference/tlscertificates/create</a>.
      *
      * @param certificatePem chain of PEM-encoded certificates, leaf first. See <a href="https://ngrok.com/docs/cloud-edge/endpoints#certificate-chains">Certificate Bundles</a>.
      * @param privateKeyPem private key for the TLS certificate, PEM-encoded. See <a href="https://ngrok.com/docs/cloud-edge/endpoints#private-keys">Private Keys</a>.
@@ -195,7 +195,7 @@ public class TlsCertificates {
     /**
      * Delete a TLS certificate
      *
-     * See also <a href="https://ngrok.com/docs/api#api-tls-certificates-delete">https://ngrok.com/docs/api#api-tls-certificates-delete</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/tlscertificates/delete">https://ngrok.com/docs/api-reference/tlscertificates/delete</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -253,7 +253,7 @@ public class TlsCertificates {
     /**
      * Get detailed information about a TLS certificate
      *
-     * See also <a href="https://ngrok.com/docs/api#api-tls-certificates-get">https://ngrok.com/docs/api#api-tls-certificates-get</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/tlscertificates/get">https://ngrok.com/docs/api-reference/tlscertificates/get</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -393,7 +393,7 @@ public class TlsCertificates {
     /**
      * List all TLS certificates on this account
      *
-     * See also <a href="https://ngrok.com/docs/api#api-tls-certificates-list">https://ngrok.com/docs/api#api-tls-certificates-list</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/tlscertificates/list">https://ngrok.com/docs/api-reference/tlscertificates/list</a>.
      *
      * @return a call builder for this API call
      */
@@ -499,7 +499,7 @@ public class TlsCertificates {
     /**
      * Update attributes of a TLS Certificate by ID
      *
-     * See also <a href="https://ngrok.com/docs/api#api-tls-certificates-update">https://ngrok.com/docs/api#api-tls-certificates-update</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/tlscertificates/update">https://ngrok.com/docs/api-reference/tlscertificates/update</a>.
      *
      * @param id the value of the <code>id</code> parameter as a {@link String}
      * @return a call builder for this API call
