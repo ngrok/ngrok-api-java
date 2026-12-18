@@ -17,7 +17,7 @@ import java.util.stream.Stream;
  * A Tunnel Group Backend balances traffic among all online tunnels that match
  *  a label selector.
  *
- * See also <a href="https://ngrok.com/docs/api#api-tunnel-group-backends">https://ngrok.com/docs/api#api-tunnel-group-backends</a>.
+ * See also <a href="https://ngrok.com/docs/api-reference/tunnelgroupbackends">https://ngrok.com/docs/api-reference/tunnelgroupbackends</a>.
  */
 public class TunnelGroupBackends {
     private final NgrokApiClient apiClient;
@@ -88,7 +88,7 @@ public class TunnelGroupBackends {
         }
         
         /**
-         * labels to watch for tunnels on, e.g. app-&gt;foo, dc-&gt;bar
+         * labels to watch for tunnels on, for example app-&gt;foo, dc-&gt;bar
          *
          * @param labels the value of the labels parameter as a {@link java.util.Map} of {@link String} to {@link String}
          * @return the call builder instance
@@ -99,7 +99,7 @@ public class TunnelGroupBackends {
         }
 
         /**
-         * labels to watch for tunnels on, e.g. app-&gt;foo, dc-&gt;bar
+         * labels to watch for tunnels on, for example app-&gt;foo, dc-&gt;bar
          *
          * @param labels the value of the labels parameter as an {@link Optional} of {@link java.util.Map} of {@link String} to {@link String}
          * @return the call builder instance
@@ -146,7 +146,7 @@ public class TunnelGroupBackends {
     /**
      * Create a new TunnelGroup backend
      *
-     * See also <a href="https://ngrok.com/docs/api#api-tunnel-group-backends-create">https://ngrok.com/docs/api#api-tunnel-group-backends-create</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/tunnelgroupbackends/create">https://ngrok.com/docs/api-reference/tunnelgroupbackends/create</a>.
      *
      * @return a call builder for this API call
      */
@@ -200,7 +200,7 @@ public class TunnelGroupBackends {
     /**
      * Delete a TunnelGroup backend by ID.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-tunnel-group-backends-delete">https://ngrok.com/docs/api#api-tunnel-group-backends-delete</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/tunnelgroupbackends/delete">https://ngrok.com/docs/api-reference/tunnelgroupbackends/delete</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -258,7 +258,7 @@ public class TunnelGroupBackends {
     /**
      * Get detailed information about a TunnelGroup backend by ID
      *
-     * See also <a href="https://ngrok.com/docs/api#api-tunnel-group-backends-get">https://ngrok.com/docs/api#api-tunnel-group-backends-get</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/tunnelgroupbackends/get">https://ngrok.com/docs/api-reference/tunnelgroupbackends/get</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -362,7 +362,7 @@ public class TunnelGroupBackends {
     /**
      * List all TunnelGroup backends on this account
      *
-     * See also <a href="https://ngrok.com/docs/api#api-tunnel-group-backends-list">https://ngrok.com/docs/api#api-tunnel-group-backends-list</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/tunnelgroupbackends/list">https://ngrok.com/docs/api-reference/tunnelgroupbackends/list</a>.
      *
      * @return a call builder for this API call
      */
@@ -432,7 +432,7 @@ public class TunnelGroupBackends {
         }
         
         /**
-         * labels to watch for tunnels on, e.g. app-&gt;foo, dc-&gt;bar
+         * labels to watch for tunnels on, for example app-&gt;foo, dc-&gt;bar
          *
          * @param labels the value of the labels parameter as a {@link java.util.Map} of {@link String} to {@link String}
          * @return the call builder instance
@@ -443,7 +443,7 @@ public class TunnelGroupBackends {
         }
 
         /**
-         * labels to watch for tunnels on, e.g. app-&gt;foo, dc-&gt;bar
+         * labels to watch for tunnels on, for example app-&gt;foo, dc-&gt;bar
          *
          * @param labels the value of the labels parameter as an {@link Optional} of {@link java.util.Map} of {@link String} to {@link String}
          * @return the call builder instance
@@ -490,7 +490,7 @@ public class TunnelGroupBackends {
     /**
      * Update TunnelGroup backend by ID
      *
-     * See also <a href="https://ngrok.com/docs/api#api-tunnel-group-backends-update">https://ngrok.com/docs/api#api-tunnel-group-backends-update</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/tunnelgroupbackends/update">https://ngrok.com/docs/api-reference/tunnelgroupbackends/update</a>.
      *
      * @param id the value of the <code>id</code> parameter as a {@link String}
      * @return a call builder for this API call

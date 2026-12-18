@@ -16,7 +16,7 @@ import java.util.stream.Stream;
 /**
  * An API client for {@link EdgeRouteOAuthModule}.
  *
- * See also <a href="https://ngrok.com/docs/api#api-edge-route-o-auth-module">https://ngrok.com/docs/api#api-edge-route-o-auth-module</a>.
+ * See also <a href="https://ngrok.com/docs/api-reference/edgerouteoauthmodule">https://ngrok.com/docs/api-reference/edgerouteoauthmodule</a>.
  */
 public class EdgeRouteOAuthModule {
     private final NgrokApiClient apiClient;
@@ -103,7 +103,7 @@ public class EdgeRouteOAuthModule {
     /**
      * Creates a call builder for the Replace API operation.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-edge-route-o-auth-module-replace">https://ngrok.com/docs/api#api-edge-route-o-auth-module-replace</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/edgerouteoauthmodule/replace">https://ngrok.com/docs/api-reference/edgerouteoauthmodule/replace</a>.
      *
      * @param edgeId the value of the <code>edge_id</code> parameter as a {@link String}
      * @param id the value of the <code>id</code> parameter as a {@link String}
@@ -167,7 +167,7 @@ public class EdgeRouteOAuthModule {
     /**
      * Creates a call builder for the Get API operation.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-edge-route-o-auth-module-get">https://ngrok.com/docs/api#api-edge-route-o-auth-module-get</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/edgerouteoauthmodule/get">https://ngrok.com/docs/api-reference/edgerouteoauthmodule/get</a>.
      *
      * @param edgeId unique identifier of this edge
      * @param id unique identifier of this edge route
@@ -230,7 +230,7 @@ public class EdgeRouteOAuthModule {
     /**
      * Creates a call builder for the Delete API operation.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-edge-route-o-auth-module-delete">https://ngrok.com/docs/api#api-edge-route-o-auth-module-delete</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/edgerouteoauthmodule/delete">https://ngrok.com/docs/api-reference/edgerouteoauthmodule/delete</a>.
      *
      * @param edgeId unique identifier of this edge
      * @param id unique identifier of this edge route

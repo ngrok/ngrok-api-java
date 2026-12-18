@@ -51,7 +51,7 @@ public class EndpointTrafficPolicy {
         }
 
         /**
-         * the traffic policy that should be applied to the traffic on your endpoint.
+         * the Traffic Policy that should be applied to the traffic on your endpoint.
          *
          * @param value the value of the <code>value</code> parameter as a {@link String}
          * @return this builder instance
@@ -62,7 +62,7 @@ public class EndpointTrafficPolicy {
         }
 
         /**
-         * the traffic policy that should be applied to the traffic on your endpoint.
+         * the Traffic Policy that should be applied to the traffic on your endpoint.
          *
          * @param value the value of the <code>value</code> parameter as a {@link String}, wrapped in an {@link Optional}
          * @return this builder instance
@@ -107,7 +107,7 @@ public class EndpointTrafficPolicy {
      * Creates a new instance of {@link EndpointTrafficPolicy}.
      *
      * @param enabled <code>true</code> if the module will be applied to traffic, <code>false</code> to disable. default <code>true</code> if unspecified
-     * @param value the traffic policy that should be applied to the traffic on your endpoint.
+     * @param value the Traffic Policy that should be applied to the traffic on your endpoint.
      */
     @JsonCreator
     private EndpointTrafficPolicy(
@@ -129,7 +129,7 @@ public class EndpointTrafficPolicy {
     }
 
     /**
-     * the traffic policy that should be applied to the traffic on your endpoint.
+     * the Traffic Policy that should be applied to the traffic on your endpoint.
      *
      * @return the value of the property as a {@link String}
      */

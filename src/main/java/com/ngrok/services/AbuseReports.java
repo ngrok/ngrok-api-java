@@ -17,7 +17,7 @@ import java.util.stream.Stream;
  * Abuse Reports allow you to submit take-down requests for URLs hosted by
  *  ngrok that violate ngrok&#39;s terms of service.
  *
- * See also <a href="https://ngrok.com/docs/api#api-abuse-reports">https://ngrok.com/docs/api#api-abuse-reports</a>.
+ * See also <a href="https://ngrok.com/docs/api-reference/abusereports">https://ngrok.com/docs/api-reference/abusereports</a>.
  */
 public class AbuseReports {
     private final NgrokApiClient apiClient;
@@ -100,11 +100,11 @@ public class AbuseReports {
     }
 
     /**
-     * Creates a new abuse report which will be reviewed by our system and abuse
+     * Creates a new abuse report which will be reviewed by the ngrok abuse system and
      * response team. This API is only available to authorized accounts. Contact
      * abuse@ngrok.com to request access
      *
-     * See also <a href="https://ngrok.com/docs/api#api-abuse-reports-create">https://ngrok.com/docs/api#api-abuse-reports-create</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/abusereports/create">https://ngrok.com/docs/api-reference/abusereports/create</a>.
      *
      * @param urls a list of URLs containing suspected abusive content
      * @return a call builder for this API call
@@ -162,7 +162,7 @@ public class AbuseReports {
     /**
      * Get the detailed status of abuse report by ID.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-abuse-reports-get">https://ngrok.com/docs/api#api-abuse-reports-get</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/abusereports/get">https://ngrok.com/docs/api-reference/abusereports/get</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call

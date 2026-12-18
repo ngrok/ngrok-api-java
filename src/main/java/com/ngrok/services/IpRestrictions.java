@@ -21,7 +21,7 @@ import java.util.stream.Stream;
  *  requests, log in to the dashboard, start ngrok agents, and connect to your
  *  public-facing endpoints.
  *
- * See also <a href="https://ngrok.com/docs/api#api-ip-restrictions">https://ngrok.com/docs/api#api-ip-restrictions</a>.
+ * See also <a href="https://ngrok.com/docs/api-reference/iprestrictions">https://ngrok.com/docs/api-reference/iprestrictions</a>.
  */
 public class IpRestrictions {
     private final NgrokApiClient apiClient;
@@ -162,7 +162,7 @@ public class IpRestrictions {
     /**
      * Create a new IP restriction
      *
-     * See also <a href="https://ngrok.com/docs/api#api-ip-restrictions-create">https://ngrok.com/docs/api#api-ip-restrictions-create</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/iprestrictions/create">https://ngrok.com/docs/api-reference/iprestrictions/create</a>.
      *
      * @param type the type of IP restriction. this defines what traffic will be restricted with the attached policies. four values are currently supported: <code>dashboard</code>, <code>api</code>, <code>agent</code>, and <code>endpoints</code>
      * @param ipPolicyIds the set of IP policy identifiers that are used to enforce the restriction
@@ -222,7 +222,7 @@ public class IpRestrictions {
     /**
      * Delete an IP restriction
      *
-     * See also <a href="https://ngrok.com/docs/api#api-ip-restrictions-delete">https://ngrok.com/docs/api#api-ip-restrictions-delete</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/iprestrictions/delete">https://ngrok.com/docs/api-reference/iprestrictions/delete</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -280,7 +280,7 @@ public class IpRestrictions {
     /**
      * Get detailed information about an IP restriction
      *
-     * See also <a href="https://ngrok.com/docs/api#api-ip-restrictions-get">https://ngrok.com/docs/api#api-ip-restrictions-get</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/iprestrictions/get">https://ngrok.com/docs/api-reference/iprestrictions/get</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -420,7 +420,7 @@ public class IpRestrictions {
     /**
      * List all IP restrictions on this account
      *
-     * See also <a href="https://ngrok.com/docs/api#api-ip-restrictions-list">https://ngrok.com/docs/api#api-ip-restrictions-list</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/iprestrictions/list">https://ngrok.com/docs/api-reference/iprestrictions/list</a>.
      *
      * @return a call builder for this API call
      */
@@ -576,7 +576,7 @@ public class IpRestrictions {
     /**
      * Update attributes of an IP restriction by ID
      *
-     * See also <a href="https://ngrok.com/docs/api#api-ip-restrictions-update">https://ngrok.com/docs/api#api-ip-restrictions-update</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/iprestrictions/update">https://ngrok.com/docs/api-reference/iprestrictions/update</a>.
      *
      * @param id the value of the <code>id</code> parameter as a {@link String}
      * @return a call builder for this API call

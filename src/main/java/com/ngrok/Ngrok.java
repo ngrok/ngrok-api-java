@@ -47,7 +47,7 @@ public class Ngrok {
      * Abuse Reports allow you to submit take-down requests for URLs hosted by
      *  ngrok that violate ngrok&#39;s terms of service.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-abuse-reports">https://ngrok.com/docs/api#api-abuse-reports</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/abusereports">https://ngrok.com/docs/api-reference/abusereports</a>.
      *
      * @return a service client
      */
@@ -56,9 +56,24 @@ public class Ngrok {
     }
     
     /**
+     * Access tokens are scoped bearer credentials for the ngrok agent, the ngrok
+     *  API, and the ngrok MCP server. A token acts as its owner, a user or a
+     *  service user, and can use only its scopes, and only while the owner&#39;s
+     *  current role still grants them. The token value is returned only when it
+     *  is created; store it securely.
+     *
+     * See also <a href="https://ngrok.com/docs/api-reference/personalaccesstokens">https://ngrok.com/docs/api-reference/personalaccesstokens</a>.
+     *
+     * @return a service client
+     */
+    public PersonalAccessTokens personalAccessTokens() {
+        return new PersonalAccessTokens(this.apiClient);
+    }
+    
+    /**
      * Creates a service client for AgentIngresses.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-agent-ingresses">https://ngrok.com/docs/api#api-agent-ingresses</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/agentingresses">https://ngrok.com/docs/api-reference/agentingresses</a>.
      *
      * @return a service client
      */
@@ -72,11 +87,11 @@ public class Ngrok {
      *  API</a>. You may use the API itself
      *  to provision and manage API Keys but you&#39;ll need to provision your first
      * API
-     *  key from the <a href="https://dashboard.ngrok.com/api/keys">API Keys page</a>
+     *  key from the <a href="https://dashboard.ngrok.com/api-keys">API Keys page</a>
      * on your
      *  ngrok.com dashboard.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-api-keys">https://ngrok.com/docs/api#api-api-keys</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/apikeys">https://ngrok.com/docs/api-reference/apikeys</a>.
      *
      * @return a service client
      */
@@ -87,7 +102,7 @@ public class Ngrok {
     /**
      * Creates a service client for ApplicationSessions.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-application-sessions">https://ngrok.com/docs/api#api-application-sessions</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/applicationsessions">https://ngrok.com/docs/api-reference/applicationsessions</a>.
      *
      * @return a service client
      */
@@ -98,7 +113,7 @@ public class Ngrok {
     /**
      * Creates a service client for ApplicationUsers.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-application-users">https://ngrok.com/docs/api#api-application-users</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/applicationusers">https://ngrok.com/docs/api-reference/applicationusers</a>.
      *
      * @return a service client
      */
@@ -111,7 +126,7 @@ public class Ngrok {
      *  sessions that are running and connected to the ngrok service. Each tunnel
      *  session can include one or more Tunnels.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-tunnel-sessions">https://ngrok.com/docs/api#api-tunnel-sessions</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/tunnelsessions">https://ngrok.com/docs/api-reference/tunnelsessions</a>.
      *
      * @return a service client
      */
@@ -122,7 +137,7 @@ public class Ngrok {
     /**
      * Creates a service client for BotUsers.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-bot-users">https://ngrok.com/docs/api#api-bot-users</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/botusers">https://ngrok.com/docs/api-reference/botusers</a>.
      *
      * @return a service client
      */
@@ -137,7 +152,7 @@ public class Ngrok {
      *  this CA. Certificate Authorities  are used only for mTLS validation only and
      *  thus a private key is not included in the resource.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-certificate-authorities">https://ngrok.com/docs/api#api-certificate-authorities</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/certificateauthorities">https://ngrok.com/docs/api-reference/certificateauthorities</a>.
      *
      * @return a service client
      */
@@ -152,7 +167,7 @@ public class Ngrok {
      * <code>ngrok.yml</code>
      *  configuration file with the <code>authtoken</code> property.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-credentials">https://ngrok.com/docs/api#api-credentials</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/credentials">https://ngrok.com/docs/api-reference/credentials</a>.
      *
      * @return a service client
      */
@@ -165,7 +180,7 @@ public class Ngrok {
      *  which define what tunnel or edge is used to serve a hostport.
      *  Only active endpoints associated with a tunnel or backend are returned.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-endpoints">https://ngrok.com/docs/api#api-endpoints</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/endpoints">https://ngrok.com/docs/api-reference/endpoints</a>.
      *
      * @return a service client
      */
@@ -176,7 +191,7 @@ public class Ngrok {
     /**
      * Creates a service client for EventDestinations.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-event-destinations">https://ngrok.com/docs/api#api-event-destinations</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/eventdestinations">https://ngrok.com/docs/api-reference/eventdestinations</a>.
      *
      * @return a service client
      */
@@ -187,7 +202,7 @@ public class Ngrok {
     /**
      * Creates a service client for EventSubscriptions.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-event-subscriptions">https://ngrok.com/docs/api#api-event-subscriptions</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/eventsubscriptions">https://ngrok.com/docs/api-reference/eventsubscriptions</a>.
      *
      * @return a service client
      */
@@ -198,7 +213,7 @@ public class Ngrok {
     /**
      * Creates a service client for EventSources.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-event-sources">https://ngrok.com/docs/api#api-event-sources</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/eventsources">https://ngrok.com/docs/api-reference/eventsources</a>.
      *
      * @return a service client
      */
@@ -213,7 +228,7 @@ public class Ngrok {
      *  Policy module. They can also be used with IP Restrictions to control source
      *  IP ranges that can start tunnel sessions and connect to the API and dashboard.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-ip-policies">https://ngrok.com/docs/api#api-ip-policies</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/ippolicies">https://ngrok.com/docs/api-reference/ippolicies</a>.
      *
      * @return a service client
      */
@@ -225,7 +240,7 @@ public class Ngrok {
      * IP Policy Rules are the IPv4 or IPv6 CIDRs entries that
      *  make up an IP Policy.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-ip-policy-rules">https://ngrok.com/docs/api#api-ip-policy-rules</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/ippolicyrules">https://ngrok.com/docs/api-reference/ippolicyrules</a>.
      *
      * @return a service client
      */
@@ -241,7 +256,7 @@ public class Ngrok {
      *  requests, log in to the dashboard, start ngrok agents, and connect to your
      *  public-facing endpoints.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-ip-restrictions">https://ngrok.com/docs/api#api-ip-restrictions</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/iprestrictions">https://ngrok.com/docs/api-reference/iprestrictions</a>.
      *
      * @return a service client
      */
@@ -254,7 +269,7 @@ public class Ngrok {
      *  TCP address hostnames and ports are assigned by ngrok, they cannot be
      *  chosen.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-reserved-addrs">https://ngrok.com/docs/api#api-reserved-addrs</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/reservedaddrs">https://ngrok.com/docs/api-reference/reservedaddrs</a>.
      *
      * @return a service client
      */
@@ -264,11 +279,11 @@ public class Ngrok {
     
     /**
      * Reserved Domains are hostnames that you can listen for traffic on. Domains
-     *  can be used to listen for http, https or tls traffic. You may use a domain
+     *  can be used to listen for http, https, or tls traffic. You may use a domain
      *  that you own by creating a CNAME record specified in the returned resource.
      *  This CNAME record points traffic for that domain to ngrok&#39;s edge servers.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-reserved-domains">https://ngrok.com/docs/api#api-reserved-domains</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/reserveddomains">https://ngrok.com/docs/api-reference/reserveddomains</a>.
      *
      * @return a service client
      */
@@ -280,7 +295,7 @@ public class Ngrok {
      * Secrets is an api service for securely storing and managing sensitive data such
      * as secrets, credentials, and tokens.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-secrets">https://ngrok.com/docs/api#api-secrets</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/secrets">https://ngrok.com/docs/api-reference/secrets</a>.
      *
      * @return a service client
      */
@@ -291,7 +306,7 @@ public class Ngrok {
     /**
      * Creates a service client for ServiceUsers.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-service-users">https://ngrok.com/docs/api#api-service-users</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/serviceusers">https://ngrok.com/docs/api-reference/serviceusers</a>.
      *
      * @return a service client
      */
@@ -303,7 +318,7 @@ public class Ngrok {
      * An SSH Certificate Authority is a pair of an SSH Certificate and its private
      *  key that can be used to sign other SSH host and user certificates.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-ssh-certificate-authorities">https://ngrok.com/docs/api#api-ssh-certificate-authorities</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/sshcertificateauthorities">https://ngrok.com/docs/api-reference/sshcertificateauthorities</a>.
      *
      * @return a service client
      */
@@ -315,7 +330,7 @@ public class Ngrok {
      * SSH Credentials are SSH public keys that can be used to start SSH tunnels
      *  via the ngrok SSH tunnel gateway.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-ssh-credentials">https://ngrok.com/docs/api#api-ssh-credentials</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/sshcredentials">https://ngrok.com/docs/api-reference/sshcredentials</a>.
      *
      * @return a service client
      */
@@ -328,7 +343,7 @@ public class Ngrok {
      *  server to assert its authenticity to connecting SSH clients who trust the
      *  SSH Certificate Authority that was used to sign the certificate.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-ssh-host-certificates">https://ngrok.com/docs/api#api-ssh-host-certificates</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/sshhostcertificates">https://ngrok.com/docs/api-reference/sshhostcertificates</a>.
      *
      * @return a service client
      */
@@ -341,7 +356,7 @@ public class Ngrok {
      *  server to authenticate their connection. The SSH server must trust the SSH
      *  Certificate Authority used to sign the certificate.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-ssh-user-certificates">https://ngrok.com/docs/api#api-ssh-user-certificates</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/sshusercertificates">https://ngrok.com/docs/api-reference/sshusercertificates</a>.
      *
      * @return a service client
      */
@@ -356,7 +371,7 @@ public class Ngrok {
      *  provisioned by ngrok automatically for domains on which you have enabled
      *  automated certificate provisioning.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-tls-certificates">https://ngrok.com/docs/api#api-tls-certificates</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/tlscertificates">https://ngrok.com/docs/api-reference/tlscertificates</a>.
      *
      * @return a service client
      */
@@ -368,7 +383,7 @@ public class Ngrok {
      * Tunnels provide endpoints to access services exposed by a running ngrok
      *  agent tunnel session or an SSH reverse tunnel session.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-tunnels">https://ngrok.com/docs/api#api-tunnels</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/tunnels">https://ngrok.com/docs/api-reference/tunnels</a>.
      *
      * @return a service client
      */
@@ -380,7 +395,7 @@ public class Ngrok {
      * Vaults is an api service for securely storing and managing sensitive data such
      * as secrets, credentials, and tokens.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-vaults">https://ngrok.com/docs/api#api-vaults</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/vaults">https://ngrok.com/docs/api-reference/vaults</a>.
      *
      * @return a service client
      */
@@ -427,7 +442,7 @@ public class Ngrok {
          *  is offline or no connection can be established, ngrok attempts to connect to
          *  the next backend in the list until one is successful.
          *
-         * See also <a href="https://ngrok.com/docs/api#api-failover-backends">https://ngrok.com/docs/api#api-failover-backends</a>
+         * See also <a href="https://ngrok.com/docs/api-reference/failoverbackends">https://ngrok.com/docs/api-reference/failoverbackends</a>
          *
          * @return a service client
          */
@@ -438,7 +453,7 @@ public class Ngrok {
         /**
          * Creates a service client for {@link HttpResponseBackends}.
          *
-         * See also <a href="https://ngrok.com/docs/api#api-http-response-backends">https://ngrok.com/docs/api#api-http-response-backends</a>
+         * See also <a href="https://ngrok.com/docs/api-reference/httpresponsebackends">https://ngrok.com/docs/api-reference/httpresponsebackends</a>
          *
          * @return a service client
          */
@@ -450,7 +465,7 @@ public class Ngrok {
          * A static backend sends traffic to a TCP address (hostname and port) that
          *  is reachable on the public internet.
          *
-         * See also <a href="https://ngrok.com/docs/api#api-static-backends">https://ngrok.com/docs/api#api-static-backends</a>
+         * See also <a href="https://ngrok.com/docs/api-reference/staticbackends">https://ngrok.com/docs/api-reference/staticbackends</a>
          *
          * @return a service client
          */
@@ -462,7 +477,7 @@ public class Ngrok {
          * A Tunnel Group Backend balances traffic among all online tunnels that match
          *  a label selector.
          *
-         * See also <a href="https://ngrok.com/docs/api#api-tunnel-group-backends">https://ngrok.com/docs/api#api-tunnel-group-backends</a>
+         * See also <a href="https://ngrok.com/docs/api-reference/tunnelgroupbackends">https://ngrok.com/docs/api-reference/tunnelgroupbackends</a>
          *
          * @return a service client
          */
@@ -476,7 +491,7 @@ public class Ngrok {
          *  traffic is calculated by dividing a backend&#39;s weight by the sum of all
          *  weights.
          *
-         * See also <a href="https://ngrok.com/docs/api#api-weighted-backends">https://ngrok.com/docs/api#api-weighted-backends</a>
+         * See also <a href="https://ngrok.com/docs/api-reference/weightedbackends">https://ngrok.com/docs/api-reference/weightedbackends</a>
          *
          * @return a service client
          */
@@ -494,7 +509,7 @@ public class Ngrok {
         /**
          * Creates a service client for {@link EdgesHttpsRoutes}.
          *
-         * See also <a href="https://ngrok.com/docs/api#api-edges-https-routes">https://ngrok.com/docs/api#api-edges-https-routes</a>
+         * See also <a href="https://ngrok.com/docs/api-reference/edgeshttpsroutes">https://ngrok.com/docs/api-reference/edgeshttpsroutes</a>
          *
          * @return a service client
          */
@@ -505,7 +520,7 @@ public class Ngrok {
         /**
          * Creates a service client for {@link EdgesHttps}.
          *
-         * See also <a href="https://ngrok.com/docs/api#api-edges-https">https://ngrok.com/docs/api#api-edges-https</a>
+         * See also <a href="https://ngrok.com/docs/api-reference/edgeshttps">https://ngrok.com/docs/api-reference/edgeshttps</a>
          *
          * @return a service client
          */
@@ -516,7 +531,7 @@ public class Ngrok {
         /**
          * Creates a service client for {@link EdgesTcp}.
          *
-         * See also <a href="https://ngrok.com/docs/api#api-edges-tcp">https://ngrok.com/docs/api#api-edges-tcp</a>
+         * See also <a href="https://ngrok.com/docs/api-reference/edgestcp">https://ngrok.com/docs/api-reference/edgestcp</a>
          *
          * @return a service client
          */
@@ -527,7 +542,7 @@ public class Ngrok {
         /**
          * Creates a service client for {@link EdgesTls}.
          *
-         * See also <a href="https://ngrok.com/docs/api#api-edges-tls">https://ngrok.com/docs/api#api-edges-tls</a>
+         * See also <a href="https://ngrok.com/docs/api-reference/edgestls">https://ngrok.com/docs/api-reference/edgestls</a>
          *
          * @return a service client
          */
@@ -545,7 +560,7 @@ public class Ngrok {
         /**
          * Creates a service client for {@link HttpsEdgeMutualTlsModule}.
          *
-         * See also <a href="https://ngrok.com/docs/api#api-https-edge-mutual-tls-module">https://ngrok.com/docs/api#api-https-edge-mutual-tls-module</a>
+         * See also <a href="https://ngrok.com/docs/api-reference/httpsedgemutualtlsmodule">https://ngrok.com/docs/api-reference/httpsedgemutualtlsmodule</a>
          *
          * @return a service client
          */
@@ -556,7 +571,7 @@ public class Ngrok {
         /**
          * Creates a service client for {@link HttpsEdgeTlsTerminationModule}.
          *
-         * See also <a href="https://ngrok.com/docs/api#api-https-edge-tls-termination-module">https://ngrok.com/docs/api#api-https-edge-tls-termination-module</a>
+         * See also <a href="https://ngrok.com/docs/api-reference/httpsedgetlsterminationmodule">https://ngrok.com/docs/api-reference/httpsedgetlsterminationmodule</a>
          *
          * @return a service client
          */
@@ -567,7 +582,7 @@ public class Ngrok {
         /**
          * Creates a service client for {@link EdgeRouteBackendModule}.
          *
-         * See also <a href="https://ngrok.com/docs/api#api-edge-route-backend-module">https://ngrok.com/docs/api#api-edge-route-backend-module</a>
+         * See also <a href="https://ngrok.com/docs/api-reference/edgeroutebackendmodule">https://ngrok.com/docs/api-reference/edgeroutebackendmodule</a>
          *
          * @return a service client
          */
@@ -578,7 +593,7 @@ public class Ngrok {
         /**
          * Creates a service client for {@link EdgeRouteIpRestrictionModule}.
          *
-         * See also <a href="https://ngrok.com/docs/api#api-edge-route-ip-restriction-module">https://ngrok.com/docs/api#api-edge-route-ip-restriction-module</a>
+         * See also <a href="https://ngrok.com/docs/api-reference/edgerouteiprestrictionmodule">https://ngrok.com/docs/api-reference/edgerouteiprestrictionmodule</a>
          *
          * @return a service client
          */
@@ -589,7 +604,7 @@ public class Ngrok {
         /**
          * Creates a service client for {@link EdgeRouteRequestHeadersModule}.
          *
-         * See also <a href="https://ngrok.com/docs/api#api-edge-route-request-headers-module">https://ngrok.com/docs/api#api-edge-route-request-headers-module</a>
+         * See also <a href="https://ngrok.com/docs/api-reference/edgerouterequestheadersmodule">https://ngrok.com/docs/api-reference/edgerouterequestheadersmodule</a>
          *
          * @return a service client
          */
@@ -600,7 +615,7 @@ public class Ngrok {
         /**
          * Creates a service client for {@link EdgeRouteResponseHeadersModule}.
          *
-         * See also <a href="https://ngrok.com/docs/api#api-edge-route-response-headers-module">https://ngrok.com/docs/api#api-edge-route-response-headers-module</a>
+         * See also <a href="https://ngrok.com/docs/api-reference/edgerouteresponseheadersmodule">https://ngrok.com/docs/api-reference/edgerouteresponseheadersmodule</a>
          *
          * @return a service client
          */
@@ -611,7 +626,7 @@ public class Ngrok {
         /**
          * Creates a service client for {@link EdgeRouteCompressionModule}.
          *
-         * See also <a href="https://ngrok.com/docs/api#api-edge-route-compression-module">https://ngrok.com/docs/api#api-edge-route-compression-module</a>
+         * See also <a href="https://ngrok.com/docs/api-reference/edgeroutecompressionmodule">https://ngrok.com/docs/api-reference/edgeroutecompressionmodule</a>
          *
          * @return a service client
          */
@@ -622,7 +637,7 @@ public class Ngrok {
         /**
          * Creates a service client for {@link EdgeRouteCircuitBreakerModule}.
          *
-         * See also <a href="https://ngrok.com/docs/api#api-edge-route-circuit-breaker-module">https://ngrok.com/docs/api#api-edge-route-circuit-breaker-module</a>
+         * See also <a href="https://ngrok.com/docs/api-reference/edgeroutecircuitbreakermodule">https://ngrok.com/docs/api-reference/edgeroutecircuitbreakermodule</a>
          *
          * @return a service client
          */
@@ -633,7 +648,7 @@ public class Ngrok {
         /**
          * Creates a service client for {@link EdgeRouteWebhookVerificationModule}.
          *
-         * See also <a href="https://ngrok.com/docs/api#api-edge-route-webhook-verification-module">https://ngrok.com/docs/api#api-edge-route-webhook-verification-module</a>
+         * See also <a href="https://ngrok.com/docs/api-reference/edgeroutewebhookverificationmodule">https://ngrok.com/docs/api-reference/edgeroutewebhookverificationmodule</a>
          *
          * @return a service client
          */
@@ -644,7 +659,7 @@ public class Ngrok {
         /**
          * Creates a service client for {@link EdgeRouteOAuthModule}.
          *
-         * See also <a href="https://ngrok.com/docs/api#api-edge-route-o-auth-module">https://ngrok.com/docs/api#api-edge-route-o-auth-module</a>
+         * See also <a href="https://ngrok.com/docs/api-reference/edgerouteoauthmodule">https://ngrok.com/docs/api-reference/edgerouteoauthmodule</a>
          *
          * @return a service client
          */
@@ -655,7 +670,7 @@ public class Ngrok {
         /**
          * Creates a service client for {@link EdgeRouteSamlModule}.
          *
-         * See also <a href="https://ngrok.com/docs/api#api-edge-route-saml-module">https://ngrok.com/docs/api#api-edge-route-saml-module</a>
+         * See also <a href="https://ngrok.com/docs/api-reference/edgeroutesamlmodule">https://ngrok.com/docs/api-reference/edgeroutesamlmodule</a>
          *
          * @return a service client
          */
@@ -666,7 +681,7 @@ public class Ngrok {
         /**
          * Creates a service client for {@link EdgeRouteOidcModule}.
          *
-         * See also <a href="https://ngrok.com/docs/api#api-edge-route-oidc-module">https://ngrok.com/docs/api#api-edge-route-oidc-module</a>
+         * See also <a href="https://ngrok.com/docs/api-reference/edgerouteoidcmodule">https://ngrok.com/docs/api-reference/edgerouteoidcmodule</a>
          *
          * @return a service client
          */
@@ -677,7 +692,7 @@ public class Ngrok {
         /**
          * Creates a service client for {@link EdgeRouteWebsocketTcpConverterModule}.
          *
-         * See also <a href="https://ngrok.com/docs/api#api-edge-route-websocket-tcp-converter-module">https://ngrok.com/docs/api#api-edge-route-websocket-tcp-converter-module</a>
+         * See also <a href="https://ngrok.com/docs/api-reference/edgeroutewebsockettcpconvertermodule">https://ngrok.com/docs/api-reference/edgeroutewebsockettcpconvertermodule</a>
          *
          * @return a service client
          */
@@ -688,7 +703,7 @@ public class Ngrok {
         /**
          * Creates a service client for {@link EdgeRouteUserAgentFilterModule}.
          *
-         * See also <a href="https://ngrok.com/docs/api#api-edge-route-user-agent-filter-module">https://ngrok.com/docs/api#api-edge-route-user-agent-filter-module</a>
+         * See also <a href="https://ngrok.com/docs/api-reference/edgerouteuseragentfiltermodule">https://ngrok.com/docs/api-reference/edgerouteuseragentfiltermodule</a>
          *
          * @return a service client
          */
@@ -699,7 +714,7 @@ public class Ngrok {
         /**
          * Creates a service client for {@link EdgeRouteTrafficPolicyModule}.
          *
-         * See also <a href="https://ngrok.com/docs/api#api-edge-route-traffic-policy-module">https://ngrok.com/docs/api#api-edge-route-traffic-policy-module</a>
+         * See also <a href="https://ngrok.com/docs/api-reference/edgeroutetrafficpolicymodule">https://ngrok.com/docs/api-reference/edgeroutetrafficpolicymodule</a>
          *
          * @return a service client
          */
@@ -710,7 +725,7 @@ public class Ngrok {
         /**
          * Creates a service client for {@link TcpEdgeBackendModule}.
          *
-         * See also <a href="https://ngrok.com/docs/api#api-tcp-edge-backend-module">https://ngrok.com/docs/api#api-tcp-edge-backend-module</a>
+         * See also <a href="https://ngrok.com/docs/api-reference/tcpedgebackendmodule">https://ngrok.com/docs/api-reference/tcpedgebackendmodule</a>
          *
          * @return a service client
          */
@@ -721,7 +736,7 @@ public class Ngrok {
         /**
          * Creates a service client for {@link TcpEdgeIpRestrictionModule}.
          *
-         * See also <a href="https://ngrok.com/docs/api#api-tcp-edge-ip-restriction-module">https://ngrok.com/docs/api#api-tcp-edge-ip-restriction-module</a>
+         * See also <a href="https://ngrok.com/docs/api-reference/tcpedgeiprestrictionmodule">https://ngrok.com/docs/api-reference/tcpedgeiprestrictionmodule</a>
          *
          * @return a service client
          */
@@ -732,7 +747,7 @@ public class Ngrok {
         /**
          * Creates a service client for {@link TcpEdgeTrafficPolicyModule}.
          *
-         * See also <a href="https://ngrok.com/docs/api#api-tcp-edge-traffic-policy-module">https://ngrok.com/docs/api#api-tcp-edge-traffic-policy-module</a>
+         * See also <a href="https://ngrok.com/docs/api-reference/tcpedgetrafficpolicymodule">https://ngrok.com/docs/api-reference/tcpedgetrafficpolicymodule</a>
          *
          * @return a service client
          */
@@ -743,7 +758,7 @@ public class Ngrok {
         /**
          * Creates a service client for {@link TlsEdgeBackendModule}.
          *
-         * See also <a href="https://ngrok.com/docs/api#api-tls-edge-backend-module">https://ngrok.com/docs/api#api-tls-edge-backend-module</a>
+         * See also <a href="https://ngrok.com/docs/api-reference/tlsedgebackendmodule">https://ngrok.com/docs/api-reference/tlsedgebackendmodule</a>
          *
          * @return a service client
          */
@@ -754,7 +769,7 @@ public class Ngrok {
         /**
          * Creates a service client for {@link TlsEdgeIpRestrictionModule}.
          *
-         * See also <a href="https://ngrok.com/docs/api#api-tls-edge-ip-restriction-module">https://ngrok.com/docs/api#api-tls-edge-ip-restriction-module</a>
+         * See also <a href="https://ngrok.com/docs/api-reference/tlsedgeiprestrictionmodule">https://ngrok.com/docs/api-reference/tlsedgeiprestrictionmodule</a>
          *
          * @return a service client
          */
@@ -765,7 +780,7 @@ public class Ngrok {
         /**
          * Creates a service client for {@link TlsEdgeMutualTlsModule}.
          *
-         * See also <a href="https://ngrok.com/docs/api#api-tls-edge-mutual-tls-module">https://ngrok.com/docs/api#api-tls-edge-mutual-tls-module</a>
+         * See also <a href="https://ngrok.com/docs/api-reference/tlsedgemutualtlsmodule">https://ngrok.com/docs/api-reference/tlsedgemutualtlsmodule</a>
          *
          * @return a service client
          */
@@ -776,7 +791,7 @@ public class Ngrok {
         /**
          * Creates a service client for {@link TlsEdgeTlsTerminationModule}.
          *
-         * See also <a href="https://ngrok.com/docs/api#api-tls-edge-tls-termination-module">https://ngrok.com/docs/api#api-tls-edge-tls-termination-module</a>
+         * See also <a href="https://ngrok.com/docs/api-reference/tlsedgetlsterminationmodule">https://ngrok.com/docs/api-reference/tlsedgetlsterminationmodule</a>
          *
          * @return a service client
          */
@@ -787,7 +802,7 @@ public class Ngrok {
         /**
          * Creates a service client for {@link TlsEdgeTrafficPolicyModule}.
          *
-         * See also <a href="https://ngrok.com/docs/api#api-tls-edge-traffic-policy-module">https://ngrok.com/docs/api#api-tls-edge-traffic-policy-module</a>
+         * See also <a href="https://ngrok.com/docs/api-reference/tlsedgetrafficpolicymodule">https://ngrok.com/docs/api-reference/tlsedgetrafficpolicymodule</a>
          *
          * @return a service client
          */

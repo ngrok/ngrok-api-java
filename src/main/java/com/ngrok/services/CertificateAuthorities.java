@@ -20,7 +20,7 @@ import java.util.stream.Stream;
  *  this CA. Certificate Authorities  are used only for mTLS validation only and
  *  thus a private key is not included in the resource.
  *
- * See also <a href="https://ngrok.com/docs/api#api-certificate-authorities">https://ngrok.com/docs/api#api-certificate-authorities</a>.
+ * See also <a href="https://ngrok.com/docs/api-reference/certificateauthorities">https://ngrok.com/docs/api-reference/certificateauthorities</a>.
  */
 public class CertificateAuthorities {
     private final NgrokApiClient apiClient;
@@ -133,7 +133,7 @@ public class CertificateAuthorities {
     /**
      * Upload a new Certificate Authority
      *
-     * See also <a href="https://ngrok.com/docs/api#api-certificate-authorities-create">https://ngrok.com/docs/api#api-certificate-authorities-create</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/certificateauthorities/create">https://ngrok.com/docs/api-reference/certificateauthorities/create</a>.
      *
      * @param caPem raw PEM of the Certificate Authority
      * @return a call builder for this API call
@@ -190,7 +190,7 @@ public class CertificateAuthorities {
     /**
      * Delete a Certificate Authority
      *
-     * See also <a href="https://ngrok.com/docs/api#api-certificate-authorities-delete">https://ngrok.com/docs/api#api-certificate-authorities-delete</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/certificateauthorities/delete">https://ngrok.com/docs/api-reference/certificateauthorities/delete</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -248,7 +248,7 @@ public class CertificateAuthorities {
     /**
      * Get detailed information about a certificate authority
      *
-     * See also <a href="https://ngrok.com/docs/api#api-certificate-authorities-get">https://ngrok.com/docs/api#api-certificate-authorities-get</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/certificateauthorities/get">https://ngrok.com/docs/api-reference/certificateauthorities/get</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -388,7 +388,7 @@ public class CertificateAuthorities {
     /**
      * List all Certificate Authority on this account
      *
-     * See also <a href="https://ngrok.com/docs/api#api-certificate-authorities-list">https://ngrok.com/docs/api#api-certificate-authorities-list</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/certificateauthorities/list">https://ngrok.com/docs/api-reference/certificateauthorities/list</a>.
      *
      * @return a call builder for this API call
      */
@@ -496,7 +496,7 @@ public class CertificateAuthorities {
     /**
      * Update attributes of a Certificate Authority by ID
      *
-     * See also <a href="https://ngrok.com/docs/api#api-certificate-authorities-update">https://ngrok.com/docs/api#api-certificate-authorities-update</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/certificateauthorities/update">https://ngrok.com/docs/api-reference/certificateauthorities/update</a>.
      *
      * @param id the value of the <code>id</code> parameter as a {@link String}
      * @return a call builder for this API call

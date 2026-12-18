@@ -16,7 +16,7 @@ import java.util.stream.Stream;
 /**
  * An API client for {@link TcpEdgeTrafficPolicyModule}.
  *
- * See also <a href="https://ngrok.com/docs/api#api-tcp-edge-traffic-policy-module">https://ngrok.com/docs/api#api-tcp-edge-traffic-policy-module</a>.
+ * See also <a href="https://ngrok.com/docs/api-reference/tcpedgetrafficpolicymodule">https://ngrok.com/docs/api-reference/tcpedgetrafficpolicymodule</a>.
  */
 public class TcpEdgeTrafficPolicyModule {
     private final NgrokApiClient apiClient;
@@ -100,7 +100,7 @@ public class TcpEdgeTrafficPolicyModule {
     /**
      * Creates a call builder for the Replace API operation.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-tcp-edge-traffic-policy-module-replace">https://ngrok.com/docs/api#api-tcp-edge-traffic-policy-module-replace</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/tcpedgetrafficpolicymodule/replace">https://ngrok.com/docs/api-reference/tcpedgetrafficpolicymodule/replace</a>.
      *
      * @param id the value of the <code>id</code> parameter as a {@link String}
      * @return a call builder for this API call
@@ -158,7 +158,7 @@ public class TcpEdgeTrafficPolicyModule {
     /**
      * Creates a call builder for the Get API operation.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-tcp-edge-traffic-policy-module-get">https://ngrok.com/docs/api#api-tcp-edge-traffic-policy-module-get</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/tcpedgetrafficpolicymodule/get">https://ngrok.com/docs/api-reference/tcpedgetrafficpolicymodule/get</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -215,7 +215,7 @@ public class TcpEdgeTrafficPolicyModule {
     /**
      * Creates a call builder for the Delete API operation.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-tcp-edge-traffic-policy-module-delete">https://ngrok.com/docs/api#api-tcp-edge-traffic-policy-module-delete</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/tcpedgetrafficpolicymodule/delete">https://ngrok.com/docs/api-reference/tcpedgetrafficpolicymodule/delete</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call

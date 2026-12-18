@@ -23,6 +23,8 @@ public class EventTargetDatadog {
         private Optional<String> ddtags = Optional.empty();
         private Optional<String> service = Optional.empty();
         private Optional<String> ddsite = Optional.empty();
+        private Optional<String> intakeHost = Optional.empty();
+        private Optional<String> authScheme = Optional.empty();
 
         private Builder(
         ) {
@@ -117,6 +119,58 @@ public class EventTargetDatadog {
         }
 
         /**
+         * Hostname of a Datadog-compatible log intake to send events to instead of a
+         * Datadog site, with an optional path prefix such as intake.example.com/dd. Events
+         * go to the /api/v2/logs path after the prefix over HTTPS. Set either this or
+         * ddsite, not both.
+         *
+         * @param intakeHost the value of the <code>intake_host</code> parameter as a {@link String}
+         * @return this builder instance
+         */
+        public Builder intakeHost(final String intakeHost) {
+            this.intakeHost = Optional.of(Objects.requireNonNull(intakeHost, "intakeHost is required"));
+            return this;
+        }
+
+        /**
+         * Hostname of a Datadog-compatible log intake to send events to instead of a
+         * Datadog site, with an optional path prefix such as intake.example.com/dd. Events
+         * go to the /api/v2/logs path after the prefix over HTTPS. Set either this or
+         * ddsite, not both.
+         *
+         * @param intakeHost the value of the <code>intake_host</code> parameter as a {@link String}, wrapped in an {@link Optional}
+         * @return this builder instance
+         */
+        public Builder intakeHost(final Optional<String> intakeHost) {
+            this.intakeHost = Objects.requireNonNull(intakeHost, "intakeHost is required");
+            return this;
+        }
+
+        /**
+         * How to send the API key. dd_api_key (the default) sends the DD-API-KEY header.
+         * bearer sends an Authorization: Bearer header.
+         *
+         * @param authScheme the value of the <code>auth_scheme</code> parameter as a {@link String}
+         * @return this builder instance
+         */
+        public Builder authScheme(final String authScheme) {
+            this.authScheme = Optional.of(Objects.requireNonNull(authScheme, "authScheme is required"));
+            return this;
+        }
+
+        /**
+         * How to send the API key. dd_api_key (the default) sends the DD-API-KEY header.
+         * bearer sends an Authorization: Bearer header.
+         *
+         * @param authScheme the value of the <code>auth_scheme</code> parameter as a {@link String}, wrapped in an {@link Optional}
+         * @return this builder instance
+         */
+        public Builder authScheme(final Optional<String> authScheme) {
+            this.authScheme = Objects.requireNonNull(authScheme, "authScheme is required");
+            return this;
+        }
+
+        /**
          * Constructs the {@link EventTargetDatadog} instance.
          *
          * @return a new {@link EventTargetDatadog}
@@ -126,7 +180,9 @@ public class EventTargetDatadog {
                 this.apiKey,
                 this.ddtags,
                 this.service,
-                this.ddsite
+                this.ddsite,
+                this.intakeHost,
+                this.authScheme
             );
         }
     }
@@ -154,6 +210,12 @@ public class EventTargetDatadog {
     @JsonProperty("ddsite")
     @JsonInclude(value = JsonInclude.Include.NON_ABSENT)
     private final Optional<String> ddsite;
+    @JsonProperty("intake_host")
+    @JsonInclude(value = JsonInclude.Include.NON_ABSENT)
+    private final Optional<String> intakeHost;
+    @JsonProperty("auth_scheme")
+    @JsonInclude(value = JsonInclude.Include.NON_ABSENT)
+    private final Optional<String> authScheme;
 
     /**
      * Creates a new instance of {@link EventTargetDatadog}.
@@ -162,18 +224,24 @@ public class EventTargetDatadog {
      * @param ddtags Tags to send with the event.
      * @param service Service name to send with the event.
      * @param ddsite Datadog site to send event to.
+     * @param intakeHost Hostname of a Datadog-compatible log intake to send events to instead of a Datadog site, with an optional path prefix such as intake.example.com/dd. Events go to the /api/v2/logs path after the prefix over HTTPS. Set either this or ddsite, not both.
+     * @param authScheme How to send the API key. dd_api_key (the default) sends the DD-API-KEY header. bearer sends an Authorization: Bearer header.
      */
     @JsonCreator
     private EventTargetDatadog(
         @JsonProperty("api_key") final Optional<String> apiKey,
         @JsonProperty("ddtags") final Optional<String> ddtags,
         @JsonProperty("service") final Optional<String> service,
-        @JsonProperty("ddsite") final Optional<String> ddsite
+        @JsonProperty("ddsite") final Optional<String> ddsite,
+        @JsonProperty("intake_host") final Optional<String> intakeHost,
+        @JsonProperty("auth_scheme") final Optional<String> authScheme
     ) {
         this.apiKey = apiKey != null ? apiKey : Optional.empty();
         this.ddtags = ddtags != null ? ddtags : Optional.empty();
         this.service = service != null ? service : Optional.empty();
         this.ddsite = ddsite != null ? ddsite : Optional.empty();
+        this.intakeHost = intakeHost != null ? intakeHost : Optional.empty();
+        this.authScheme = authScheme != null ? authScheme : Optional.empty();
     }
 
     /**
@@ -212,6 +280,28 @@ public class EventTargetDatadog {
         return this.ddsite;
     }
 
+    /**
+     * Hostname of a Datadog-compatible log intake to send events to instead of a
+     * Datadog site, with an optional path prefix such as intake.example.com/dd. Events
+     * go to the /api/v2/logs path after the prefix over HTTPS. Set either this or
+     * ddsite, not both.
+     *
+     * @return the value of the property as a {@link String} wrapped in an {@link Optional}
+     */
+    public Optional<String> getIntakeHost() {
+        return this.intakeHost;
+    }
+
+    /**
+     * How to send the API key. dd_api_key (the default) sends the DD-API-KEY header.
+     * bearer sends an Authorization: Bearer header.
+     *
+     * @return the value of the property as a {@link String} wrapped in an {@link Optional}
+     */
+    public Optional<String> getAuthScheme() {
+        return this.authScheme;
+    }
+
     @Override
     public boolean equals(final Object o) {
         if (this == o) {
@@ -226,7 +316,9 @@ public class EventTargetDatadog {
             this.apiKey.equals(other.apiKey)&&
             this.ddtags.equals(other.ddtags)&&
             this.service.equals(other.service)&&
-            this.ddsite.equals(other.ddsite);
+            this.ddsite.equals(other.ddsite)&&
+            this.intakeHost.equals(other.intakeHost)&&
+            this.authScheme.equals(other.authScheme);
         
     }
 
@@ -236,7 +328,9 @@ public class EventTargetDatadog {
             this.apiKey,
             this.ddtags,
             this.service,
-            this.ddsite
+            this.ddsite,
+            this.intakeHost,
+            this.authScheme
         );
     }
 
@@ -247,6 +341,8 @@ public class EventTargetDatadog {
             "', ddtags='" + this.ddtags.orElse("(null)") +
             "', service='" + this.service.orElse("(null)") +
             "', ddsite='" + this.ddsite.orElse("(null)") +
+            "', intakeHost='" + this.intakeHost.orElse("(null)") +
+            "', authScheme='" + this.authScheme.orElse("(null)") +
             "'}";
     }
 }

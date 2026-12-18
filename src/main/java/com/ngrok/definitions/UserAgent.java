@@ -38,11 +38,11 @@ public class UserAgent {
      * Creates a new instance of {@link UserAgent}.
      *
      * @param raw raw User-Agent request header
-     * @param browserName browser name (e.g. Chrome)
-     * @param browserVersion browser version (e.g. 102)
-     * @param deviceType type of device (e.g. Desktop)
-     * @param osName operating system name (e.g. MacOS)
-     * @param osVersion operating system version (e.g. 10.15.7)
+     * @param browserName browser name (for example, Chrome)
+     * @param browserVersion browser version (for example, 102)
+     * @param deviceType type of device (for example, Desktop)
+     * @param osName operating system name (for example, MacOS)
+     * @param osVersion operating system version (for example, 10.15.7)
      */
     @JsonCreator
     public UserAgent(
@@ -71,7 +71,7 @@ public class UserAgent {
     }
 
     /**
-     * browser name (e.g. Chrome)
+     * browser name (for example, Chrome)
      *
      * @return the value of the property as a {@link String} wrapped in an {@link Optional}
      */
@@ -80,7 +80,7 @@ public class UserAgent {
     }
 
     /**
-     * browser version (e.g. 102)
+     * browser version (for example, 102)
      *
      * @return the value of the property as a {@link String} wrapped in an {@link Optional}
      */
@@ -89,7 +89,7 @@ public class UserAgent {
     }
 
     /**
-     * type of device (e.g. Desktop)
+     * type of device (for example, Desktop)
      *
      * @return the value of the property as a {@link String} wrapped in an {@link Optional}
      */
@@ -98,7 +98,7 @@ public class UserAgent {
     }
 
     /**
-     * operating system name (e.g. MacOS)
+     * operating system name (for example, MacOS)
      *
      * @return the value of the property as a {@link String} wrapped in an {@link Optional}
      */
@@ -107,7 +107,7 @@ public class UserAgent {
     }
 
     /**
-     * operating system version (e.g. 10.15.7)
+     * operating system version (for example, 10.15.7)
      *
      * @return the value of the property as a {@link String} wrapped in an {@link Optional}
      */
