@@ -216,7 +216,6 @@ public class EndpointWebhookValidation {
         return "EndpointWebhookValidation{" +
             "enabled='" + this.enabled.map(Object::toString).orElse("(null)") +
             "', provider='" + this.provider +
-            "', secret='" + this.secret +
             "'}";
     }
 }

@@ -15,11 +15,11 @@ import java.util.stream.Stream;
 
 /**
  * Reserved Domains are hostnames that you can listen for traffic on. Domains
- *  can be used to listen for http, https or tls traffic. You may use a domain
+ *  can be used to listen for http, https, or tls traffic. You may use a domain
  *  that you own by creating a CNAME record specified in the returned resource.
  *  This CNAME record points traffic for that domain to ngrok&#39;s edge servers.
  *
- * See also <a href="https://ngrok.com/docs/api#api-reserved-domains">https://ngrok.com/docs/api#api-reserved-domains</a>.
+ * See also <a href="https://ngrok.com/docs/api-reference/reserveddomains">https://ngrok.com/docs/api-reference/reserveddomains</a>.
  */
 public class ReservedDomains {
     private final NgrokApiClient apiClient;
@@ -74,8 +74,9 @@ public class ReservedDomains {
         /**
          * deprecated: With the launch of the ngrok Global Network domains traffic is now
          * handled globally. This field applied only to endpoints. Note that agents may
-         * still connect to specific regions. Optional, null by default. (au, eu, ap, us,
-         * jp, in, sa)
+         * still connect to specific regions. Optional, null by default. (<code>au</code>,
+         * <code>eu</code>, <code>ap</code>, <code>us</code>, <code>jp</code>,
+         * <code>in</code>, <code>sa</code>)
          *
          * @param region the value of the region parameter as a {@link String}
          * @return the call builder instance
@@ -88,8 +89,9 @@ public class ReservedDomains {
         /**
          * deprecated: With the launch of the ngrok Global Network domains traffic is now
          * handled globally. This field applied only to endpoints. Note that agents may
-         * still connect to specific regions. Optional, null by default. (au, eu, ap, us,
-         * jp, in, sa)
+         * still connect to specific regions. Optional, null by default. (<code>au</code>,
+         * <code>eu</code>, <code>ap</code>, <code>us</code>, <code>jp</code>,
+         * <code>in</code>, <code>sa</code>)
          *
          * @param region the value of the region parameter as an {@link Optional} of {@link String}
          * @return the call builder instance
@@ -198,8 +200,7 @@ public class ReservedDomains {
         }
         
         /**
-         * DNS resolver targets configured for the reserved domain, or empty for
-         * &#34;global&#34; resolution.
+         * Region and IP resolution targets configured for the Domain.
          *
          * @param resolvesTo the value of the resolves_to parameter as a {@link java.util.List} of {@link ReservedDomainResolvesToEntry}
          * @return the call builder instance
@@ -210,8 +211,7 @@ public class ReservedDomains {
         }
 
         /**
-         * DNS resolver targets configured for the reserved domain, or empty for
-         * &#34;global&#34; resolution.
+         * Region and IP resolution targets configured for the Domain.
          *
          * @param resolvesTo the value of the resolves_to parameter as an {@link Optional} of {@link java.util.List} of {@link ReservedDomainResolvesToEntry}
          * @return the call builder instance
@@ -238,7 +238,7 @@ public class ReservedDomains {
                     new AbstractMap.SimpleEntry<>("metadata", this.metadata.map(Function.identity())),
                     new AbstractMap.SimpleEntry<>("certificate_id", this.certificateId.map(Function.identity())),
                     new AbstractMap.SimpleEntry<>("certificate_management_policy", this.certificateManagementPolicy.map(Function.identity())),
-                    new AbstractMap.SimpleEntry<>("resolves_to", Optional.of(this.resolvesTo).filter(resolvesTo -> !resolvesTo.isEmpty()).map(Function.identity()))
+                    new AbstractMap.SimpleEntry<>("resolves_to", this.resolvesTo.map(Function.identity()))
                 ),
                 Optional.of(ReservedDomain.class)
             );
@@ -262,7 +262,7 @@ public class ReservedDomains {
     /**
      * Create a new reserved domain.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-reserved-domains-create">https://ngrok.com/docs/api#api-reserved-domains-create</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/reserveddomains/create">https://ngrok.com/docs/api-reference/reserveddomains/create</a>.
      *
      * @return a call builder for this API call
      */
@@ -316,7 +316,7 @@ public class ReservedDomains {
     /**
      * Delete a reserved domain.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-reserved-domains-delete">https://ngrok.com/docs/api#api-reserved-domains-delete</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/reserveddomains/delete">https://ngrok.com/docs/api-reference/reserveddomains/delete</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -374,7 +374,7 @@ public class ReservedDomains {
     /**
      * Get the details of a reserved domain.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-reserved-domains-get">https://ngrok.com/docs/api#api-reserved-domains-get</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/reserveddomains/get">https://ngrok.com/docs/api-reference/reserveddomains/get</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -514,7 +514,7 @@ public class ReservedDomains {
     /**
      * List all reserved domains on this account.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-reserved-domains-list">https://ngrok.com/docs/api#api-reserved-domains-list</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/reserveddomains/list">https://ngrok.com/docs/api-reference/reserveddomains/list</a>.
      *
      * @return a call builder for this API call
      */
@@ -640,8 +640,7 @@ public class ReservedDomains {
         }
         
         /**
-         * DNS resolver targets configured for the reserved domain, or empty for
-         * &#34;global&#34; resolution.
+         * Region and IP resolution targets configured for the Domain.
          *
          * @param resolvesTo the value of the resolves_to parameter as a {@link java.util.List} of {@link ReservedDomainResolvesToEntry}
          * @return the call builder instance
@@ -652,8 +651,7 @@ public class ReservedDomains {
         }
 
         /**
-         * DNS resolver targets configured for the reserved domain, or empty for
-         * &#34;global&#34; resolution.
+         * Region and IP resolution targets configured for the Domain.
          *
          * @param resolvesTo the value of the resolves_to parameter as an {@link Optional} of {@link java.util.List} of {@link ReservedDomainResolvesToEntry}
          * @return the call builder instance
@@ -678,7 +676,7 @@ public class ReservedDomains {
                     new AbstractMap.SimpleEntry<>("metadata", this.metadata.map(Function.identity())),
                     new AbstractMap.SimpleEntry<>("certificate_id", this.certificateId.map(Function.identity())),
                     new AbstractMap.SimpleEntry<>("certificate_management_policy", this.certificateManagementPolicy.map(Function.identity())),
-                    new AbstractMap.SimpleEntry<>("resolves_to", Optional.of(this.resolvesTo).filter(resolvesTo -> !resolvesTo.isEmpty()).map(Function.identity()))
+                    new AbstractMap.SimpleEntry<>("resolves_to", this.resolvesTo.map(Function.identity()))
                 ),
                 Optional.of(ReservedDomain.class)
             );
@@ -702,7 +700,7 @@ public class ReservedDomains {
     /**
      * Update the attributes of a reserved domain.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-reserved-domains-update">https://ngrok.com/docs/api#api-reserved-domains-update</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/reserveddomains/update">https://ngrok.com/docs/api-reference/reserveddomains/update</a>.
      *
      * @param id the value of the <code>id</code> parameter as a {@link String}
      * @return a call builder for this API call
@@ -759,7 +757,7 @@ public class ReservedDomains {
     /**
      * Detach the certificate management policy attached to a reserved domain.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-reserved-domains-delete-certificate-management-policy">https://ngrok.com/docs/api#api-reserved-domains-delete-certificate-management-policy</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/reserveddomains/delete-certificate-management-policy">https://ngrok.com/docs/api-reference/reserveddomains/delete-certificate-management-policy</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -816,7 +814,7 @@ public class ReservedDomains {
     /**
      * Detach the certificate attached to a reserved domain.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-reserved-domains-delete-certificate">https://ngrok.com/docs/api#api-reserved-domains-delete-certificate</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/reserveddomains/delete-certificate">https://ngrok.com/docs/api-reference/reserveddomains/delete-certificate</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call

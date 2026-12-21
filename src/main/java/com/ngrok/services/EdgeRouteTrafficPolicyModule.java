@@ -16,7 +16,7 @@ import java.util.stream.Stream;
 /**
  * An API client for {@link EdgeRouteTrafficPolicyModule}.
  *
- * See also <a href="https://ngrok.com/docs/api#api-edge-route-traffic-policy-module">https://ngrok.com/docs/api#api-edge-route-traffic-policy-module</a>.
+ * See also <a href="https://ngrok.com/docs/api-reference/edgeroutetrafficpolicymodule">https://ngrok.com/docs/api-reference/edgeroutetrafficpolicymodule</a>.
  */
 public class EdgeRouteTrafficPolicyModule {
     private final NgrokApiClient apiClient;
@@ -103,7 +103,7 @@ public class EdgeRouteTrafficPolicyModule {
     /**
      * Creates a call builder for the Replace API operation.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-edge-route-traffic-policy-module-replace">https://ngrok.com/docs/api#api-edge-route-traffic-policy-module-replace</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/edgeroutetrafficpolicymodule/replace">https://ngrok.com/docs/api-reference/edgeroutetrafficpolicymodule/replace</a>.
      *
      * @param edgeId the value of the <code>edge_id</code> parameter as a {@link String}
      * @param id the value of the <code>id</code> parameter as a {@link String}
@@ -167,7 +167,7 @@ public class EdgeRouteTrafficPolicyModule {
     /**
      * Creates a call builder for the Get API operation.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-edge-route-traffic-policy-module-get">https://ngrok.com/docs/api#api-edge-route-traffic-policy-module-get</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/edgeroutetrafficpolicymodule/get">https://ngrok.com/docs/api-reference/edgeroutetrafficpolicymodule/get</a>.
      *
      * @param edgeId unique identifier of this edge
      * @param id unique identifier of this edge route
@@ -230,7 +230,7 @@ public class EdgeRouteTrafficPolicyModule {
     /**
      * Creates a call builder for the Delete API operation.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-edge-route-traffic-policy-module-delete">https://ngrok.com/docs/api#api-edge-route-traffic-policy-module-delete</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/edgeroutetrafficpolicymodule/delete">https://ngrok.com/docs/api-reference/edgeroutetrafficpolicymodule/delete</a>.
      *
      * @param edgeId unique identifier of this edge
      * @param id unique identifier of this edge route

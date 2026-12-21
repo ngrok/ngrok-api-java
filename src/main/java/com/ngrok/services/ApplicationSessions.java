@@ -16,7 +16,7 @@ import java.util.stream.Stream;
 /**
  * An API client for {@link ApplicationSessions}.
  *
- * See also <a href="https://ngrok.com/docs/api#api-application-sessions">https://ngrok.com/docs/api#api-application-sessions</a>.
+ * See also <a href="https://ngrok.com/docs/api-reference/applicationsessions">https://ngrok.com/docs/api-reference/applicationsessions</a>.
  */
 public class ApplicationSessions {
     private final NgrokApiClient apiClient;
@@ -75,7 +75,7 @@ public class ApplicationSessions {
     /**
      * Get an application session by ID.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-application-sessions-get">https://ngrok.com/docs/api#api-application-sessions-get</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/applicationsessions/get">https://ngrok.com/docs/api-reference/applicationsessions/get</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -132,7 +132,7 @@ public class ApplicationSessions {
     /**
      * Delete an application session by ID.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-application-sessions-delete">https://ngrok.com/docs/api#api-application-sessions-delete</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/applicationsessions/delete">https://ngrok.com/docs/api-reference/applicationsessions/delete</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -236,7 +236,7 @@ public class ApplicationSessions {
     /**
      * List all application sessions for this account.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-application-sessions-list">https://ngrok.com/docs/api#api-application-sessions-list</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/applicationsessions/list">https://ngrok.com/docs/api-reference/applicationsessions/list</a>.
      *
      * @return a call builder for this API call
      */

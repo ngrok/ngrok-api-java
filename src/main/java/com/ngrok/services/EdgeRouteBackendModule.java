@@ -16,7 +16,7 @@ import java.util.stream.Stream;
 /**
  * An API client for {@link EdgeRouteBackendModule}.
  *
- * See also <a href="https://ngrok.com/docs/api#api-edge-route-backend-module">https://ngrok.com/docs/api#api-edge-route-backend-module</a>.
+ * See also <a href="https://ngrok.com/docs/api-reference/edgeroutebackendmodule">https://ngrok.com/docs/api-reference/edgeroutebackendmodule</a>.
  */
 public class EdgeRouteBackendModule {
     private final NgrokApiClient apiClient;
@@ -103,7 +103,7 @@ public class EdgeRouteBackendModule {
     /**
      * Creates a call builder for the Replace API operation.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-edge-route-backend-module-replace">https://ngrok.com/docs/api#api-edge-route-backend-module-replace</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/edgeroutebackendmodule/replace">https://ngrok.com/docs/api-reference/edgeroutebackendmodule/replace</a>.
      *
      * @param edgeId the value of the <code>edge_id</code> parameter as a {@link String}
      * @param id the value of the <code>id</code> parameter as a {@link String}
@@ -167,7 +167,7 @@ public class EdgeRouteBackendModule {
     /**
      * Creates a call builder for the Get API operation.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-edge-route-backend-module-get">https://ngrok.com/docs/api#api-edge-route-backend-module-get</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/edgeroutebackendmodule/get">https://ngrok.com/docs/api-reference/edgeroutebackendmodule/get</a>.
      *
      * @param edgeId unique identifier of this edge
      * @param id unique identifier of this edge route
@@ -230,7 +230,7 @@ public class EdgeRouteBackendModule {
     /**
      * Creates a call builder for the Delete API operation.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-edge-route-backend-module-delete">https://ngrok.com/docs/api#api-edge-route-backend-module-delete</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/edgeroutebackendmodule/delete">https://ngrok.com/docs/api-reference/edgeroutebackendmodule/delete</a>.
      *
      * @param edgeId unique identifier of this edge
      * @param id unique identifier of this edge route

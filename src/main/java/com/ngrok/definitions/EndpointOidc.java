@@ -476,7 +476,6 @@ public class EndpointOidc {
             "', maximumDuration='" + this.maximumDuration +
             "', issuer='" + this.issuer +
             "', clientId='" + this.clientId +
-            "', clientSecret='" + this.clientSecret +
             "', scopes='" + this.scopes +
             "'}";
     }

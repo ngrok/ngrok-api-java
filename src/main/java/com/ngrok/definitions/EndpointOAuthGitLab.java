@@ -285,7 +285,6 @@ public class EndpointOAuthGitLab {
     public String toString() {
         return "EndpointOAuthGitLab{" +
             "clientId='" + this.clientId.orElse("(null)") +
-            "', clientSecret='" + this.clientSecret.orElse("(null)") +
             "', scopes='" + this.scopes +
             "', emailAddresses='" + this.emailAddresses +
             "', emailDomains='" + this.emailDomains +

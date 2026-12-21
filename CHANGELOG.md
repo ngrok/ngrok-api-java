@@ -1,20 +1,13 @@
 <!-- Code generated for API Clients. DO NOT EDIT. -->
-## 0.16.0
+## 0.13.0
+* Create, list, get, update, revoke, and delete [access tokens](https://ngrok.com/docs/iam/access-tokens). `NGROK_API_KEY` accepts an access token or a legacy API key.
+* Send expiration dates in RFC 3339 format.
+* Fix Java 8 compatibility for requests with optional lists and maps.
+* Add service users and support for service user roles.
 * Add support for `resolves_to` on Reserved Domains.
-* Deprecate API filtering via `id` and `url` query parameters. Please migrate to the filtering syntax described in [API Filtering](https://ngrok.com/docs/api/api-filtering).
-
-## 0.15.0
-* Add support for CEL filtering when listing resources.
-* Add support for service users
-* Add support for `vault_name` on Secrets
-* Make `pooling_enabled` on Endpoints optional
-
-## 0.14.0
-* Change endpoint filtering query parameters to `id` and `url`.
-* Add support for getting secrets by vault.
-
-## 0.13.0 
-* Add support for `ids` and `urls` query parameters when listing endpoint resources. 
+* Add support for `vault_name` on Secrets and for getting secrets by vault.
+* Make `pooling_enabled` optional on Endpoints.
+* Add CEL filtering when listing resources. Use [API filtering](https://ngrok.com/docs/api/api-filtering) instead of the deprecated `id` and `url` query parameters.
 
 ## 0.12.0
 * Add support for `vaults`

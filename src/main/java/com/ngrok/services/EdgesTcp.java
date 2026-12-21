@@ -16,7 +16,7 @@ import java.util.stream.Stream;
 /**
  * An API client for {@link EdgesTcp}.
  *
- * See also <a href="https://ngrok.com/docs/api#api-edges-tcp">https://ngrok.com/docs/api#api-edges-tcp</a>.
+ * See also <a href="https://ngrok.com/docs/api-reference/edgestcp">https://ngrok.com/docs/api-reference/edgestcp</a>.
  */
 public class EdgesTcp {
     private final NgrokApiClient apiClient;
@@ -160,7 +160,7 @@ public class EdgesTcp {
         }
         
         /**
-         * the traffic policy associated with this edge or null
+         * the Traffic Policy associated with this edge or null
          *
          * @param trafficPolicy the value of the traffic_policy parameter as a {@link EndpointTrafficPolicy}
          * @return the call builder instance
@@ -171,7 +171,7 @@ public class EdgesTcp {
         }
 
         /**
-         * the traffic policy associated with this edge or null
+         * the Traffic Policy associated with this edge or null
          *
          * @param trafficPolicy the value of the traffic_policy parameter as an {@link Optional} of {@link EndpointTrafficPolicy}
          * @return the call builder instance
@@ -194,7 +194,7 @@ public class EdgesTcp {
                 Stream.of(
                     new AbstractMap.SimpleEntry<>("description", this.description.map(Function.identity())),
                     new AbstractMap.SimpleEntry<>("metadata", this.metadata.map(Function.identity())),
-                    new AbstractMap.SimpleEntry<>("hostports", Optional.of(this.hostports).filter(hostports -> !hostports.isEmpty()).map(Function.identity())),
+                    new AbstractMap.SimpleEntry<>("hostports", this.hostports.map(Function.identity())),
                     new AbstractMap.SimpleEntry<>("backend", this.backend.map(Function.identity())),
                     new AbstractMap.SimpleEntry<>("ip_restriction", this.ipRestriction.map(Function.identity())),
                     new AbstractMap.SimpleEntry<>("traffic_policy", this.trafficPolicy.map(Function.identity()))
@@ -221,7 +221,7 @@ public class EdgesTcp {
     /**
      * Create a TCP Edge
      *
-     * See also <a href="https://ngrok.com/docs/api#api-edges-tcp-create">https://ngrok.com/docs/api#api-edges-tcp-create</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/edgestcp/create">https://ngrok.com/docs/api-reference/edgestcp/create</a>.
      *
      * @return a call builder for this API call
      */
@@ -276,7 +276,7 @@ public class EdgesTcp {
     /**
      * Get a TCP Edge by ID
      *
-     * See also <a href="https://ngrok.com/docs/api#api-edges-tcp-get">https://ngrok.com/docs/api#api-edges-tcp-get</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/edgestcp/get">https://ngrok.com/docs/api-reference/edgestcp/get</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -380,7 +380,7 @@ public class EdgesTcp {
     /**
      * Returns a list of all TCP Edges on this account
      *
-     * See also <a href="https://ngrok.com/docs/api#api-edges-tcp-list">https://ngrok.com/docs/api#api-edges-tcp-list</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/edgestcp/list">https://ngrok.com/docs/api-reference/edgestcp/list</a>.
      *
      * @return a call builder for this API call
      */
@@ -523,7 +523,7 @@ public class EdgesTcp {
         }
         
         /**
-         * the traffic policy associated with this edge or null
+         * the Traffic Policy associated with this edge or null
          *
          * @param trafficPolicy the value of the traffic_policy parameter as a {@link EndpointTrafficPolicy}
          * @return the call builder instance
@@ -534,7 +534,7 @@ public class EdgesTcp {
         }
 
         /**
-         * the traffic policy associated with this edge or null
+         * the Traffic Policy associated with this edge or null
          *
          * @param trafficPolicy the value of the traffic_policy parameter as an {@link Optional} of {@link EndpointTrafficPolicy}
          * @return the call builder instance
@@ -557,7 +557,7 @@ public class EdgesTcp {
                 Stream.of(
                     new AbstractMap.SimpleEntry<>("description", this.description.map(Function.identity())),
                     new AbstractMap.SimpleEntry<>("metadata", this.metadata.map(Function.identity())),
-                    new AbstractMap.SimpleEntry<>("hostports", Optional.of(this.hostports).filter(hostports -> !hostports.isEmpty()).map(Function.identity())),
+                    new AbstractMap.SimpleEntry<>("hostports", this.hostports.map(Function.identity())),
                     new AbstractMap.SimpleEntry<>("backend", this.backend.map(Function.identity())),
                     new AbstractMap.SimpleEntry<>("ip_restriction", this.ipRestriction.map(Function.identity())),
                     new AbstractMap.SimpleEntry<>("traffic_policy", this.trafficPolicy.map(Function.identity()))
@@ -587,7 +587,7 @@ public class EdgesTcp {
      * completely replace the existing value. There is no way to delete an existing
      * module via this API, instead use the delete module API.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-edges-tcp-update">https://ngrok.com/docs/api#api-edges-tcp-update</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/edgestcp/update">https://ngrok.com/docs/api-reference/edgestcp/update</a>.
      *
      * @param id unique identifier of this edge
      * @return a call builder for this API call
@@ -644,7 +644,7 @@ public class EdgesTcp {
     /**
      * Delete a TCP Edge by ID
      *
-     * See also <a href="https://ngrok.com/docs/api#api-edges-tcp-delete">https://ngrok.com/docs/api#api-edges-tcp-delete</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/edgestcp/delete">https://ngrok.com/docs/api-reference/edgestcp/delete</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call

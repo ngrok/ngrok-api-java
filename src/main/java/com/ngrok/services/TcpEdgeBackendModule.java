@@ -16,7 +16,7 @@ import java.util.stream.Stream;
 /**
  * An API client for {@link TcpEdgeBackendModule}.
  *
- * See also <a href="https://ngrok.com/docs/api#api-tcp-edge-backend-module">https://ngrok.com/docs/api#api-tcp-edge-backend-module</a>.
+ * See also <a href="https://ngrok.com/docs/api-reference/tcpedgebackendmodule">https://ngrok.com/docs/api-reference/tcpedgebackendmodule</a>.
  */
 public class TcpEdgeBackendModule {
     private final NgrokApiClient apiClient;
@@ -100,7 +100,7 @@ public class TcpEdgeBackendModule {
     /**
      * Creates a call builder for the Replace API operation.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-tcp-edge-backend-module-replace">https://ngrok.com/docs/api#api-tcp-edge-backend-module-replace</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/tcpedgebackendmodule/replace">https://ngrok.com/docs/api-reference/tcpedgebackendmodule/replace</a>.
      *
      * @param id the value of the <code>id</code> parameter as a {@link String}
      * @return a call builder for this API call
@@ -158,7 +158,7 @@ public class TcpEdgeBackendModule {
     /**
      * Creates a call builder for the Get API operation.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-tcp-edge-backend-module-get">https://ngrok.com/docs/api#api-tcp-edge-backend-module-get</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/tcpedgebackendmodule/get">https://ngrok.com/docs/api-reference/tcpedgebackendmodule/get</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -215,7 +215,7 @@ public class TcpEdgeBackendModule {
     /**
      * Creates a call builder for the Delete API operation.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-tcp-edge-backend-module-delete">https://ngrok.com/docs/api#api-tcp-edge-backend-module-delete</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/tcpedgebackendmodule/delete">https://ngrok.com/docs/api-reference/tcpedgebackendmodule/delete</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
