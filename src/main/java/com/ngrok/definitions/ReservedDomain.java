@@ -64,13 +64,13 @@ public class ReservedDomain {
      * @param description human-readable description of what this reserved domain will be used for
      * @param metadata arbitrary user-defined machine-readable data of this reserved domain. Optional, max 4096 bytes.
      * @param domain hostname of the reserved domain
-     * @param region deprecated: With the launch of the ngrok Global Network domains traffic is now handled globally. This field applied only to endpoints. Note that agents may still connect to specific regions. Optional, null by default. (au, eu, ap, us, jp, in, sa)
-     * @param cnameTarget DNS CNAME target for a custom hostname, or null if the reserved domain is a subdomain of an ngrok owned domain (e.g. *.ngrok.app)
+     * @param region deprecated: With the launch of the ngrok Global Network domains traffic is now handled globally. This field applied only to endpoints. Note that agents may still connect to specific regions. Optional, null by default. (<code>au</code>, <code>eu</code>, <code>ap</code>, <code>us</code>, <code>jp</code>, <code>in</code>, <code>sa</code>)
+     * @param cnameTarget DNS CNAME target for a custom hostname, or null if the reserved domain is a subdomain of an ngrok owned domain (for example, *.ngrok.app)
      * @param certificate object referencing the TLS certificate used for connections to this domain. This can be either a user-uploaded certificate, the most recently issued automatic one, or null otherwise.
      * @param certificateManagementPolicy configuration for automatic management of TLS certificates for this domain, or null if automatic management is disabled
      * @param certificateManagementStatus status of the automatic certificate management for this domain, or null if automatic management is disabled
      * @param acmeChallengeCnameTarget DNS CNAME target for the host _acme-challenge.example.com, where example.com is your reserved domain name. This is required to issue certificates for wildcard, non-ngrok reserved domains. Must be null for non-wildcard domains and ngrok subdomains.
-     * @param resolvesTo DNS resolver targets configured for the reserved domain, or empty for &#34;global&#34; resolution.
+     * @param resolvesTo Region and IP resolution targets configured for the Domain.
      */
     @JsonCreator
     public ReservedDomain(
@@ -161,8 +161,9 @@ public class ReservedDomain {
     /**
      * deprecated: With the launch of the ngrok Global Network domains traffic is now
      * handled globally. This field applied only to endpoints. Note that agents may
-     * still connect to specific regions. Optional, null by default. (au, eu, ap, us,
-     * jp, in, sa)
+     * still connect to specific regions. Optional, null by default. (<code>au</code>,
+     * <code>eu</code>, <code>ap</code>, <code>us</code>, <code>jp</code>,
+     * <code>in</code>, <code>sa</code>)
      *
      * @return the value of the property as a {@link String}
      */
@@ -172,7 +173,7 @@ public class ReservedDomain {
 
     /**
      * DNS CNAME target for a custom hostname, or null if the reserved domain is a
-     * subdomain of an ngrok owned domain (e.g. *.ngrok.app)
+     * subdomain of an ngrok owned domain (for example, *.ngrok.app)
      *
      * @return the value of the property as a {@link String} wrapped in an {@link Optional}
      */
@@ -224,8 +225,7 @@ public class ReservedDomain {
     }
 
     /**
-     * DNS resolver targets configured for the reserved domain, or empty for
-     * &#34;global&#34; resolution.
+     * Region and IP resolution targets configured for the Domain.
      *
      * @return the value of the property as a {@link java.util.List} of {@link ReservedDomainResolvesToEntry} wrapped in an {@link Optional}
      */

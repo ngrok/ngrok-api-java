@@ -16,7 +16,7 @@ import java.util.stream.Stream;
 /**
  * An API client for {@link EdgesHttps}.
  *
- * See also <a href="https://ngrok.com/docs/api#api-edges-https">https://ngrok.com/docs/api#api-edges-https</a>.
+ * See also <a href="https://ngrok.com/docs/api-reference/edgeshttps">https://ngrok.com/docs/api-reference/edgeshttps</a>.
  */
 public class EdgesHttps {
     private final NgrokApiClient apiClient;
@@ -171,7 +171,7 @@ public class EdgesHttps {
                 Stream.of(
                     new AbstractMap.SimpleEntry<>("description", this.description.map(Function.identity())),
                     new AbstractMap.SimpleEntry<>("metadata", this.metadata.map(Function.identity())),
-                    new AbstractMap.SimpleEntry<>("hostports", Optional.of(this.hostports).filter(hostports -> !hostports.isEmpty()).map(Function.identity())),
+                    new AbstractMap.SimpleEntry<>("hostports", this.hostports.map(Function.identity())),
                     new AbstractMap.SimpleEntry<>("mutual_tls", this.mutualTls.map(Function.identity())),
                     new AbstractMap.SimpleEntry<>("tls_termination", this.tlsTermination.map(Function.identity()))
                 ),
@@ -197,7 +197,7 @@ public class EdgesHttps {
     /**
      * Create an HTTPS Edge
      *
-     * See also <a href="https://ngrok.com/docs/api#api-edges-https-create">https://ngrok.com/docs/api#api-edges-https-create</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/edgeshttps/create">https://ngrok.com/docs/api-reference/edgeshttps/create</a>.
      *
      * @return a call builder for this API call
      */
@@ -252,7 +252,7 @@ public class EdgesHttps {
     /**
      * Get an HTTPS Edge by ID
      *
-     * See also <a href="https://ngrok.com/docs/api#api-edges-https-get">https://ngrok.com/docs/api#api-edges-https-get</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/edgeshttps/get">https://ngrok.com/docs/api-reference/edgeshttps/get</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -356,7 +356,7 @@ public class EdgesHttps {
     /**
      * Returns a list of all HTTPS Edges on this account
      *
-     * See also <a href="https://ngrok.com/docs/api#api-edges-https-list">https://ngrok.com/docs/api#api-edges-https-list</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/edgeshttps/list">https://ngrok.com/docs/api-reference/edgeshttps/list</a>.
      *
      * @return a call builder for this API call
      */
@@ -510,7 +510,7 @@ public class EdgesHttps {
                 Stream.of(
                     new AbstractMap.SimpleEntry<>("description", this.description.map(Function.identity())),
                     new AbstractMap.SimpleEntry<>("metadata", this.metadata.map(Function.identity())),
-                    new AbstractMap.SimpleEntry<>("hostports", Optional.of(this.hostports).filter(hostports -> !hostports.isEmpty()).map(Function.identity())),
+                    new AbstractMap.SimpleEntry<>("hostports", this.hostports.map(Function.identity())),
                     new AbstractMap.SimpleEntry<>("mutual_tls", this.mutualTls.map(Function.identity())),
                     new AbstractMap.SimpleEntry<>("tls_termination", this.tlsTermination.map(Function.identity()))
                 ),
@@ -539,7 +539,7 @@ public class EdgesHttps {
      * completely replace the existing value. There is no way to delete an existing
      * module via this API, instead use the delete module API.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-edges-https-update">https://ngrok.com/docs/api#api-edges-https-update</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/edgeshttps/update">https://ngrok.com/docs/api-reference/edgeshttps/update</a>.
      *
      * @param id unique identifier of this edge
      * @return a call builder for this API call
@@ -596,7 +596,7 @@ public class EdgesHttps {
     /**
      * Delete an HTTPS Edge by ID
      *
-     * See also <a href="https://ngrok.com/docs/api#api-edges-https-delete">https://ngrok.com/docs/api#api-edges-https-delete</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/edgeshttps/delete">https://ngrok.com/docs/api-reference/edgeshttps/delete</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call

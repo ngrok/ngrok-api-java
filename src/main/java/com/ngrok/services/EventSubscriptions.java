@@ -16,7 +16,7 @@ import java.util.stream.Stream;
 /**
  * An API client for {@link EventSubscriptions}.
  *
- * See also <a href="https://ngrok.com/docs/api#api-event-subscriptions">https://ngrok.com/docs/api#api-event-subscriptions</a>.
+ * See also <a href="https://ngrok.com/docs/api-reference/eventsubscriptions">https://ngrok.com/docs/api-reference/eventsubscriptions</a>.
  */
 public class EventSubscriptions {
     private final NgrokApiClient apiClient;
@@ -175,7 +175,7 @@ public class EventSubscriptions {
     /**
      * Create an Event Subscription.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-event-subscriptions-create">https://ngrok.com/docs/api#api-event-subscriptions-create</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/eventsubscriptions/create">https://ngrok.com/docs/api-reference/eventsubscriptions/create</a>.
      *
      * @return a call builder for this API call
      */
@@ -229,7 +229,7 @@ public class EventSubscriptions {
     /**
      * Delete an Event Subscription.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-event-subscriptions-delete">https://ngrok.com/docs/api#api-event-subscriptions-delete</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/eventsubscriptions/delete">https://ngrok.com/docs/api-reference/eventsubscriptions/delete</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -287,7 +287,7 @@ public class EventSubscriptions {
     /**
      * Get an Event Subscription by ID.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-event-subscriptions-get">https://ngrok.com/docs/api#api-event-subscriptions-get</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/eventsubscriptions/get">https://ngrok.com/docs/api-reference/eventsubscriptions/get</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -427,7 +427,7 @@ public class EventSubscriptions {
     /**
      * List this Account&#39;s Event Subscriptions.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-event-subscriptions-list">https://ngrok.com/docs/api#api-event-subscriptions-list</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/eventsubscriptions/list">https://ngrok.com/docs/api-reference/eventsubscriptions/list</a>.
      *
      * @return a call builder for this API call
      */
@@ -560,8 +560,8 @@ public class EventSubscriptions {
                 Stream.of(
                     new AbstractMap.SimpleEntry<>("metadata", this.metadata.map(Function.identity())),
                     new AbstractMap.SimpleEntry<>("description", this.description.map(Function.identity())),
-                    new AbstractMap.SimpleEntry<>("sources", Optional.of(this.sources).filter(sources -> !sources.isEmpty()).map(Function.identity())),
-                    new AbstractMap.SimpleEntry<>("destination_ids", Optional.of(this.destinationIds).filter(destinationIds -> !destinationIds.isEmpty()).map(Function.identity()))
+                    new AbstractMap.SimpleEntry<>("sources", this.sources.map(Function.identity())),
+                    new AbstractMap.SimpleEntry<>("destination_ids", this.destinationIds.map(Function.identity()))
                 ),
                 Optional.of(EventSubscription.class)
             );
@@ -585,7 +585,7 @@ public class EventSubscriptions {
     /**
      * Update an Event Subscription.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-event-subscriptions-update">https://ngrok.com/docs/api#api-event-subscriptions-update</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/eventsubscriptions/update">https://ngrok.com/docs/api-reference/eventsubscriptions/update</a>.
      *
      * @param id Unique identifier for this Event Subscription.
      * @return a call builder for this API call

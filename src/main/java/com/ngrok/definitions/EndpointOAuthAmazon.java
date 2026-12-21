@@ -285,7 +285,6 @@ public class EndpointOAuthAmazon {
     public String toString() {
         return "EndpointOAuthAmazon{" +
             "clientId='" + this.clientId.orElse("(null)") +
-            "', clientSecret='" + this.clientSecret.orElse("(null)") +
             "', scopes='" + this.scopes +
             "', emailAddresses='" + this.emailAddresses +
             "', emailDomains='" + this.emailDomains +

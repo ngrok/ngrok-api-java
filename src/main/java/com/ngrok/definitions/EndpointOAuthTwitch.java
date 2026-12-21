@@ -285,7 +285,6 @@ public class EndpointOAuthTwitch {
     public String toString() {
         return "EndpointOAuthTwitch{" +
             "clientId='" + this.clientId.orElse("(null)") +
-            "', clientSecret='" + this.clientSecret.orElse("(null)") +
             "', scopes='" + this.scopes +
             "', emailAddresses='" + this.emailAddresses +
             "', emailDomains='" + this.emailDomains +

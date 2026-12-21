@@ -16,7 +16,7 @@ import java.util.stream.Stream;
 /**
  * An API client for {@link BotUsers}.
  *
- * See also <a href="https://ngrok.com/docs/api#api-bot-users">https://ngrok.com/docs/api#api-bot-users</a>.
+ * See also <a href="https://ngrok.com/docs/api-reference/botusers">https://ngrok.com/docs/api-reference/botusers</a>.
  */
 public class BotUsers {
     private final NgrokApiClient apiClient;
@@ -42,7 +42,7 @@ public class BotUsers {
         }
         
         /**
-         * human-readable name used to identify the bot
+         * human-readable name used to identify the service user
          *
          * @param name the value of the name parameter as a {@link String}
          * @return the call builder instance
@@ -53,7 +53,7 @@ public class BotUsers {
         }
 
         /**
-         * human-readable name used to identify the bot
+         * human-readable name used to identify the service user
          *
          * @param name the value of the name parameter as an {@link Optional} of {@link String}
          * @return the call builder instance
@@ -64,7 +64,7 @@ public class BotUsers {
         }
         
         /**
-         * whether or not the bot is active
+         * whether or not the service user is active
          *
          * @param active the value of the active parameter as a {@link boolean}
          * @return the call builder instance
@@ -75,7 +75,7 @@ public class BotUsers {
         }
 
         /**
-         * whether or not the bot is active
+         * whether or not the service user is active
          *
          * @param active the value of the active parameter as an {@link Optional} of {@link boolean}
          * @return the call builder instance
@@ -121,7 +121,7 @@ public class BotUsers {
     /**
      * Create a new bot user
      *
-     * See also <a href="https://ngrok.com/docs/api#api-bot-users-create">https://ngrok.com/docs/api#api-bot-users-create</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/botusers/create">https://ngrok.com/docs/api-reference/botusers/create</a>.
      *
      * @return a call builder for this API call
      */
@@ -175,7 +175,7 @@ public class BotUsers {
     /**
      * Delete a bot user by ID
      *
-     * See also <a href="https://ngrok.com/docs/api#api-bot-users-delete">https://ngrok.com/docs/api#api-bot-users-delete</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/botusers/delete">https://ngrok.com/docs/api-reference/botusers/delete</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -233,7 +233,7 @@ public class BotUsers {
     /**
      * Get the details of a Bot User by ID.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-bot-users-get">https://ngrok.com/docs/api#api-bot-users-get</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/botusers/get">https://ngrok.com/docs/api-reference/botusers/get</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -337,7 +337,7 @@ public class BotUsers {
     /**
      * List all bot users in this account.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-bot-users-list">https://ngrok.com/docs/api#api-bot-users-list</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/botusers/list">https://ngrok.com/docs/api-reference/botusers/list</a>.
      *
      * @return a call builder for this API call
      */
@@ -362,7 +362,7 @@ public class BotUsers {
         }
         
         /**
-         * human-readable name used to identify the bot
+         * human-readable name used to identify the service user
          *
          * @param name the value of the name parameter as a {@link String}
          * @return the call builder instance
@@ -373,7 +373,7 @@ public class BotUsers {
         }
 
         /**
-         * human-readable name used to identify the bot
+         * human-readable name used to identify the service user
          *
          * @param name the value of the name parameter as an {@link Optional} of {@link String}
          * @return the call builder instance
@@ -384,7 +384,7 @@ public class BotUsers {
         }
         
         /**
-         * whether or not the bot is active
+         * whether or not the service user is active
          *
          * @param active the value of the active parameter as a {@link boolean}
          * @return the call builder instance
@@ -395,7 +395,7 @@ public class BotUsers {
         }
 
         /**
-         * whether or not the bot is active
+         * whether or not the service user is active
          *
          * @param active the value of the active parameter as an {@link Optional} of {@link boolean}
          * @return the call builder instance
@@ -441,7 +441,7 @@ public class BotUsers {
     /**
      * Update attributes of a bot user by ID.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-bot-users-update">https://ngrok.com/docs/api#api-bot-users-update</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/botusers/update">https://ngrok.com/docs/api-reference/botusers/update</a>.
      *
      * @param id the value of the <code>id</code> parameter as a {@link String}
      * @return a call builder for this API call

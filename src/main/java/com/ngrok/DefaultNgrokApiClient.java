@@ -4,6 +4,7 @@ package com.ngrok;
 
 import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
+import com.fasterxml.jackson.databind.SerializationFeature;
 import com.fasterxml.jackson.datatype.jdk8.Jdk8Module;
 import com.fasterxml.jackson.datatype.jsr310.JavaTimeModule;
 import com.linecorp.armeria.client.ClientFactory;
@@ -138,6 +139,7 @@ public class DefaultNgrokApiClient implements NgrokApiClient {
                     new ObjectMapper()
                         .registerModule(new Jdk8Module())
                         .registerModule(new JavaTimeModule())
+                        .disable(SerializationFeature.WRITE_DATES_AS_TIMESTAMPS)
                 )
             );
         }
@@ -146,7 +148,7 @@ public class DefaultNgrokApiClient implements NgrokApiClient {
     /**
      * Creates a new ngrok API client builder.
      *
-     * @param apiKey API key used to access the ngrok API
+     * @param apiKey access token or API key used to access the ngrok API
      * @return a client builder
      */
     public static DefaultNgrokApiClient.Builder newBuilder(final String apiKey) {

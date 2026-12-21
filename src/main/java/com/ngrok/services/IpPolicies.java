@@ -20,7 +20,7 @@ import java.util.stream.Stream;
  *  Policy module. They can also be used with IP Restrictions to control source
  *  IP ranges that can start tunnel sessions and connect to the API and dashboard.
  *
- * See also <a href="https://ngrok.com/docs/api#api-ip-policies">https://ngrok.com/docs/api#api-ip-policies</a>.
+ * See also <a href="https://ngrok.com/docs/api-reference/ippolicies">https://ngrok.com/docs/api-reference/ippolicies</a>.
  */
 public class IpPolicies {
     private final NgrokApiClient apiClient;
@@ -130,7 +130,7 @@ public class IpPolicies {
      * Create a new IP policy. It will not apply to any traffic until you associate to
      * a traffic source via an endpoint configuration or IP restriction.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-ip-policies-create">https://ngrok.com/docs/api#api-ip-policies-create</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/ippolicies/create">https://ngrok.com/docs/api-reference/ippolicies/create</a>.
      *
      * @return a call builder for this API call
      */
@@ -186,7 +186,7 @@ public class IpPolicies {
      * purposes of traffic restriction it will be treated as if the IP policy remains
      * but has zero rules.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-ip-policies-delete">https://ngrok.com/docs/api#api-ip-policies-delete</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/ippolicies/delete">https://ngrok.com/docs/api-reference/ippolicies/delete</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -244,7 +244,7 @@ public class IpPolicies {
     /**
      * Get detailed information about an IP policy by ID.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-ip-policies-get">https://ngrok.com/docs/api#api-ip-policies-get</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/ippolicies/get">https://ngrok.com/docs/api-reference/ippolicies/get</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -384,7 +384,7 @@ public class IpPolicies {
     /**
      * List all IP policies on this account
      *
-     * See also <a href="https://ngrok.com/docs/api#api-ip-policies-list">https://ngrok.com/docs/api#api-ip-policies-list</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/ippolicies/list">https://ngrok.com/docs/api-reference/ippolicies/list</a>.
      *
      * @return a call builder for this API call
      */
@@ -492,7 +492,7 @@ public class IpPolicies {
     /**
      * Update attributes of an IP policy by ID
      *
-     * See also <a href="https://ngrok.com/docs/api#api-ip-policies-update">https://ngrok.com/docs/api#api-ip-policies-update</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/ippolicies/update">https://ngrok.com/docs/api-reference/ippolicies/update</a>.
      *
      * @param id the value of the <code>id</code> parameter as a {@link String}
      * @return a call builder for this API call

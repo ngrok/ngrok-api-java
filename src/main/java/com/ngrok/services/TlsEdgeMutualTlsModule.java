@@ -16,7 +16,7 @@ import java.util.stream.Stream;
 /**
  * An API client for {@link TlsEdgeMutualTlsModule}.
  *
- * See also <a href="https://ngrok.com/docs/api#api-tls-edge-mutual-tls-module">https://ngrok.com/docs/api#api-tls-edge-mutual-tls-module</a>.
+ * See also <a href="https://ngrok.com/docs/api-reference/tlsedgemutualtlsmodule">https://ngrok.com/docs/api-reference/tlsedgemutualtlsmodule</a>.
  */
 public class TlsEdgeMutualTlsModule {
     private final NgrokApiClient apiClient;
@@ -100,7 +100,7 @@ public class TlsEdgeMutualTlsModule {
     /**
      * Creates a call builder for the Replace API operation.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-tls-edge-mutual-tls-module-replace">https://ngrok.com/docs/api#api-tls-edge-mutual-tls-module-replace</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/tlsedgemutualtlsmodule/replace">https://ngrok.com/docs/api-reference/tlsedgemutualtlsmodule/replace</a>.
      *
      * @param id the value of the <code>id</code> parameter as a {@link String}
      * @return a call builder for this API call
@@ -158,7 +158,7 @@ public class TlsEdgeMutualTlsModule {
     /**
      * Creates a call builder for the Get API operation.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-tls-edge-mutual-tls-module-get">https://ngrok.com/docs/api#api-tls-edge-mutual-tls-module-get</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/tlsedgemutualtlsmodule/get">https://ngrok.com/docs/api-reference/tlsedgemutualtlsmodule/get</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -215,7 +215,7 @@ public class TlsEdgeMutualTlsModule {
     /**
      * Creates a call builder for the Delete API operation.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-tls-edge-mutual-tls-module-delete">https://ngrok.com/docs/api#api-tls-edge-mutual-tls-module-delete</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/tlsedgemutualtlsmodule/delete">https://ngrok.com/docs/api-reference/tlsedgemutualtlsmodule/delete</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call

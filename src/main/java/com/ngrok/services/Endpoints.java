@@ -18,7 +18,7 @@ import java.util.stream.Stream;
  *  which define what tunnel or edge is used to serve a hostport.
  *  Only active endpoints associated with a tunnel or backend are returned.
  *
- * See also <a href="https://ngrok.com/docs/api#api-endpoints">https://ngrok.com/docs/api#api-endpoints</a>.
+ * See also <a href="https://ngrok.com/docs/api-reference/endpoints">https://ngrok.com/docs/api-reference/endpoints</a>.
  */
 public class Endpoints {
     private final NgrokApiClient apiClient;
@@ -158,7 +158,7 @@ public class Endpoints {
                     new AbstractMap.SimpleEntry<>("traffic_policy", Optional.of(this.trafficPolicy)),
                     new AbstractMap.SimpleEntry<>("description", this.description.map(Function.identity())),
                     new AbstractMap.SimpleEntry<>("metadata", this.metadata.map(Function.identity())),
-                    new AbstractMap.SimpleEntry<>("bindings", Optional.of(this.bindings).filter(bindings -> !bindings.isEmpty()).map(Function.identity())),
+                    new AbstractMap.SimpleEntry<>("bindings", this.bindings.map(Function.identity())),
                     new AbstractMap.SimpleEntry<>("pooling_enabled", this.poolingEnabled.map(Function.identity()))
                 ),
                 Optional.of(Endpoint.class)
@@ -181,13 +181,13 @@ public class Endpoints {
     }
 
     /**
-     * Create an endpoint, currently available only for cloud endpoints
+     * Create an endpoint, currently available only for Cloud Endpoints
      *
-     * See also <a href="https://ngrok.com/docs/api#api-endpoints-create">https://ngrok.com/docs/api#api-endpoints-create</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/endpoints/create">https://ngrok.com/docs/api-reference/endpoints/create</a>.
      *
      * @param url the url of the endpoint
-     * @param type Type of endpoint. Only &#39;cloud&#39; is currently supported (represents a cloud endpoint). Defaults to &#39;cloud&#39; if not specified.
-     * @param trafficPolicy The traffic policy attached to this endpoint
+     * @param type Type of endpoint. Only &#39;cloud&#39; is currently supported (represents a Cloud Endpoint). Defaults to &#39;cloud&#39; if not specified.
+     * @param trafficPolicy The Traffic Policy attached to this endpoint
      * @return a call builder for this API call
      */
     public CreateCallBuilder create(
@@ -208,8 +208,6 @@ public class Endpoints {
     public class ListCallBuilder {
         private Optional<String> beforeId = Optional.empty();
         private Optional<String> limit = Optional.empty();
-        private Optional<java.util.List<String>> id = Optional.empty();
-        private Optional<java.util.List<String>> url = Optional.empty();
         private Optional<String> filter = Optional.empty();
 
         private ListCallBuilder(
@@ -265,50 +263,6 @@ public class Endpoints {
         }
         
         /**
-         * Filter results by endpoint IDs. Deprecated: use <code>filter</code> instead.
-         *
-         * @param id the value of the id parameter as a {@link java.util.List} of {@link String}
-         * @return the call builder instance
-         */
-        public ListCallBuilder id(final java.util.List<String> id) {
-            this.id = Optional.of(Objects.requireNonNull(id, "id is required"));
-            return this;
-        }
-
-        /**
-         * Filter results by endpoint IDs. Deprecated: use <code>filter</code> instead.
-         *
-         * @param id the value of the id parameter as an {@link Optional} of {@link java.util.List} of {@link String}
-         * @return the call builder instance
-         */
-        public ListCallBuilder id(final Optional<java.util.List<String>> id) {
-            this.id = Objects.requireNonNull(id, "id is required");
-            return this;
-        }
-        
-        /**
-         * Filter results by endpoint URLs. Deprecated: use <code>filter</code> instead.
-         *
-         * @param url the value of the url parameter as a {@link java.util.List} of {@link String}
-         * @return the call builder instance
-         */
-        public ListCallBuilder url(final java.util.List<String> url) {
-            this.url = Optional.of(Objects.requireNonNull(url, "url is required"));
-            return this;
-        }
-
-        /**
-         * Filter results by endpoint URLs. Deprecated: use <code>filter</code> instead.
-         *
-         * @param url the value of the url parameter as an {@link Optional} of {@link java.util.List} of {@link String}
-         * @return the call builder instance
-         */
-        public ListCallBuilder url(final Optional<java.util.List<String>> url) {
-            this.url = Objects.requireNonNull(url, "url is required");
-            return this;
-        }
-        
-        /**
          * A CEL expression to filter the list results. Supports logical and comparison
          * operators to match on fields such as <code>id</code>, <code>metadata</code>,
          * <code>created_at</code>, and more. See ngrok API Filtering for syntax and field
@@ -350,8 +304,6 @@ public class Endpoints {
                 Stream.of(
                     new AbstractMap.SimpleEntry<>("before_id", this.beforeId.map(Function.identity())),
                     new AbstractMap.SimpleEntry<>("limit", this.limit.map(Function.identity())),
-                    new AbstractMap.SimpleEntry<>("id", Optional.of(this.id).filter(id -> !id.isEmpty()).map(Function.identity())),
-                    new AbstractMap.SimpleEntry<>("url", Optional.of(this.url).filter(url -> !url.isEmpty()).map(Function.identity())),
                     new AbstractMap.SimpleEntry<>("filter", this.filter.map(Function.identity()))
                 ),
                 Stream.empty(),
@@ -377,7 +329,7 @@ public class Endpoints {
     /**
      * List all active endpoints on the account
      *
-     * See also <a href="https://ngrok.com/docs/api#api-endpoints-list">https://ngrok.com/docs/api#api-endpoints-list</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/endpoints/list">https://ngrok.com/docs/api-reference/endpoints/list</a>.
      *
      * @return a call builder for this API call
      */
@@ -432,7 +384,7 @@ public class Endpoints {
     /**
      * Get the status of an endpoint by ID
      *
-     * See also <a href="https://ngrok.com/docs/api#api-endpoints-get">https://ngrok.com/docs/api#api-endpoints-get</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/endpoints/get">https://ngrok.com/docs/api-reference/endpoints/get</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -486,7 +438,7 @@ public class Endpoints {
         }
         
         /**
-         * The traffic policy attached to this endpoint
+         * The Traffic Policy attached to this endpoint
          *
          * @param trafficPolicy the value of the traffic_policy parameter as a {@link String}
          * @return the call builder instance
@@ -497,7 +449,7 @@ public class Endpoints {
         }
 
         /**
-         * The traffic policy attached to this endpoint
+         * The Traffic Policy attached to this endpoint
          *
          * @param trafficPolicy the value of the traffic_policy parameter as an {@link Optional} of {@link String}
          * @return the call builder instance
@@ -610,7 +562,7 @@ public class Endpoints {
                     new AbstractMap.SimpleEntry<>("traffic_policy", this.trafficPolicy.map(Function.identity())),
                     new AbstractMap.SimpleEntry<>("description", this.description.map(Function.identity())),
                     new AbstractMap.SimpleEntry<>("metadata", this.metadata.map(Function.identity())),
-                    new AbstractMap.SimpleEntry<>("bindings", Optional.of(this.bindings).filter(bindings -> !bindings.isEmpty()).map(Function.identity())),
+                    new AbstractMap.SimpleEntry<>("bindings", this.bindings.map(Function.identity())),
                     new AbstractMap.SimpleEntry<>("pooling_enabled", this.poolingEnabled.map(Function.identity()))
                 ),
                 Optional.of(Endpoint.class)
@@ -633,9 +585,9 @@ public class Endpoints {
     }
 
     /**
-     * Update an Endpoint by ID, currently available only for cloud endpoints
+     * Update an Endpoint by ID, currently available only for Cloud Endpoints
      *
-     * See also <a href="https://ngrok.com/docs/api#api-endpoints-update">https://ngrok.com/docs/api#api-endpoints-update</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/endpoints/update">https://ngrok.com/docs/api-reference/endpoints/update</a>.
      *
      * @param id unique endpoint resource identifier
      * @return a call builder for this API call
@@ -690,9 +642,9 @@ public class Endpoints {
     }
 
     /**
-     * Delete an Endpoint by ID, currently available only for cloud endpoints
+     * Delete an Endpoint by ID, currently available only for Cloud Endpoints
      *
-     * See also <a href="https://ngrok.com/docs/api#api-endpoints-delete">https://ngrok.com/docs/api#api-endpoints-delete</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/endpoints/delete">https://ngrok.com/docs/api-reference/endpoints/delete</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call

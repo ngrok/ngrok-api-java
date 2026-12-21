@@ -285,7 +285,6 @@ public class EndpointOAuthLinkedIn {
     public String toString() {
         return "EndpointOAuthLinkedIn{" +
             "clientId='" + this.clientId.orElse("(null)") +
-            "', clientSecret='" + this.clientSecret.orElse("(null)") +
             "', scopes='" + this.scopes +
             "', emailAddresses='" + this.emailAddresses +
             "', emailDomains='" + this.emailDomains +

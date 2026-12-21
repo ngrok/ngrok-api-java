@@ -17,7 +17,7 @@ import java.util.stream.Stream;
  * Secrets is an api service for securely storing and managing sensitive data such
  * as secrets, credentials, and tokens.
  *
- * See also <a href="https://ngrok.com/docs/api#api-secrets">https://ngrok.com/docs/api#api-secrets</a>.
+ * See also <a href="https://ngrok.com/docs/api-reference/secrets">https://ngrok.com/docs/api-reference/secrets</a>.
  */
 public class Secrets {
     private final NgrokApiClient apiClient;
@@ -218,7 +218,7 @@ public class Secrets {
     /**
      * Create a new Secret
      *
-     * See also <a href="https://ngrok.com/docs/api#api-secrets-create">https://ngrok.com/docs/api#api-secrets-create</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/secrets/create">https://ngrok.com/docs/api-reference/secrets/create</a>.
      *
      * @return a call builder for this API call
      */
@@ -370,7 +370,7 @@ public class Secrets {
     /**
      * Update an existing Secret by ID
      *
-     * See also <a href="https://ngrok.com/docs/api#api-secrets-update">https://ngrok.com/docs/api#api-secrets-update</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/secrets/update">https://ngrok.com/docs/api-reference/secrets/update</a>.
      *
      * @param id identifier for Secret
      * @return a call builder for this API call
@@ -427,7 +427,7 @@ public class Secrets {
     /**
      * Delete a Secret
      *
-     * See also <a href="https://ngrok.com/docs/api#api-secrets-delete">https://ngrok.com/docs/api#api-secrets-delete</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/secrets/delete">https://ngrok.com/docs/api-reference/secrets/delete</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -485,7 +485,7 @@ public class Secrets {
     /**
      * Get a Secret by ID
      *
-     * See also <a href="https://ngrok.com/docs/api#api-secrets-get">https://ngrok.com/docs/api#api-secrets-get</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/secrets/get">https://ngrok.com/docs/api-reference/secrets/get</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -625,7 +625,7 @@ public class Secrets {
     /**
      * List all Secrets owned by account
      *
-     * See also <a href="https://ngrok.com/docs/api#api-secrets-list">https://ngrok.com/docs/api#api-secrets-list</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/secrets/list">https://ngrok.com/docs/api-reference/secrets/list</a>.
      *
      * @return a call builder for this API call
      */

@@ -18,7 +18,7 @@ import java.util.stream.Stream;
  *  server to assert its authenticity to connecting SSH clients who trust the
  *  SSH Certificate Authority that was used to sign the certificate.
  *
- * See also <a href="https://ngrok.com/docs/api#api-ssh-host-certificates">https://ngrok.com/docs/api#api-ssh-host-certificates</a>.
+ * See also <a href="https://ngrok.com/docs/api-reference/sshhostcertificates">https://ngrok.com/docs/api-reference/sshhostcertificates</a>.
  */
 public class SshHostCertificates {
     private final NgrokApiClient apiClient;
@@ -219,7 +219,7 @@ public class SshHostCertificates {
     /**
      * Create a new SSH Host Certificate
      *
-     * See also <a href="https://ngrok.com/docs/api#api-ssh-host-certificates-create">https://ngrok.com/docs/api#api-ssh-host-certificates-create</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/sshhostcertificates/create">https://ngrok.com/docs/api-reference/sshhostcertificates/create</a>.
      *
      * @param sshCertificateAuthorityId the ssh certificate authority that is used to sign this ssh host certificate
      * @param publicKey a public key in OpenSSH Authorized Keys format that this certificate signs
@@ -279,7 +279,7 @@ public class SshHostCertificates {
     /**
      * Delete an SSH Host Certificate
      *
-     * See also <a href="https://ngrok.com/docs/api#api-ssh-host-certificates-delete">https://ngrok.com/docs/api#api-ssh-host-certificates-delete</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/sshhostcertificates/delete">https://ngrok.com/docs/api-reference/sshhostcertificates/delete</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -337,7 +337,7 @@ public class SshHostCertificates {
     /**
      * Get detailed information about an SSH Host Certificate
      *
-     * See also <a href="https://ngrok.com/docs/api#api-ssh-host-certificates-get">https://ngrok.com/docs/api#api-ssh-host-certificates-get</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/sshhostcertificates/get">https://ngrok.com/docs/api-reference/sshhostcertificates/get</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -441,7 +441,7 @@ public class SshHostCertificates {
     /**
      * List all SSH Host Certificates issued on this account
      *
-     * See also <a href="https://ngrok.com/docs/api#api-ssh-host-certificates-list">https://ngrok.com/docs/api#api-ssh-host-certificates-list</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/sshhostcertificates/list">https://ngrok.com/docs/api-reference/sshhostcertificates/list</a>.
      *
      * @return a call builder for this API call
      */
@@ -549,7 +549,7 @@ public class SshHostCertificates {
     /**
      * Update an SSH Host Certificate
      *
-     * See also <a href="https://ngrok.com/docs/api#api-ssh-host-certificates-update">https://ngrok.com/docs/api#api-ssh-host-certificates-update</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/sshhostcertificates/update">https://ngrok.com/docs/api-reference/sshhostcertificates/update</a>.
      *
      * @param id the value of the <code>id</code> parameter as a {@link String}
      * @return a call builder for this API call

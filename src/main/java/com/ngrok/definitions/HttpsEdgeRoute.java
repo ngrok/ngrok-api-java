@@ -102,7 +102,7 @@ public class HttpsEdgeRoute {
      * @param oidc oidc module configuration or <code>null</code>
      * @param websocketTcpConverter websocket to tcp adapter configuration or <code>null</code>
      * @param userAgentFilter the value of the <code>user_agent_filter</code> parameter as a {@link EndpointUserAgentFilter}
-     * @param trafficPolicy the traffic policy associated with this edge or null
+     * @param trafficPolicy the Traffic Policy associated with this edge or null
      */
     @JsonCreator
     public HttpsEdgeRoute(
@@ -336,7 +336,7 @@ public class HttpsEdgeRoute {
     }
 
     /**
-     * the traffic policy associated with this edge or null
+     * the Traffic Policy associated with this edge or null
      *
      * @return the value of the property as a {@link EndpointTrafficPolicy} wrapped in an {@link Optional}
      */

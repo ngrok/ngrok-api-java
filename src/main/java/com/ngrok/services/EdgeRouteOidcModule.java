@@ -16,7 +16,7 @@ import java.util.stream.Stream;
 /**
  * An API client for {@link EdgeRouteOidcModule}.
  *
- * See also <a href="https://ngrok.com/docs/api#api-edge-route-oidc-module">https://ngrok.com/docs/api#api-edge-route-oidc-module</a>.
+ * See also <a href="https://ngrok.com/docs/api-reference/edgerouteoidcmodule">https://ngrok.com/docs/api-reference/edgerouteoidcmodule</a>.
  */
 public class EdgeRouteOidcModule {
     private final NgrokApiClient apiClient;
@@ -103,7 +103,7 @@ public class EdgeRouteOidcModule {
     /**
      * Creates a call builder for the Replace API operation.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-edge-route-oidc-module-replace">https://ngrok.com/docs/api#api-edge-route-oidc-module-replace</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/edgerouteoidcmodule/replace">https://ngrok.com/docs/api-reference/edgerouteoidcmodule/replace</a>.
      *
      * @param edgeId the value of the <code>edge_id</code> parameter as a {@link String}
      * @param id the value of the <code>id</code> parameter as a {@link String}
@@ -167,7 +167,7 @@ public class EdgeRouteOidcModule {
     /**
      * Creates a call builder for the Get API operation.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-edge-route-oidc-module-get">https://ngrok.com/docs/api#api-edge-route-oidc-module-get</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/edgerouteoidcmodule/get">https://ngrok.com/docs/api-reference/edgerouteoidcmodule/get</a>.
      *
      * @param edgeId unique identifier of this edge
      * @param id unique identifier of this edge route
@@ -230,7 +230,7 @@ public class EdgeRouteOidcModule {
     /**
      * Creates a call builder for the Delete API operation.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-edge-route-oidc-module-delete">https://ngrok.com/docs/api#api-edge-route-oidc-module-delete</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/edgerouteoidcmodule/delete">https://ngrok.com/docs/api-reference/edgerouteoidcmodule/delete</a>.
      *
      * @param edgeId unique identifier of this edge
      * @param id unique identifier of this edge route

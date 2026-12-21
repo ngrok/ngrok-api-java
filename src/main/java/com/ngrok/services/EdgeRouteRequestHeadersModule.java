@@ -16,7 +16,7 @@ import java.util.stream.Stream;
 /**
  * An API client for {@link EdgeRouteRequestHeadersModule}.
  *
- * See also <a href="https://ngrok.com/docs/api#api-edge-route-request-headers-module">https://ngrok.com/docs/api#api-edge-route-request-headers-module</a>.
+ * See also <a href="https://ngrok.com/docs/api-reference/edgerouterequestheadersmodule">https://ngrok.com/docs/api-reference/edgerouterequestheadersmodule</a>.
  */
 public class EdgeRouteRequestHeadersModule {
     private final NgrokApiClient apiClient;
@@ -103,7 +103,7 @@ public class EdgeRouteRequestHeadersModule {
     /**
      * Creates a call builder for the Replace API operation.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-edge-route-request-headers-module-replace">https://ngrok.com/docs/api#api-edge-route-request-headers-module-replace</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/edgerouterequestheadersmodule/replace">https://ngrok.com/docs/api-reference/edgerouterequestheadersmodule/replace</a>.
      *
      * @param edgeId the value of the <code>edge_id</code> parameter as a {@link String}
      * @param id the value of the <code>id</code> parameter as a {@link String}
@@ -167,7 +167,7 @@ public class EdgeRouteRequestHeadersModule {
     /**
      * Creates a call builder for the Get API operation.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-edge-route-request-headers-module-get">https://ngrok.com/docs/api#api-edge-route-request-headers-module-get</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/edgerouterequestheadersmodule/get">https://ngrok.com/docs/api-reference/edgerouterequestheadersmodule/get</a>.
      *
      * @param edgeId unique identifier of this edge
      * @param id unique identifier of this edge route
@@ -230,7 +230,7 @@ public class EdgeRouteRequestHeadersModule {
     /**
      * Creates a call builder for the Delete API operation.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-edge-route-request-headers-module-delete">https://ngrok.com/docs/api#api-edge-route-request-headers-module-delete</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/edgerouterequestheadersmodule/delete">https://ngrok.com/docs/api-reference/edgerouterequestheadersmodule/delete</a>.
      *
      * @param edgeId unique identifier of this edge
      * @param id unique identifier of this edge route

@@ -19,7 +19,7 @@ import java.util.stream.Stream;
  *  is offline or no connection can be established, ngrok attempts to connect to
  *  the next backend in the list until one is successful.
  *
- * See also <a href="https://ngrok.com/docs/api#api-failover-backends">https://ngrok.com/docs/api#api-failover-backends</a>.
+ * See also <a href="https://ngrok.com/docs/api-reference/failoverbackends">https://ngrok.com/docs/api-reference/failoverbackends</a>.
  */
 public class FailoverBackends {
     private final NgrokApiClient apiClient;
@@ -148,7 +148,7 @@ public class FailoverBackends {
     /**
      * Create a new Failover backend
      *
-     * See also <a href="https://ngrok.com/docs/api#api-failover-backends-create">https://ngrok.com/docs/api#api-failover-backends-create</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/failoverbackends/create">https://ngrok.com/docs/api-reference/failoverbackends/create</a>.
      *
      * @return a call builder for this API call
      */
@@ -202,7 +202,7 @@ public class FailoverBackends {
     /**
      * Delete a Failover backend by ID.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-failover-backends-delete">https://ngrok.com/docs/api#api-failover-backends-delete</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/failoverbackends/delete">https://ngrok.com/docs/api-reference/failoverbackends/delete</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -260,7 +260,7 @@ public class FailoverBackends {
     /**
      * Get detailed information about a Failover backend by ID
      *
-     * See also <a href="https://ngrok.com/docs/api#api-failover-backends-get">https://ngrok.com/docs/api#api-failover-backends-get</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/failoverbackends/get">https://ngrok.com/docs/api-reference/failoverbackends/get</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -364,7 +364,7 @@ public class FailoverBackends {
     /**
      * List all Failover backends on this account
      *
-     * See also <a href="https://ngrok.com/docs/api#api-failover-backends-list">https://ngrok.com/docs/api#api-failover-backends-list</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/failoverbackends/list">https://ngrok.com/docs/api-reference/failoverbackends/list</a>.
      *
      * @return a call builder for this API call
      */
@@ -492,7 +492,7 @@ public class FailoverBackends {
     /**
      * Update Failover backend by ID
      *
-     * See also <a href="https://ngrok.com/docs/api#api-failover-backends-update">https://ngrok.com/docs/api#api-failover-backends-update</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/failoverbackends/update">https://ngrok.com/docs/api-reference/failoverbackends/update</a>.
      *
      * @param id the value of the <code>id</code> parameter as a {@link String}
      * @return a call builder for this API call

@@ -177,7 +177,6 @@ public class ApiKey {
             "', description='" + this.description.orElse("(null)") +
             "', metadata='" + this.metadata.orElse("(null)") +
             "', createdAt='" + this.createdAt +
-            "', token='" + this.token.orElse("(null)") +
             "', ownerId='" + this.ownerId.orElse("(null)") +
             "'}";
     }
