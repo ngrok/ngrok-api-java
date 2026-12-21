@@ -35,9 +35,9 @@ public class BotUser {
      * Creates a new instance of {@link BotUser}.
      *
      * @param id unique API key resource identifier
-     * @param uri URI to the API resource of this bot user
-     * @param name human-readable name used to identify the bot
-     * @param active whether or not the bot is active
+     * @param uri URI to the API resource of this service user
+     * @param name human-readable name used to identify the service user
+     * @param active whether or not the service user is active
      * @param createdAt timestamp when the api key was created, RFC 3339 format
      */
     @JsonCreator
@@ -65,7 +65,7 @@ public class BotUser {
     }
 
     /**
-     * URI to the API resource of this bot user
+     * URI to the API resource of this service user
      *
      * @return the value of the property as a {@link java.net.URI}
      */
@@ -74,7 +74,7 @@ public class BotUser {
     }
 
     /**
-     * human-readable name used to identify the bot
+     * human-readable name used to identify the service user
      *
      * @return the value of the property as a {@link String}
      */
@@ -83,7 +83,7 @@ public class BotUser {
     }
 
     /**
-     * whether or not the bot is active
+     * whether or not the service user is active
      *
      * @return the value of the property as a {@link boolean}
      */

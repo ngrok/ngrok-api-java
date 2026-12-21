@@ -16,7 +16,7 @@ import java.util.stream.Stream;
 /**
  * An API client for {@link EdgeRouteIpRestrictionModule}.
  *
- * See also <a href="https://ngrok.com/docs/api#api-edge-route-ip-restriction-module">https://ngrok.com/docs/api#api-edge-route-ip-restriction-module</a>.
+ * See also <a href="https://ngrok.com/docs/api-reference/edgerouteiprestrictionmodule">https://ngrok.com/docs/api-reference/edgerouteiprestrictionmodule</a>.
  */
 public class EdgeRouteIpRestrictionModule {
     private final NgrokApiClient apiClient;
@@ -103,7 +103,7 @@ public class EdgeRouteIpRestrictionModule {
     /**
      * Creates a call builder for the Replace API operation.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-edge-route-ip-restriction-module-replace">https://ngrok.com/docs/api#api-edge-route-ip-restriction-module-replace</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/edgerouteiprestrictionmodule/replace">https://ngrok.com/docs/api-reference/edgerouteiprestrictionmodule/replace</a>.
      *
      * @param edgeId the value of the <code>edge_id</code> parameter as a {@link String}
      * @param id the value of the <code>id</code> parameter as a {@link String}
@@ -167,7 +167,7 @@ public class EdgeRouteIpRestrictionModule {
     /**
      * Creates a call builder for the Get API operation.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-edge-route-ip-restriction-module-get">https://ngrok.com/docs/api#api-edge-route-ip-restriction-module-get</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/edgerouteiprestrictionmodule/get">https://ngrok.com/docs/api-reference/edgerouteiprestrictionmodule/get</a>.
      *
      * @param edgeId unique identifier of this edge
      * @param id unique identifier of this edge route
@@ -230,7 +230,7 @@ public class EdgeRouteIpRestrictionModule {
     /**
      * Creates a call builder for the Delete API operation.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-edge-route-ip-restriction-module-delete">https://ngrok.com/docs/api#api-edge-route-ip-restriction-module-delete</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/edgerouteiprestrictionmodule/delete">https://ngrok.com/docs/api-reference/edgerouteiprestrictionmodule/delete</a>.
      *
      * @param edgeId unique identifier of this edge
      * @param id unique identifier of this edge route

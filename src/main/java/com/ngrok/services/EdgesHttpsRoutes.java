@@ -16,7 +16,7 @@ import java.util.stream.Stream;
 /**
  * An API client for {@link EdgesHttpsRoutes}.
  *
- * See also <a href="https://ngrok.com/docs/api#api-edges-https-routes">https://ngrok.com/docs/api#api-edges-https-routes</a>.
+ * See also <a href="https://ngrok.com/docs/api-reference/edgeshttpsroutes">https://ngrok.com/docs/api-reference/edgeshttpsroutes</a>.
  */
 public class EdgesHttpsRoutes {
     private final NgrokApiClient apiClient;
@@ -376,7 +376,7 @@ public class EdgesHttpsRoutes {
         }
         
         /**
-         * the traffic policy associated with this edge or null
+         * the Traffic Policy associated with this edge or null
          *
          * @param trafficPolicy the value of the traffic_policy parameter as a {@link EndpointTrafficPolicy}
          * @return the call builder instance
@@ -387,7 +387,7 @@ public class EdgesHttpsRoutes {
         }
 
         /**
-         * the traffic policy associated with this edge or null
+         * the Traffic Policy associated with this edge or null
          *
          * @param trafficPolicy the value of the traffic_policy parameter as an {@link Optional} of {@link EndpointTrafficPolicy}
          * @return the call builder instance
@@ -448,7 +448,7 @@ public class EdgesHttpsRoutes {
     /**
      * Create an HTTPS Edge Route
      *
-     * See also <a href="https://ngrok.com/docs/api#api-edges-https-routes-create">https://ngrok.com/docs/api#api-edges-https-routes-create</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/edgeshttpsroutes/create">https://ngrok.com/docs/api-reference/edgeshttpsroutes/create</a>.
      *
      * @param edgeId unique identifier of this edge
      * @param matchType Type of match to use for this route. Valid values are &#34;exact_path&#34; and &#34;path_prefix&#34;.
@@ -515,7 +515,7 @@ public class EdgesHttpsRoutes {
     /**
      * Get an HTTPS Edge Route by ID
      *
-     * See also <a href="https://ngrok.com/docs/api#api-edges-https-routes-get">https://ngrok.com/docs/api#api-edges-https-routes-get</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/edgeshttpsroutes/get">https://ngrok.com/docs/api-reference/edgeshttpsroutes/get</a>.
      *
      * @param edgeId unique identifier of this edge
      * @param id unique identifier of this edge route
@@ -924,7 +924,7 @@ public class EdgesHttpsRoutes {
         }
         
         /**
-         * the traffic policy associated with this edge or null
+         * the Traffic Policy associated with this edge or null
          *
          * @param trafficPolicy the value of the traffic_policy parameter as a {@link EndpointTrafficPolicy}
          * @return the call builder instance
@@ -935,7 +935,7 @@ public class EdgesHttpsRoutes {
         }
 
         /**
-         * the traffic policy associated with this edge or null
+         * the Traffic Policy associated with this edge or null
          *
          * @param trafficPolicy the value of the traffic_policy parameter as an {@link Optional} of {@link EndpointTrafficPolicy}
          * @return the call builder instance
@@ -999,7 +999,7 @@ public class EdgesHttpsRoutes {
      * will completely replace the existing value. There is no way to delete an
      * existing module via this API, instead use the delete module API.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-edges-https-routes-update">https://ngrok.com/docs/api#api-edges-https-routes-update</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/edgeshttpsroutes/update">https://ngrok.com/docs/api-reference/edgeshttpsroutes/update</a>.
      *
      * @param edgeId unique identifier of this edge
      * @param id unique identifier of this edge route
@@ -1062,7 +1062,7 @@ public class EdgesHttpsRoutes {
     /**
      * Delete an HTTPS Edge Route by ID
      *
-     * See also <a href="https://ngrok.com/docs/api#api-edges-https-routes-delete">https://ngrok.com/docs/api#api-edges-https-routes-delete</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/edgeshttpsroutes/delete">https://ngrok.com/docs/api-reference/edgeshttpsroutes/delete</a>.
      *
      * @param edgeId unique identifier of this edge
      * @param id unique identifier of this edge route

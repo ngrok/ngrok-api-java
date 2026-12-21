@@ -62,7 +62,7 @@ public class TlsEdge {
      * @param ipRestriction the value of the <code>ip_restriction</code> parameter as a {@link EndpointIpPolicy}
      * @param mutualTls the value of the <code>mutual_tls</code> parameter as a {@link EndpointMutualTls}
      * @param tlsTermination the value of the <code>tls_termination</code> parameter as a {@link EndpointTlsTermination}
-     * @param trafficPolicy the traffic policy associated with this edge or null
+     * @param trafficPolicy the Traffic Policy associated with this edge or null
      */
     @JsonCreator
     public TlsEdge(
@@ -184,7 +184,7 @@ public class TlsEdge {
     }
 
     /**
-     * the traffic policy associated with this edge or null
+     * the Traffic Policy associated with this edge or null
      *
      * @return the value of the property as a {@link EndpointTrafficPolicy} wrapped in an {@link Optional}
      */

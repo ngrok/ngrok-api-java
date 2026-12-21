@@ -16,7 +16,7 @@ import java.util.stream.Stream;
 /**
  * An API client for {@link TlsEdgeIpRestrictionModule}.
  *
- * See also <a href="https://ngrok.com/docs/api#api-tls-edge-ip-restriction-module">https://ngrok.com/docs/api#api-tls-edge-ip-restriction-module</a>.
+ * See also <a href="https://ngrok.com/docs/api-reference/tlsedgeiprestrictionmodule">https://ngrok.com/docs/api-reference/tlsedgeiprestrictionmodule</a>.
  */
 public class TlsEdgeIpRestrictionModule {
     private final NgrokApiClient apiClient;
@@ -100,7 +100,7 @@ public class TlsEdgeIpRestrictionModule {
     /**
      * Creates a call builder for the Replace API operation.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-tls-edge-ip-restriction-module-replace">https://ngrok.com/docs/api#api-tls-edge-ip-restriction-module-replace</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/tlsedgeiprestrictionmodule/replace">https://ngrok.com/docs/api-reference/tlsedgeiprestrictionmodule/replace</a>.
      *
      * @param id the value of the <code>id</code> parameter as a {@link String}
      * @return a call builder for this API call
@@ -158,7 +158,7 @@ public class TlsEdgeIpRestrictionModule {
     /**
      * Creates a call builder for the Get API operation.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-tls-edge-ip-restriction-module-get">https://ngrok.com/docs/api#api-tls-edge-ip-restriction-module-get</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/tlsedgeiprestrictionmodule/get">https://ngrok.com/docs/api-reference/tlsedgeiprestrictionmodule/get</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -215,7 +215,7 @@ public class TlsEdgeIpRestrictionModule {
     /**
      * Creates a call builder for the Delete API operation.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-tls-edge-ip-restriction-module-delete">https://ngrok.com/docs/api#api-tls-edge-ip-restriction-module-delete</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/tlsedgeiprestrictionmodule/delete">https://ngrok.com/docs/api-reference/tlsedgeiprestrictionmodule/delete</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call

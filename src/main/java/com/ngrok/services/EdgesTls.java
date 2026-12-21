@@ -16,7 +16,7 @@ import java.util.stream.Stream;
 /**
  * An API client for {@link EdgesTls}.
  *
- * See also <a href="https://ngrok.com/docs/api#api-edges-tls">https://ngrok.com/docs/api#api-edges-tls</a>.
+ * See also <a href="https://ngrok.com/docs/api-reference/edgestls">https://ngrok.com/docs/api-reference/edgestls</a>.
  */
 public class EdgesTls {
     private final NgrokApiClient apiClient;
@@ -206,7 +206,7 @@ public class EdgesTls {
         }
         
         /**
-         * the traffic policy associated with this edge or null
+         * the Traffic Policy associated with this edge or null
          *
          * @param trafficPolicy the value of the traffic_policy parameter as a {@link EndpointTrafficPolicy}
          * @return the call builder instance
@@ -217,7 +217,7 @@ public class EdgesTls {
         }
 
         /**
-         * the traffic policy associated with this edge or null
+         * the Traffic Policy associated with this edge or null
          *
          * @param trafficPolicy the value of the traffic_policy parameter as an {@link Optional} of {@link EndpointTrafficPolicy}
          * @return the call builder instance
@@ -269,7 +269,7 @@ public class EdgesTls {
     /**
      * Create a TLS Edge
      *
-     * See also <a href="https://ngrok.com/docs/api#api-edges-tls-create">https://ngrok.com/docs/api#api-edges-tls-create</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/edgestls/create">https://ngrok.com/docs/api-reference/edgestls/create</a>.
      *
      * @return a call builder for this API call
      */
@@ -324,7 +324,7 @@ public class EdgesTls {
     /**
      * Get a TLS Edge by ID
      *
-     * See also <a href="https://ngrok.com/docs/api#api-edges-tls-get">https://ngrok.com/docs/api#api-edges-tls-get</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/edgestls/get">https://ngrok.com/docs/api-reference/edgestls/get</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -428,7 +428,7 @@ public class EdgesTls {
     /**
      * Returns a list of all TLS Edges on this account
      *
-     * See also <a href="https://ngrok.com/docs/api#api-edges-tls-list">https://ngrok.com/docs/api#api-edges-tls-list</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/edgestls/list">https://ngrok.com/docs/api-reference/edgestls/list</a>.
      *
      * @return a call builder for this API call
      */
@@ -617,7 +617,7 @@ public class EdgesTls {
         }
         
         /**
-         * the traffic policy associated with this edge or null
+         * the Traffic Policy associated with this edge or null
          *
          * @param trafficPolicy the value of the traffic_policy parameter as a {@link EndpointTrafficPolicy}
          * @return the call builder instance
@@ -628,7 +628,7 @@ public class EdgesTls {
         }
 
         /**
-         * the traffic policy associated with this edge or null
+         * the Traffic Policy associated with this edge or null
          *
          * @param trafficPolicy the value of the traffic_policy parameter as an {@link Optional} of {@link EndpointTrafficPolicy}
          * @return the call builder instance
@@ -683,7 +683,7 @@ public class EdgesTls {
      * completely replace the existing value. There is no way to delete an existing
      * module via this API, instead use the delete module API.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-edges-tls-update">https://ngrok.com/docs/api#api-edges-tls-update</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/edgestls/update">https://ngrok.com/docs/api-reference/edgestls/update</a>.
      *
      * @param id unique identifier of this edge
      * @return a call builder for this API call
@@ -740,7 +740,7 @@ public class EdgesTls {
     /**
      * Delete a TLS Edge by ID
      *
-     * See also <a href="https://ngrok.com/docs/api#api-edges-tls-delete">https://ngrok.com/docs/api#api-edges-tls-delete</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/edgestls/delete">https://ngrok.com/docs/api-reference/edgestls/delete</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call

@@ -16,7 +16,7 @@ import java.util.stream.Stream;
 /**
  * An API client for {@link EdgeRouteWebsocketTcpConverterModule}.
  *
- * See also <a href="https://ngrok.com/docs/api#api-edge-route-websocket-tcp-converter-module">https://ngrok.com/docs/api#api-edge-route-websocket-tcp-converter-module</a>.
+ * See also <a href="https://ngrok.com/docs/api-reference/edgeroutewebsockettcpconvertermodule">https://ngrok.com/docs/api-reference/edgeroutewebsockettcpconvertermodule</a>.
  */
 public class EdgeRouteWebsocketTcpConverterModule {
     private final NgrokApiClient apiClient;
@@ -103,7 +103,7 @@ public class EdgeRouteWebsocketTcpConverterModule {
     /**
      * Creates a call builder for the Replace API operation.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-edge-route-websocket-tcp-converter-module-replace">https://ngrok.com/docs/api#api-edge-route-websocket-tcp-converter-module-replace</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/edgeroutewebsockettcpconvertermodule/replace">https://ngrok.com/docs/api-reference/edgeroutewebsockettcpconvertermodule/replace</a>.
      *
      * @param edgeId the value of the <code>edge_id</code> parameter as a {@link String}
      * @param id the value of the <code>id</code> parameter as a {@link String}
@@ -167,7 +167,7 @@ public class EdgeRouteWebsocketTcpConverterModule {
     /**
      * Creates a call builder for the Get API operation.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-edge-route-websocket-tcp-converter-module-get">https://ngrok.com/docs/api#api-edge-route-websocket-tcp-converter-module-get</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/edgeroutewebsockettcpconvertermodule/get">https://ngrok.com/docs/api-reference/edgeroutewebsockettcpconvertermodule/get</a>.
      *
      * @param edgeId unique identifier of this edge
      * @param id unique identifier of this edge route
@@ -230,7 +230,7 @@ public class EdgeRouteWebsocketTcpConverterModule {
     /**
      * Creates a call builder for the Delete API operation.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-edge-route-websocket-tcp-converter-module-delete">https://ngrok.com/docs/api#api-edge-route-websocket-tcp-converter-module-delete</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/edgeroutewebsockettcpconvertermodule/delete">https://ngrok.com/docs/api-reference/edgeroutewebsockettcpconvertermodule/delete</a>.
      *
      * @param edgeId unique identifier of this edge
      * @param id unique identifier of this edge route

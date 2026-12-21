@@ -30,6 +30,9 @@ public class ServiceUser {
     @JsonProperty("created_at")
     @JsonInclude(value = JsonInclude.Include.NON_ABSENT)
     private final java.time.OffsetDateTime createdAt;
+    @JsonProperty("roles")
+    @JsonInclude(value = JsonInclude.Include.NON_ABSENT)
+    private final java.util.List<String> roles;
 
     /**
      * Creates a new instance of {@link ServiceUser}.
@@ -39,6 +42,7 @@ public class ServiceUser {
      * @param name human-readable name used to identify the service
      * @param active whether or not the service is active
      * @param createdAt timestamp when the api key was created, RFC 3339 format
+     * @param roles roles the service user holds, in a fixed order. Accepts developer, developer-readonly, and team-manager. Roles limit the service user&#39;s access tokens. They do not limit its API keys.
      */
     @JsonCreator
     public ServiceUser(
@@ -46,13 +50,15 @@ public class ServiceUser {
         @JsonProperty("uri") final java.net.URI uri,
         @JsonProperty("name") final String name,
         @JsonProperty("active") final Boolean active,
-        @JsonProperty("created_at") final java.time.OffsetDateTime createdAt
+        @JsonProperty("created_at") final java.time.OffsetDateTime createdAt,
+        @JsonProperty("roles") final java.util.List<String> roles
     ) {
         this.id = Objects.requireNonNull(id, "id is required");
         this.uri = Objects.requireNonNull(uri, "uri is required");
         this.name = Objects.requireNonNull(name, "name is required");
         this.active = Objects.requireNonNull(active, "active is required");
         this.createdAt = Objects.requireNonNull(createdAt, "createdAt is required");
+        this.roles = roles != null ? roles : java.util.Collections.emptyList();
     }
 
     /**
@@ -100,6 +106,17 @@ public class ServiceUser {
         return this.createdAt;
     }
 
+    /**
+     * roles the service user holds, in a fixed order. Accepts developer,
+     * developer-readonly, and team-manager. Roles limit the service user&#39;s access
+     * tokens. They do not limit its API keys.
+     *
+     * @return the value of the property as a {@link java.util.List} of {@link String}
+     */
+    public java.util.List<String> getRoles() {
+        return this.roles;
+    }
+
     @Override
     public boolean equals(final Object o) {
         if (this == o) {
@@ -115,7 +132,8 @@ public class ServiceUser {
             this.uri.equals(other.uri)&&
             this.name.equals(other.name)&&
             this.active == other.active&&
-            this.createdAt.equals(other.createdAt);
+            this.createdAt.equals(other.createdAt)&&
+            this.roles.equals(other.roles);
         
     }
 
@@ -126,7 +144,8 @@ public class ServiceUser {
             this.uri,
             this.name,
             this.active,
-            this.createdAt
+            this.createdAt,
+            this.roles
         );
     }
 
@@ -138,6 +157,7 @@ public class ServiceUser {
             "', name='" + this.name +
             "', active='" + this.active +
             "', createdAt='" + this.createdAt +
+            "', roles='" + this.roles +
             "'}";
     }
 }

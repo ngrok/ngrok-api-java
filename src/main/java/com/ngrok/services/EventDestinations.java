@@ -16,7 +16,7 @@ import java.util.stream.Stream;
 /**
  * An API client for {@link EventDestinations}.
  *
- * See also <a href="https://ngrok.com/docs/api#api-event-destinations">https://ngrok.com/docs/api#api-event-destinations</a>.
+ * See also <a href="https://ngrok.com/docs/api-reference/eventdestinations">https://ngrok.com/docs/api-reference/eventdestinations</a>.
  */
 public class EventDestinations {
     private final NgrokApiClient apiClient;
@@ -180,7 +180,7 @@ public class EventDestinations {
      * Create a new Event Destination. It will not apply to anything until it is
      * associated with an Event Subscription.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-event-destinations-create">https://ngrok.com/docs/api#api-event-destinations-create</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/eventdestinations/create">https://ngrok.com/docs/api-reference/eventdestinations/create</a>.
      *
      * @return a call builder for this API call
      */
@@ -235,7 +235,7 @@ public class EventDestinations {
      * Delete an Event Destination. If the Event Destination is still referenced by an
      * Event Subscription.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-event-destinations-delete">https://ngrok.com/docs/api#api-event-destinations-delete</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/eventdestinations/delete">https://ngrok.com/docs/api-reference/eventdestinations/delete</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -293,7 +293,7 @@ public class EventDestinations {
     /**
      * Get detailed information about an Event Destination by ID.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-event-destinations-get">https://ngrok.com/docs/api#api-event-destinations-get</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/eventdestinations/get">https://ngrok.com/docs/api-reference/eventdestinations/get</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -433,7 +433,7 @@ public class EventDestinations {
     /**
      * List all Event Destinations on this account.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-event-destinations-list">https://ngrok.com/docs/api#api-event-destinations-list</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/eventdestinations/list">https://ngrok.com/docs/api-reference/eventdestinations/list</a>.
      *
      * @return a call builder for this API call
      */
@@ -595,7 +595,7 @@ public class EventDestinations {
     /**
      * Update attributes of an Event Destination.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-event-destinations-update">https://ngrok.com/docs/api#api-event-destinations-update</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/eventdestinations/update">https://ngrok.com/docs/api-reference/eventdestinations/update</a>.
      *
      * @param id Unique identifier for this Event Destination.
      * @return a call builder for this API call

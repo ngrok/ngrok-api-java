@@ -17,7 +17,7 @@ import java.util.stream.Stream;
  * A static backend sends traffic to a TCP address (hostname and port) that
  *  is reachable on the public internet.
  *
- * See also <a href="https://ngrok.com/docs/api#api-static-backends">https://ngrok.com/docs/api#api-static-backends</a>.
+ * See also <a href="https://ngrok.com/docs/api-reference/staticbackends">https://ngrok.com/docs/api-reference/staticbackends</a>.
  */
 public class StaticBackends {
     private final NgrokApiClient apiClient;
@@ -170,7 +170,7 @@ public class StaticBackends {
     /**
      * Create a new static backend
      *
-     * See also <a href="https://ngrok.com/docs/api#api-static-backends-create">https://ngrok.com/docs/api#api-static-backends-create</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/staticbackends/create">https://ngrok.com/docs/api-reference/staticbackends/create</a>.
      *
      * @return a call builder for this API call
      */
@@ -224,7 +224,7 @@ public class StaticBackends {
     /**
      * Delete a static backend by ID.
      *
-     * See also <a href="https://ngrok.com/docs/api#api-static-backends-delete">https://ngrok.com/docs/api#api-static-backends-delete</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/staticbackends/delete">https://ngrok.com/docs/api-reference/staticbackends/delete</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -282,7 +282,7 @@ public class StaticBackends {
     /**
      * Get detailed information about a static backend by ID
      *
-     * See also <a href="https://ngrok.com/docs/api#api-static-backends-get">https://ngrok.com/docs/api#api-static-backends-get</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/staticbackends/get">https://ngrok.com/docs/api-reference/staticbackends/get</a>.
      *
      * @param id a resource identifier
      * @return a call builder for this API call
@@ -386,7 +386,7 @@ public class StaticBackends {
     /**
      * List all static backends on this account
      *
-     * See also <a href="https://ngrok.com/docs/api#api-static-backends-list">https://ngrok.com/docs/api#api-static-backends-list</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/staticbackends/list">https://ngrok.com/docs/api-reference/staticbackends/list</a>.
      *
      * @return a call builder for this API call
      */
@@ -538,7 +538,7 @@ public class StaticBackends {
     /**
      * Update static backend by ID
      *
-     * See also <a href="https://ngrok.com/docs/api#api-static-backends-update">https://ngrok.com/docs/api#api-static-backends-update</a>.
+     * See also <a href="https://ngrok.com/docs/api-reference/staticbackends/update">https://ngrok.com/docs/api-reference/staticbackends/update</a>.
      *
      * @param id the value of the <code>id</code> parameter as a {@link String}
      * @return a call builder for this API call

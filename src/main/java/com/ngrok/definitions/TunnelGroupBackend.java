@@ -45,7 +45,7 @@ public class TunnelGroupBackend {
      * @param createdAt timestamp when the backend was created, RFC 3339 format
      * @param description human-readable description of this backend. Optional
      * @param metadata arbitrary user-defined machine-readable data of this backend. Optional
-     * @param labels labels to watch for tunnels on, e.g. app-&gt;foo, dc-&gt;bar
+     * @param labels labels to watch for tunnels on, for example app-&gt;foo, dc-&gt;bar
      * @param tunnels tunnels matching this backend
      */
     @JsonCreator
@@ -113,7 +113,7 @@ public class TunnelGroupBackend {
     }
 
     /**
-     * labels to watch for tunnels on, e.g. app-&gt;foo, dc-&gt;bar
+     * labels to watch for tunnels on, for example app-&gt;foo, dc-&gt;bar
      *
      * @return the value of the property as a {@link java.util.Map} of {@link String} to {@link String}
      */
